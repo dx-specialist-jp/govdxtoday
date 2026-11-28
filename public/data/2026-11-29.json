@@ -1,0 +1,269 @@
+{
+  "date": "2026-11-29",
+  "date_ja": "2026年11月29日（日）",
+  "news_summary": [
+    "総務省は来年度、地方自治体ネットワークのゼロトラスト移行実証実験を実施します。",
+    "対話型AI「Claude」がOffice機能搭載、Gmail要約や経費確認に活用可能になりました。",
+    "AIガバナンスの重要性が高まり、EU・日本・防衛省・自治体で規制議論が進んでいます。",
+    "高市総理はフィジカルAI・ロボティクス分野の強力な推進意向を表明しました。",
+    "リコーと東北電力はGPUクラウド活用AI環境を構築し、実用化に向けた検証を開始しました。",
+    "経済産業省・デジタル庁等で、企業向け生成AI人材育成支援者がデジタル人材育成を推進しています。"
+  ],
+  "security_alerts": [],
+  "hero_article": null,
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "自治体ネットワークの安全性強化に向けたゼロトラスト移行実証実験",
+      "summary": "総務省は来年度、地方自治体の通信ネットワークの安全性を強化するため、全通信を疑う「ゼロトラスト」移行を目指した実証実験を複数の自治体と実施する。",
+      "relevance": "PMO/PjMOの皆様は、自治体ネットワークにおけるゼロトラスト移行実証実験の動向について、セキュリティ強化策としての検討をご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "yomiuri.co.jp",
+          "url": "https://www.yomiuri.co.jp/national/20261128-GYT1T00208/"
+        },
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/yomiuri_20261128_gyt1t00208/"
+        },
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/cdca95ae-8565-4413-877b-23525516fba9"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "対話型AI「Claude」や「Gemini」のOffice機能搭載や業務活用事例",
+      "summary": "対話型AI「Claude」がMicrosoft Officeと同等の機能リリースを進め、Gmailでの要約やスプレッドシートでの経費確認などに活用。Geminiの業務プロンプト集も公開。",
+      "relevance": "PMO/PjMOの皆様は、対話型AIのOffice機能搭載や業務活用事例について、行政業務での応用可能性をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/188852"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000268.000137731.html"
+        },
+        {
+          "name": "recordchina.co.jp",
+          "url": "https://www.recordchina.co.jp/b999385-s25-c30-d0192.html"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18006881/?ref=pickstream_2085"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20041797?news_ref=media274_media274"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "AIガバナンスの重要性と企業・行政における議論、規制動向",
+      "summary": "AIの責任ある利用と統治（ガバナンス）が重要視されており、EUのAI規則や日本のAI法、防衛省のAIガバナンス、自治体でのAI実証実験など、幅広い分野で議論が進んでいる。",
+      "relevance": "PMO/PjMOの皆様は、AIガバナンスに関する国内外の動向や規制、議論について、自組織でのAI導入・運用体制構築の参考としてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/Prtimes_2026-11-29-195399-2/"
+        },
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=2026112700646&g=soc&p=20261127at23S&rel=pv"
+        },
+        {
+          "name": "shonanjin.com",
+          "url": "https://shonanjin.com/news/kamakura-ai30-care-certification/"
+        },
+        {
+          "name": "risktaisaku.com",
+          "url": "https://www.risktaisaku.com/articles/-/117608"
+        },
+        {
+          "name": "qiita.com",
+          "url": "https://qiita.com/yyoshida15/items/3eb867b8d120b3e39be3"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/podcast/1a2bb0734dd02fd9"
+        },
+        {
+          "name": "kentei.enwell.jp",
+          "url": "https://kentei.enwell.jp/gkentei/matome/ethics-n03/"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18007390/?ref=economic&tabKey=C%3A2"
+        },
+        {
+          "name": "kentei.enwell.jp",
+          "url": "https://kentei.enwell.jp/gkentei/matome/ethics-n07/"
+        },
+        {
+          "name": "bizlogiclab.com",
+          "url": "https://bizlogiclab.com/bny-eliza-ai-governance/"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/be238cbc2f634ae0c2f6ecfb4a74b10baea58733"
+        },
+        {
+          "name": "pando.life",
+          "url": "https://pando.life/article/4849109"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18006624/"
+        },
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/itmedia_bizmakoto_20261109007/"
+        },
+        {
+          "name": "deos.co.jp",
+          "url": "https://www.deos.co.jp/koza/detail/us201"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18007340/"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18006686/?ref=news-summary_4212306"
+        },
+        {
+          "name": "business.nikkei.com",
+          "url": "https://business.nikkei.com/atcl/gen/19/00087/112000587/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20042507?news_ref=top_newComments"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "高市総理、フィジカルAI・ロボティクス関連企業との意見交換会で推進意向を表明",
+      "summary": "高市総理は、フィジカルAI・ロボティクス関連企業6社との意見交換会で、同分野の強力な推進意向を改めて表明した。",
+      "relevance": "PMO/PjMOの皆様は、フィジカルAI・ロボティクス分野の政府方針について、関連プロジェクトへの影響をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "ai.watch.impress.co.jp",
+          "url": "https://ai.watch.impress.co.jp/docs/news/2160057.html"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "リコーと東北電力、GPUクラウド活用のAI環境検証を開始",
+      "summary": "リコーと東北電力は、東北電力のGPUクラウドサービス上にリコーのAI技術を活用したAI環境を構築し、検証を開始。東北・新潟の自治体・企業での実用化を目指す。",
+      "relevance": "PMO/PjMOの皆様は、GPUクラウドを活用したAI環境構築の動向について、自組織でのインフラ活用可能性をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "aismiley.co.jp",
+          "url": "https://aismiley.co.jp/ai_news/ricoh-tohoku-electric-gpu-cloud-ai/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Google Cloud Partner Top Engineer アワードの発表",
+      "summary": "株式会社D.Forceの川上明久氏、および富士ソフトの2名が「Google Cloud Partner Top Engineer 2027」に選出された。",
+      "relevance": "PMO/PjMOの皆様は、Google Cloud Partner Top Engineerの選出動向について、クラウドパートナー選定や技術力評価の参考としてご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/prtimes_000000002_000190836/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20040521?news_ref=60_60"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "さぬき市、縁起の良いマンホールのお守りを無料配布",
+      "summary": "さぬき市は、平賀源内やマスコットキャラクター「さっきー」をデザインした台紙付きのマンホールのお守りを無料配布している。",
+      "relevance": "PMO/PjMOの皆様は、自治体によるユニークな住民向け施策について、広報や地域活性化の参考としてご検討ください。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "news.ksb.co.jp",
+          "url": "https://news.ksb.co.jp/article/17085033"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "デジタル庁、経済産業省等でのデジタル人材育成に関する検討会委員の活動",
+      "summary": "企業向けに生成AI人材育成などを支援する代表が、経済産業省やデジタル庁でデジタル人材育成に関する検討会委員を務めている。",
+      "relevance": "PMO/PjMOの皆様は、デジタル庁や経済産業省によるデジタル人材育成の取り組みについて、自組織の人材育成戦略の参考としてご検討ください。",
+      "category": "働き方/業務改革",
+      "sources": [
+        {
+          "name": "tokyo-np.co.jp",
+          "url": "https://www.tokyo-np.co.jp/article/531386"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "さくらインターネット、国産クラウドとして初めてガバメントクラウドに採択",
+      "summary": "さくらインターネットの「さくらのクラウド」が、国産クラウドとして初めてガバメントクラウド整備向けサービスに採択された。ALSIとの協業も発表されている。",
+      "relevance": "PMO/PjMOの皆様は、ガバメントクラウドに採択された国産クラウドサービスの動向について、インフラ選定時の参考としてご検討ください。",
+      "category": "ガバメントクラウド",
+      "sources": [
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1360865/"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/article/detail/32923221/"
+        },
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/stock-market-news/article-1771995"
+        },
+        {
+          "name": "news.mynavi.jp",
+          "url": "https://news.mynavi.jp/techplus/article/20261127-5421935/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "ガバメントクラウドファンディングの活用事例と寄附者数の増加",
+      "summary": "自治体によるガバメントクラウドファンディングの活用が進んでおり、体験型返礼品が人気となるなど、寄附者数が増加傾向にある。",
+      "relevance": "PMO/PjMOの皆様は、ガバメントクラウドファンディングの活用事例について、プロジェクト資金調達や住民参加促進の可能性をご検討ください。",
+      "category": "ガバメントクラウド",
+      "sources": [
+        {
+          "name": "yomiuri.co.jp",
+          "url": "https://www.yomiuri.co.jp/local/kyoto/news/20261128-GYTNT00122/"
+        },
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1366327/"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/amp/article/trendnewscaster/trend/trendnewscaster-112640"
+        }
+      ],
+      "score": 7
+    }
+  ],
+  "cloud_updates": [],
+  "generated_at": "2026-11-28T21:59:52.394Z"
+}
