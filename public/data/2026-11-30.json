@@ -1,0 +1,241 @@
+{
+  "date": "2026-11-30",
+  "date_ja": "2026年11月30日（月）",
+  "news_summary": [
+    "政府職員約18万人に生成AI「源内」を2026年度中に展開、国会答弁作成支援AIも試験提供",
+    "AI悪用による未知の欠陥を狙う攻撃が増加、自衛隊AIガバナンスで人間関与の実効性が問われる",
+    "AIの数学的躍進が暗号の安全性を脅かす可能性、金融・政府通信への影響が懸念される",
+    "日本法専用AIエージェント「X-Law Agent」が有料プラン提供開始、行政手続の手引き要点整理も",
+    "政府はAI提供企業への安全対策義務化を検討、AI悪用防止へ違反企業に罰金等を科す方針",
+    "アマゾンはAI投資を正当化する計画でAWSに2026年まで約2200億ドルの設備投資を計画"
+  ],
+  "security_alerts": [],
+  "hero_article": null,
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "AI悪用による未知の欠陥を狙う攻撃増加、自衛隊AIガバナンスにも問われる人間関与",
+      "summary": "未知の欠陥を狙う攻撃が倍増し、AI悪用による被害拡大の恐れが指摘されている。自衛隊のAIガバナンスにおいても、人間関与の実効性が問われている。",
+      "relevance": "AI悪用によるサイバー攻撃の増加と、AIガバナンスにおける人間関与の重要性について、PMO/PjMOの皆様は、情報セキュリティ対策の強化や、AI利用におけるリスク管理体制についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/business/kyodo_nor-2026112901000758?fm=topics&fm_topics_id=209edc923bbc93762b459b8e83fa43cc"
+        },
+        {
+          "name": "risktaisaku.com",
+          "url": "https://www.risktaisaku.com/articles/-/117623"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AIの数学的躍進が暗号の安全性を脅かす可能性、金融・政府通信への影響も",
+      "summary": "AIの数学分野における躍進は、暗号の安全性を脅かす可能性があり、金融や政府の通信に影響を与える恐れがある。AnthropicのAIアシスタント「Claude」がリーマン予想の証明発見に寄与した事例も紹介されている。",
+      "relevance": "AIの数学的躍進による暗号解読リスクの可能性について、PMO/PjMOの皆様は、情報システムにおける暗号化技術の現状や、将来的なセキュリティ対策についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "zaikei.co.jp",
+          "url": "https://www.zaikei.co.jp/article/20261129/879607.html"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "デジタル庁、全府省庁職員約18万人に生成AI「源内」を2026年度中に展開",
+      "summary": "デジタル庁は、2026年度中に約18万人の政府職員に対し、生成AI「源内」を展開する方針を示した。国会答弁作成支援AIの試験提供も行われる。",
+      "relevance": "生成AIの全職員展開に向けたデジタル庁の取り組みについて、PMO/PjMOの皆様は、自組織におけるAI活用推進体制の構築や、職員向け研修のあり方をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "agora-web.jp",
+          "url": "https://agora-web.jp/archives/261128234204.html"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "日本法専用AIエージェント「X-Law Agent」が有料プラン提供開始",
+      "summary": "慶應義塾大学の研究者が開発した日本法専用AIエージェント「X-Law Agent」が、有料プランの提供を開始した。行政手続の手引きを読み込んで要点を整理する機能もある。",
+      "relevance": "日本法専用AIエージェントの登場について、PMO/PjMOの皆様は、法務関連業務におけるAI活用可能性や、士業・自治体向けのツールの導入効果についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/prtimes_000000002_000195399/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Google Gemini、機能強化と活用事例の広がり",
+      "summary": "GoogleのAIモデル「Gemini」は、商品企画や分析、ノート機能の強化など、様々な活用事例が報じられている。一部ではメモリ使用量に関する報告もあったが、解決済みと説明されている。",
+      "relevance": "Google Geminiの機能強化や活用事例の動向について、PMO/PjMOの皆様は、行政業務におけるAIツールの選定基準や、最新AIモデルの導入効果についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "xtrend.nikkei.com",
+          "url": "https://xtrend.nikkei.com/atcl/contents/18/01523/00001/?i_cid=nbpnxr_new_top_tre_01"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/topics/detail/32932096/"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/188859?page=2"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/topics/detail/32929519/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20044398?news_ref=top_newComments"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "アマゾン、AWSの受注残高とAI投資計画",
+      "summary": "アマゾンは、AWSの受注残高5780億ドルを背景に、2026年までに約2200億ドルの設備投資を計画している。この計画は、AI関連への投資を正当化するものである。",
+      "relevance": "AWSの受注残高とAI投資計画の動向について、PMO/PjMOの皆様は、政府におけるクラウドインフラ投資の将来性や、AI関連サービスへの投資判断についてご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/771088d0-062a-47bd-8f9b-fb4e88d7f815"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "政府、AI提供企業への安全対策義務化を検討 AI悪用防止へ",
+      "summary": "政府は、国内で一定の利用者を持つ高性能AIの提供企業に対し、安全対策を義務付けるAI法の改正案を検討している。違反した場合は罰金などが科される。",
+      "relevance": "AI提供企業への安全対策義務化の動向について、PMO/PjMOの皆様は、導入予定のAIツールのベンダー選定や契約におけるセキュリティ要件の確認をご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/article/detail/32932537/"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/amp/article/npn/nation/npn-300611141"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300611141?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch2"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "ガバメントクラウドファンディング、自治体による活用事例の拡大",
+      "summary": "京都府庁旧本館の窓枠補修や、南会津町の伝統的建造物群保存地区の維持など、自治体によるガバメントクラウドファンディング（GCF）の活用事例が広がっている。ふるさと納税のトレンドとしても注目されている。",
+      "relevance": "ガバメントクラウドファンディングの自治体による活用事例について、PMO/PjMOの皆様は、公共事業における資金調達手法の多様化や、地域課題解決のためのクラウドファンディング活用についてご検討ください。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "yomiuri.co.jp",
+          "url": "https://www.yomiuri.co.jp/local/kansai/news/20261129-GYO1T00067/"
+        },
+        {
+          "name": "minyu-net.com",
+          "url": "https://www.minyu-net.com/news/detail/2026112910441557835"
+        },
+        {
+          "name": "getnews.jp",
+          "url": "https://getnews.jp/archives/3758652"
+        },
+        {
+          "name": "tachikawa-chiikibunka.or.jp",
+          "url": "https://www.tachikawa-chiikibunka.or.jp/b10-20261210/"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/2127e8f675b9ef7c8998e51694d25e7e0dc82485"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AIエージェントの安全な活用とガバナンス強化に向けた動き",
+      "summary": "AIエージェントの安全な活用とガバナンス強化に向け、IBMが新機能を発表したほか、AIガバナンス研修や、AIエージェントの入口を管理しやすくするサービスなどが紹介されている。",
+      "relevance": "AIエージェントの安全な活用とガバナンス強化に関する最新動向について、PMO/PjMOの皆様は、組織内AI利用に関するガイドライン策定や、AIガバナンス体制の構築についてご検討ください。",
+      "category": "AIガバナンス",
+      "sources": [
+        {
+          "name": "nikkan.co.jp",
+          "url": "https://www.nikkan.co.jp/articles/view/798288"
+        },
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/357021/"
+        },
+        {
+          "name": "hatooka.jp",
+          "url": "https://hatooka.jp/tag/ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9/"
+        },
+        {
+          "name": "flaglead-p.com",
+          "url": "https://flaglead-p.com/ai-training/"
+        },
+        {
+          "name": "waltsu.co.jp",
+          "url": "https://www.waltsu.co.jp/magazine/marketing/ai-pr/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "AIガバナンス、リスクマップ、AI市場の動向と企業戦略",
+      "summary": "AIガバナンスの重要性が高まる中、リスクマップ2027ではAIが5大リスクとして挙げられ、複合化・連鎖への警鐘が鳴らされている。NVIDIAのBlackwellチップ、鴻海のLLM、AIクラウド株の動向なども報じられている。",
+      "relevance": "AIガバナンス、リスクマップ、AI市場の動向と企業戦略について、PMO/PjMOの皆様は、組織全体のAI活用におけるリスク管理体制の構築や、中長期的なAI戦略についてご検討ください。",
+      "category": "AIガバナンス",
+      "sources": [
+        {
+          "name": "jbpress.ismedia.jp",
+          "url": "https://jbpress.ismedia.jp/articles/-/98144"
+        },
+        {
+          "name": "business.nikkei.com",
+          "url": "https://business.nikkei.com/atcl/gen/19/00951/112700014/?i_cid=nbpnb_top_editorpicks"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/topics/detail/32928996/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/9a79b96a-dabc-4c29-8d03-dc733b049b69"
+        },
+        {
+          "name": "tech-noisy.com",
+          "url": "https://tech-noisy.com/2026/11/29/foxbrain-v2-1-release/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/podcast/b414f1d1514fc50f"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18010519/?ref=news-summary_892752"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/podcast/9daf6651f27739a2"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18010564/"
+        }
+      ],
+      "score": 6
+    }
+  ],
+  "cloud_updates": [],
+  "generated_at": "2026-11-29T21:59:43.098Z"
+}
