@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-01",
+      "summary_short": "JVN: Siemens製品に対するアップデート（2026年…など2件",
+      "article_count": 12,
+      "has_security_alert": true
+    },
+    {
       "date": "2026-11-30",
       "summary_short": "AI悪用による未知の欠陥を狙う攻撃増加、自衛隊AIガバナ…など10件",
       "article_count": 10,
@@ -532,12 +538,6 @@
       "date": "2026-09-03",
       "summary_short": "Weekly Report: 警察庁が「令和8年版 警察白書…など1件",
       "article_count": 11,
-      "has_security_alert": true
-    },
-    {
-      "date": "2026-09-02",
-      "summary_short": "デジタル政策5年間の成果動画「デジタル庁設立5年｜デジタルで…など1件",
-      "article_count": 10,
       "has_security_alert": true
     }
   ]

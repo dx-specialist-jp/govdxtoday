@@ -2,6 +2,25 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "JVN: Siemens製品に対するアップデート（2026年11月）",
+        "summary": "Siemens製品に関するアップデート情報（2026年11月）\n\n▶ 各府省PjMOは、Siemens製製品の利用状況を確認し、公表されたアドバイザリの内容を精査してください。\n▶ 脆弱性の有無や影響度に応じて、アップデートや回避策の適用を検討・実施してください。\n▶ 関連部署（例: 資産管理担当、ITインフラ担当）と連携し、対応状況を管理してください。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://jvn.jp/vu/JVNVU98354779/",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "KDDIアイレット、AWSアカウント侵害時でもデータ復旧可能な「Clumio CloudRecover」提供開始",
+        "summary": "AIインテグレーターであるKDDIアイレットは、米CommvaultSystemsとのパートナー契約に基づき、AWSアカウントが侵害された場合でもデータ復旧を可能にする「Clumio CloudRecover」の提供を開始しました。",
+        "source": "news.infoseek.co.jp",
+        "url": "https://news.infoseek.co.jp/article/mynavi_3251471/",
+        "relevance": "クラウド環境におけるデータ復旧・災害対策ソリューションについて、PMO/PjMO担当者は確認をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-11-30",
         "date_ja": "2026年11月30日（月）",
         "title": "AIの数学的躍進が暗号の安全性を脅かす可能性、金融・政府通信への影響も",
@@ -3732,6 +3751,15 @@
     ],
     "行政AI": [
       {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "ミニストップ、メルカリ、ご当地Suicaでも。マイナカードの便利な使い方（マイナチャレンジのお知らせ）",
+        "summary": "マイナカードの民間・行政での活用事例紹介（マイナチャレンジ）\n\n▶ 各府省PjMOは、マイナカードのICチップを活用した本人確認の民間・行政での利用事例を把握してください。\n▶ 自省庁のサービスでマイナカード連携による本人確認が可能な場合、その導入・活用を検討してください。\n▶ デジタル庁が公開する「マイナチャレンジ」動画シリーズを参考に、職員への啓発資料として活用してください。",
+        "source": "デジタル庁 note",
+        "url": "https://digital-gov.note.jp/n/na8a658bf5ff8",
+        "type": "government"
+      },
+      {
         "date": "2026-11-14",
         "date_ja": "2026年11月14日（土）",
         "title": "デジタル庁 2026年10月の活動報告",
@@ -4583,6 +4611,66 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "AWS、AIエージェントを「本番」に載せるパートナー22社を初認定",
+        "summary": "AWSは、AIエージェントを顧客の本番環境で稼働させるパートナーを認定する「FDE Competency」を新設し、22社を初認定しました。認定にはAWS認定技術者の顧客現場への派遣が含まれます。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/188878",
+        "relevance": "AIエージェントの導入・運用におけるパートナー認定制度について、PMO/PjMO担当者は情報収集にご留意ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "デジタル庁のAI基盤「源内」、漫画で擬人化しXやInstagramで公開、賛否両論",
+        "summary": "デジタル庁は、政府職員向けAI基盤「源内」が課題解決する様子を描いた漫画を公式XやInstagramで公開しました。この擬人化された表現に対し、SNS上で賛否両論が寄せられています。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/2",
+        "relevance": "行政DX推進における広報・啓発活動のあり方について、PMO/PjMO担当者は参考にしてください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "TDSE、「AIエージェント活用アセスメント」提供開始で上流から実装までを一貫支援",
+        "summary": "TDSEは、「AIエージェント活用アセスメント」の提供を開始し、AIエージェントの活用における上流工程から実装までを一貫して支援します。AIエージェントにどこまで任せられるかの判断基準も示されています。",
+        "source": "s.minkabu.jp",
+        "url": "https://s.minkabu.jp/news/4675663",
+        "relevance": "AIエージェント導入におけるアセスメントや、活用範囲の検討について、PMO/PjMO担当者は確認をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "AWS、AI専用設計の文書・表計算・スライドアプリを投入しMicrosoft 365とGoogleに挑戦",
+        "summary": "AWSは、AI専用に設計されたドキュメント、表計算、プレゼンテーションの3つの業務アシスタントアプリを「AWS Quick」に追加すると発表しました。これにより、Microsoft 365やGoogle Workspaceの牙城に挑みます。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/188897",
+        "relevance": "行政業務におけるAIを活用したオフィススイートの導入可能性について、PMO/PjMO担当者は検討をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "G-gen、デジタル庁公開OSS「ガバメント AI 源内」のGoogle Cloud対応構成を構築",
+        "summary": "株式会社G-genは、デジタル庁が公開するOSS「ガバメント AI 源内」をGoogle Cloudで運用するための構成を構築しました。これにより、自治体・企業向けの生成AI環境の構築・運用支援を提供します。",
+        "source": "news.dellows.jp",
+        "url": "https://news.dellows.jp/1454380/",
+        "relevance": "ガバメントクラウド上でのAI基盤の構築・運用事例について、PMO/PjMO担当者は参考にご確認ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "Anthropic、政府向けサイバーAIモデル「Claude Mythos 5.2」をAWS GovCloudで提供開始",
+        "summary": "Anthropicは、サイバーセキュリティに特化したAIモデル「Claude Mythos 5.2」を、AWS GovCloud上のAmazon Bedrockを通じて米政府チームに提供開始しました。これは機密性の高いシステム向けのAI活用を推進するものです。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/a30f3088-0e65-40fb-a062-1c63ac84c6a2",
+        "relevance": "政府機関におけるAIモデルの利用状況やAWS GovCloudとの連携について、PMO/PjMO担当者は情報収集にご留意ください。",
+        "type": "news"
+      },
       {
         "date": "2026-11-30",
         "date_ja": "2026年11月30日（月）",
@@ -14372,6 +14460,51 @@
     ],
     "AWS最新情報": [
       {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "Aurora DSQL のクエリ統計で遅いクエリやコストのかかるクエリを見つける",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/use-query-statistics-to-find-slow-and-expensive-queries-in-aurora-dsql/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "Aurora DSQL 用 MCP ツール: クエリの実行とスキーマの管理",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/mcp-tools-for-amazon-aurora-dsql-query-execution-and-schema-management/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "エージェントスキル、プラグイン、MCP を使ってノーコードで Aurora DSQL 上に AI アプリを構築する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/building-a-no-code-ai-app-on-amazon-aurora-dsql-with-agent-skills-plugins-and-mcp/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "第 2 回: 電子カルテ SaaS のはじめ方 — AWS で考えるマルチテナント設計の選択肢",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/emr-saas-multitenant-design-japan/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "週刊生成AI with AWS – 2026年11月23日週",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261123/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-11-28",
         "date_ja": "2026年11月28日（土）",
         "title": "AWS Network Firewall のコンテキスト対応ルールのご紹介: IP アドレスではなく AWS リソースに基づくトラフィック照合",
@@ -19783,6 +19916,24 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "セイコーグループ: Mandiant Threat Defense と Google Security Operations で、セキュリティ強化と利便性向上、コスト最適化を同時に追求",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/mandiant-threat-defense-google-security-operations/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "November 30, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#November_30_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-11-28",
         "date_ja": "2026年11月28日（土）",
         "title": "日立グループが ChromeOS 端末で描く、新しい働き方",
@@ -23662,6 +23813,15 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "【さくらのレンタルサーバ取次店制度】オンラインコミュニティ「SAKURA CONNECT＋」開設のお知らせ",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/11/30/1968226336/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-11-28",
         "date_ja": "2026年11月28日（土）",
         "title": "[障害] さくらのクラウド イベントログの一部",
@@ -25121,6 +25281,36 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "AI&D(AI Center of Excellence & Governance)、AI・データガバナンスの求人情報",
+        "summary": "AI Center of Excellence & Governance (AI&D) では、AI・データガバナンスを推進するための求人情報が出ています。この支援チームが中核となり、人材育成やAI・データ基盤構築チームと連携してプロジェクトを進めます。",
+        "source": "casematch.jp",
+        "url": "https://casematch.jp/job-postings/46e4175b-f560-43a7-9372-440cf6601dc3/",
+        "relevance": "AI・データガバナンス体制の構築や、推進体制の整備について、PMO/PjMO担当者は参考にしてください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "AI時代のデジタル・ワークプレイス戦略、AI導入は「ツール配備」で終わらない",
+        "summary": "生成AIやAIエージェントの導入が進む一方で、企業の対応はツール配備に留まりがちです。AIの価値を業務成果に繋げるためには、組織、ガバナンス、評価体制の構築が不可欠であることが示されています。",
+        "source": "businessnetwork.jp",
+        "url": "https://businessnetwork.jp/article/37471/",
+        "relevance": "AI導入における組織体制やガバナンス構築の重要性について、PMO/PjMO担当者は参考にご確認ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-01",
+        "date_ja": "2026年12月1日（火）",
+        "title": "AI生成コード量、人のレビュー追いつかず。約7割のエンジニアが「十分に理解できない」現状",
+        "summary": "AIが生成するコード量が人のレビュー能力を超え、約7割のエンジニアがAI生成コードを十分に理解できない状況にあることが示されています。AIエージェント型ソフトウェア開発におけるガバナンスの必要性が指摘されています。",
+        "source": "prtimes.jp",
+        "url": "https://prtimes.jp/main/html/rd/p/000000006.000194489.html",
+        "relevance": "AI生成コードのレビュー体制やガバナンスのあり方について、PMO/PjMO担当者は検討をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-11-30",
         "date_ja": "2026年11月30日（月）",
@@ -26739,19 +26929,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 178,
+    "セキュリティ": 180,
     "その他": 198,
-    "行政AI": 40,
+    "行政AI": 41,
     "行政DX": 52,
-    "AI活用": 571,
+    "AI活用": 577,
     "クラウド/インフラ": 159,
     "制度/ガイドライン": 134,
     "自治体DX事例": 114,
-    "AWS最新情報": 601,
-    "Google Cloud最新情報": 375,
+    "AWS最新情報": 606,
+    "Google Cloud最新情報": 377,
     "働き方/業務改革": 50,
-    "さくらのクラウド最新情報": 162,
-    "AIガバナンス": 41,
+    "さくらのクラウド最新情報": 163,
+    "AIガバナンス": 44,
     "ガバメントクラウド": 10,
     "調達・契約": 28,
     "デジタル庁": 3,
@@ -26760,5 +26950,5 @@
     "行政DX事例": 1,
     "財務省": 38
   },
-  "updated_at": "2026-11-29T21:59:43.112Z"
+  "updated_at": "2026-12-01T05:25:16.977Z"
 }
