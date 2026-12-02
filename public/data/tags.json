@@ -2,6 +2,26 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
+        "summary": "JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開\n\n▶ 各府省庁は、TSUBAMEレポートの内容をサイバーセキュリティ対策の参考情報として確認。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "英国政府、AIで18行政機関から1300件超の脆弱性を発見、重大な欠陥はすべて修正済み",
+        "summary": "英国政府はAIを用いて18の行政機関から1300件超の脆弱性を発見し、重大な欠陥はすべて修正したと発表しました。個人情報侵害の証拠は見つかっていませんが、調査は継続されています。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/uk-ai-cyber-vulnerabilities/",
+        "relevance": "政府機関におけるAIのセキュリティ脆弱性管理について、PMO/PjMOの皆様は国内外の事例から対策をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-01",
         "date_ja": "2026年12月1日（火）",
         "title": "JVN: Siemens製品に対するアップデート（2026年11月）",
@@ -3751,6 +3771,15 @@
     ],
     "行政AI": [
       {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "ミニストップ、メルカリ、ご当地Suicaでも。マイナカードの便利な使い方（マイナチャレンジのお知らせ）",
+        "summary": "マイナカードの民間・行政での本人確認利用事例紹介（マイナチャレンジ）\n\n▶ 各府省庁は、マイナカードの本人確認機能の普及促進策を確認し、自省庁での活用可能性を検討。",
+        "source": "デジタル庁 note",
+        "url": "https://digital-gov.note.jp/n/na8a658bf5ff8",
+        "type": "government"
+      },
+      {
         "date": "2026-12-01",
         "date_ja": "2026年12月1日（火）",
         "title": "ミニストップ、メルカリ、ご当地Suicaでも。マイナカードの便利な使い方（マイナチャレンジのお知らせ）",
@@ -4611,6 +4640,56 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "マイクロソフト、法人向けCopilotを単体シートとして販売開始、Microsoft 365必須要件を撤廃",
+        "summary": "マイクロソフトは、法人向けCopilotをMicrosoft 365の必須要件なしで単体シートとして販売開始しました。日常利用者においてCopilotのコストは、Claudeより84%、ChatGPTより63%低いと主張しています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/c5ab82ec-332e-4f21-9b55-8f2f4a01666a",
+        "relevance": "AIツールの導入コストと効果について、PMO/PjMOの皆様はMicrosoft Copilotの提供形態と価格設定にご留意ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "三菱UFJ FG、AWSと連携しAI活用を加速、全従業員がAIを使いこなす「AIネイティブ企業」へ",
+        "summary": "三菱UFJフィナンシャル・グループ（FG）は、AWSと連携してAI活用を加速し、業務効率化を図っています。2017年から進めるクラウドファースト戦略に加え、AWSを主要AI基盤とし、全従業員がAIを使いこなす「AIネイティブ企業」を目指しています。",
+        "source": "minyu-net.com",
+        "url": "https://www.minyu-net.com/newspack/detail/2026120201000321",
+        "relevance": "民間企業におけるAI活用による業務改革事例として、PMO/PjMOの皆様はAWSとの連携による効果をご参考ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "社内のAI利用状況を可視化するダッシュボード提供、AI推進担当者の悩み解消に",
+        "summary": "Google WorkspaceのGeminiやClaudeなどのAI活用が進む中、社内のAI利用状況を可視化するダッシュボードの提供が開始されました。AI推進のキーマン探しや、ガバナンス・セキュリティの不安解消に役立つとされています。",
+        "source": "news.nicovideo.jp",
+        "url": "https://news.nicovideo.jp/watch/nw20069925?news_ref=top_newComments",
+        "relevance": "組織的なAI活用推進におけるガバナンスと可視化の重要性について、PMO/PjMOの皆様は利用状況管理ツールの導入をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "OpenAI、サイバー防御AI「GPT-6.2 Cyber」をAWSで提供開始、AIエージェントの暴走防止サービスも発表",
+        "summary": "OpenAIはAWSとの協業拡大を発表し、サイバー防御向け新モデル「GPT-6.2 Cyber」をAmazon Bedrockで提供します。また、自律的に業務を代行するAIエージェントの暴走を防ぐサービスも発表されました。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/188952",
+        "relevance": "AIエージェントのセキュリティリスク管理と、サイバー防御AIの活用について、PMO/PjMOの皆様は連携体制と最新技術動向をご確認ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "自治体職員向け業務用AIエージェント「ジチタスク」が10業務で先行提供開始",
+        "summary": "イマクリエは、自治体職員向けの業務用AIエージェント「ジチタスク」を開発し、公用文チェックなど10業務に対応するβ版の先行提供を開始しました。全国150以上の自治体を支援し、100以上で行政向け生成AIツールの導入・運用を支援しています。",
+        "source": "prtimes.jp",
+        "url": "https://prtimes.jp/main/html/rd/p/000000210.000047071.html",
+        "relevance": "行政機関でのAI活用事例として、PMO/PjMOの皆様は「ジチタスク」のような自治体向けソリューションの導入効果についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-01",
         "date_ja": "2026年12月1日（火）",
@@ -10384,6 +10463,26 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "AWS、自社AIチップ「Trainium4」の性能を10倍に向上、Nvidia GPUを200万枚追加",
+        "summary": "Amazon Web Services（AWS）は、来年下期に供給予定の自社AI半導体「Trainium4」の演算性能を従来品比で10倍に引き上げ、今後2年間でNvidiaのGPUを200万枚追加する計画です。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/d2dcc049-6d09-46d5-9346-513a210aa450",
+        "relevance": "AIインフラの進化動向として、PMO/PjMOの皆様はAWSのAIチップ開発とGPU調達戦略についてご留意ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "デジタル庁のAI基盤「ガバメントAI源内」、Google Cloud対応の独自構成が公開",
+        "summary": "デジタル庁が公開したOSS「ガバメントAI 源内」について、Google Cloud上での動作構成がG-genによって構築・公開されました。AWS前提だった政府AI基盤のGoogle Cloud対応が進められています。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=000000220.000094022&g=prt",
+        "relevance": "ガバメントクラウドのマルチベンダー対応状況について、PMO/PjMOの皆様は最新動向をご確認いただくことを推奨します。",
+        "type": "news"
+      },
+      {
         "date": "2026-11-30",
         "date_ja": "2026年11月30日（月）",
         "title": "アマゾン、AWSの受注残高とAI投資計画",
@@ -13317,6 +13416,16 @@
       }
     ],
     "自治体DX事例": [
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "東京都が「Tokyo DX / AX Connect Day 2026」開催、Microsoft 365 Copilotによる自治体業務変革に焦点",
+        "summary": "東京都は「Tokyo DX / AX Connect Day 2026」を開催し、Microsoft 365 Copilotによる自治体業務の変革や、生成AIプラットフォームについて発表しました。区市町村リーグや行政サービス部門、業務改革部門の事例も紹介されました。",
+        "source": "metro.tokyo.lg.jp",
+        "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120205",
+        "relevance": "行政DX推進におけるAI活用事例として、PMO/PjMOの皆様はMicrosoft 365 Copilotによる業務改革の効果についてご参考ください。",
+        "type": "news"
+      },
       {
         "date": "2026-11-30",
         "date_ja": "2026年11月30日（月）",
@@ -19916,6 +20025,51 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "Chrome Enterprise が提供する医療テクノロジー保護機能の拡充",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/chrome-enterprise/chrome-enterprise-brings-more-protections-to-healthcare-technologies/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "Google、2026 年 Gartner® Magic Quadrant™ のセキュリティ情報およびイベント管理部門でリーダーに選出",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "信頼と制御を実現: Google Workspace と Google Cloud における次世代 AI エージェント活用を強力に支援",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/identity-security/deploying-agents-safely-in-your-enterprise/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "変更を迅速にテスト: データベース センターにエージェント評価を導入",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "GKE のアンビエント ネットワーキングのご紹介",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-01",
         "date_ja": "2026年12月1日（火）",
         "title": "セイコーグループ: Mandiant Threat Defense と Google Security Operations で、セキュリティ強化と利便性向上、コスト最適化を同時に追求",
@@ -23813,6 +23967,33 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "「さくらのレンタルサーバ取次店制度約款」改定のお知らせ",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/01/1968226333/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "「オープンソースカンファレンス2026 Okinawa」にて弊社メンバーが登壇・ブース出展を行います",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/01/1968226441/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "「ことならテックカンファレンス2026」にて社長室 島袋が登壇します",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/01/1968226444/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-01",
         "date_ja": "2026年12月1日（火）",
         "title": "【さくらのレンタルサーバ取次店制度】オンラインコミュニティ「SAKURA CONNECT＋」開設のお知らせ",
@@ -25281,6 +25462,16 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-02",
+        "date_ja": "2026年12月2日（水）",
+        "title": "エンタープライズAIのガバナンス、推論パフォーマンス、可用性を向上させるNeutree 1.3リリース",
+        "summary": "Arcfraは、エンタープライズAIのガバナンス、推論パフォーマンス、可用性を向上させるNeutree 1.3をリリースしました。Dell AI Data Platformの強化とも連携し、信頼できるデータ、高速処理、ガバナンスの効いたアクセスが重要視されています。",
+        "source": "kyodonewsprwire.jp",
+        "url": "https://kyodonewsprwire.jp/release/202612011406",
+        "relevance": "AIシステム導入におけるガバナンス強化の必要性について、PMO/PjMOの皆様は最新のAIガバナンスソリューションをご確認ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-01",
         "date_ja": "2026年12月1日（火）",
@@ -26929,19 +27120,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 180,
+    "セキュリティ": 182,
     "その他": 198,
-    "行政AI": 41,
+    "行政AI": 42,
     "行政DX": 52,
-    "AI活用": 577,
-    "クラウド/インフラ": 159,
+    "AI活用": 582,
+    "クラウド/インフラ": 161,
     "制度/ガイドライン": 134,
-    "自治体DX事例": 114,
+    "自治体DX事例": 115,
     "AWS最新情報": 606,
-    "Google Cloud最新情報": 377,
+    "Google Cloud最新情報": 382,
     "働き方/業務改革": 50,
-    "さくらのクラウド最新情報": 163,
-    "AIガバナンス": 44,
+    "さくらのクラウド最新情報": 166,
+    "AIガバナンス": 45,
     "ガバメントクラウド": 10,
     "調達・契約": 28,
     "デジタル庁": 3,
@@ -26950,5 +27141,5 @@
     "行政DX事例": 1,
     "財務省": 38
   },
-  "updated_at": "2026-12-01T05:25:16.977Z"
+  "updated_at": "2026-12-02T12:49:41.296Z"
 }
