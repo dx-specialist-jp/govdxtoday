@@ -2,6 +2,26 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "生成AIが変える自治体のサイバーセキュリティ対策",
+        "summary": "生成AIが自治体のサイバーセキュリティ対策に活用される可能性が示唆されており、セキュリティと利便性の両立が求められています。",
+        "source": "active.nikkeibp.co.jp",
+        "url": "https://active.nikkeibp.co.jp/atcl/sp/b/26/11/25/01192/",
+        "relevance": "自治体におけるAI活用とサイバーセキュリティ対策の連携についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "米政府、AI進化による暗号技術への脅威に対応し耐量子暗号への移行を推進",
+        "summary": "米政府はAIの進化が既存の暗号技術に脅威を与えうるとして、耐量子計算機暗号（PQC）への移行を主要テック企業8社と共に推進しており、共同声明を発表しました。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+        "relevance": "AIの進化がもたらすサイバーセキュリティリスクと、耐量子暗号への移行の必要性についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-02",
         "date_ja": "2026年12月2日（水）",
         "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
@@ -4640,6 +4660,56 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "法人向けAI研修、Claude・Microsoft 365 Copilot・ChatGPT等に対応",
+        "summary": "法人向けAI研修において、Claude、Microsoft 365 Copilot、ChatGPTなど、主要な生成AIツールに対応したコースが提供されています。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=000000011.000113226&g=prt",
+        "relevance": "職員のAIリテラシー向上を目的とした研修プログラムの選定にあたり、提供されているAIツールについてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "AWS、AIエージェント向け新機能でコンテキスト共有・コスト抑制・ID管理を強化",
+        "summary": "AWSはAIエージェントのクラウド設計に変化をもたらす新機能として、コンテキスト共有、コスト抑制、ID管理の強化を発表し、AIエージェントの活用を推進しています。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/188950",
+        "relevance": "AIエージェントの運用効率化とセキュリティ強化を目的としたAWSの新機能についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "Google、リアルタイム音声対話・翻訳向けAIモデル「Gemini 4 Live」を提供開始",
+        "summary": "Googleは、音声応答0.39秒、70超言語の音声翻訳に対応する「Gemini 4 Live」を発表し、リアルタイムの音声対話や翻訳機能の向上を図っています。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/google-gemini-4-live-translate/",
+        "relevance": "リアルタイム音声対話や多言語翻訳におけるAI活用事例として、Google Gemini 4 Liveの機能についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "AWS、AIエージェントの逸脱動作を自動制御する新機能を提供",
+        "summary": "AWSはAIエージェントの不正やルール逸脱を自動で阻止する「AWS Greenlight」のプレビュー版をリリースし、機密性の高いワークロードにおける統制強化を目指しています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/38b92993-74fc-4c9b-9bf6-99c025717633",
+        "relevance": "AIエージェントのガバナンス強化策として、AWSの自動推論による制御機能についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "AWS、政府機関向けにAnthropicのAIモデル「Claude」のオンプレミス提供を開始",
+        "summary": "AWSは、政府機関や金融機関など、機密データを外部に送信せずにAIを利用したい顧客向けに、AnthropicのAIモデル「Claude」を自社データセンターで稼働させるサービスを開始しました。",
+        "source": "japan.cnet.com",
+        "url": "https://japan.cnet.com/article/35255772/",
+        "relevance": "機密性の高いデータを扱う政府システムへのAI導入における、オンプレミス提供の選択肢についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-02",
         "date_ja": "2026年12月2日（水）",
@@ -10463,6 +10533,26 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "AWSトレーニング、国産クラウド、Google Cloud Partner",
+        "summary": "AWSではAIを活用したスペック駆動開発のトレーニングが提供され、国産パブリッククラウド「さくらのクラウド」がインフラ基盤として選択肢となり、NTTインテグレーションはGoogle Cloud Partnerとして表彰されました。",
+        "source": "news.nicovideo.jp",
+        "url": "https://news.nicovideo.jp/watch/nw20077872?news_ref=top_newComments",
+        "relevance": "クラウドインフラの選定や、AWS等のトレーニング導入にあたり、最新の動向についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "政府、AIデータセンターの電力需要に対応へ GPU増強の動き",
+        "summary": "政府はAIデータセンターの10GW超の投資需要に対応する方針を示し、AWSはNVIDIAのGPUを2年間で200万基追加するなど、AIインフラの拡充が進んでいます。",
+        "source": "news.mynavi.jp",
+        "url": "https://news.mynavi.jp/techplus/article/20261203-5468962/",
+        "relevance": "AIインフラの拡大に伴う電力需要や、それに伴うAWS等のGPU増強の動向についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-02",
         "date_ja": "2026年12月2日（水）",
         "title": "AWS、自社AIチップ「Trainium4」の性能を10倍に向上、Nvidia GPUを200万枚追加",
@@ -14568,6 +14658,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "Amazon Ergo が Kiro で利用可能に",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/ergo/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "KDDI が Ponta パスの商用開発で AI-DLC を実践、API 17 本を 5 営業日で開発",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "AWS はより高い水準のセキュリティを実現可能にします",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-is-making-a-higher-standard-of-security-possible/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "AWS はより野心的なエージェントの実現に向けて構築",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-builds-for-more-ambitious-agents/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "ポスト量子暗号 (PQC) の導入を加速",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/accelerating-the-adoption-of-post-quantum-cryptography/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-01",
         "date_ja": "2026年12月1日（火）",
@@ -20025,6 +20160,51 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "AlloyDB の新しい AI 関数、ai.classify と ai.extract のご紹介",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/databases/ai-classify-and-ai-extract-functions-in-alloydb-ai/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "lemonflow が Gemma と TPU を使用して EV 充電用のリアルタイム エージェントを構築した方法",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/startups/building-real-time-agents-for-ev-charging-using-gemma-and-tpus/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "Managed Service for Apache Spark 4.0 の新機能",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "Vodafone が Data Engineering Agent を活用してデータ パイプラインを改善した事例",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "Google Cloud で AlloyDB for PostgreSQL と GKE を使用して DynaPORT をモダナイズ",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/databases/dynaport-modernizes-with-alloydb/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-02",
         "date_ja": "2026年12月2日（水）",
         "title": "Chrome Enterprise が提供する医療テクノロジー保護機能の拡充",
@@ -23967,6 +24147,15 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "「さくらのクラウドサービス約款」改定のお知らせ",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/03/1968226439/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-02",
         "date_ja": "2026年12月2日（水）",
         "title": "「さくらのレンタルサーバ取次店制度約款」改定のお知らせ",
@@ -25462,6 +25651,16 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-04",
+        "date_ja": "2026年12月4日（金）",
+        "title": "生成AI活用におけるガバナンス強化とセキュリティリスクへの対応",
+        "summary": "生成AI活用におけるガバナンス強化の必要性が高まる中、個人情報・機密情報の入力防止や、AIへの過度な依存によるセキュリティスキル低下への対応が課題となっています。",
+        "source": "news.nicovideo.jp",
+        "url": "https://news.nicovideo.jp/watch/nw20080477?news_ref=watch_20_nw19369873",
+        "relevance": "生成AI利用におけるガバナンス構築と、それに伴うセキュリティリスク低減策についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-02",
         "date_ja": "2026年12月2日（水）",
@@ -27120,19 +27319,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 182,
+    "セキュリティ": 184,
     "その他": 198,
     "行政AI": 42,
     "行政DX": 52,
-    "AI活用": 582,
-    "クラウド/インフラ": 161,
+    "AI活用": 587,
+    "クラウド/インフラ": 163,
     "制度/ガイドライン": 134,
     "自治体DX事例": 115,
-    "AWS最新情報": 606,
-    "Google Cloud最新情報": 382,
+    "AWS最新情報": 611,
+    "Google Cloud最新情報": 387,
     "働き方/業務改革": 50,
-    "さくらのクラウド最新情報": 166,
-    "AIガバナンス": 45,
+    "さくらのクラウド最新情報": 167,
+    "AIガバナンス": 46,
     "ガバメントクラウド": 10,
     "調達・契約": 28,
     "デジタル庁": 3,
@@ -27141,5 +27340,5 @@
     "行政DX事例": 1,
     "財務省": 38
   },
-  "updated_at": "2026-12-02T12:49:41.296Z"
+  "updated_at": "2026-12-03T16:59:17.335Z"
 }
