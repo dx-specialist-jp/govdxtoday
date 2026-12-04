@@ -2,6 +2,16 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "AIの進化による暗号技術への影響と、耐量子暗号への早期移行を促す米政府・IT大手による勧告",
+        "summary": "AIの進化により既存暗号技術の解読が早まる懸念から、米政府とIT大手は官民のサイバーセキュリティ強化を前倒しで進めるよう勧告し、耐量子暗号への早期移行を呼びかけています。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+        "relevance": "AIによる暗号解読リスクと、耐量子暗号への移行に関する米政府の動向について、今後のサイバーセキュリティ戦略への影響をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-04",
         "date_ja": "2026年12月4日（金）",
         "title": "生成AIが変える自治体のサイバーセキュリティ対策",
@@ -4660,6 +4670,46 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "政府、防衛産業をAIや無人機対応のため低利融資で支援、次期5年間で防衛費増額も視野",
+        "summary": "政府は、AIや無人機などの成長分野に資金供給し、防衛力強化と経済活動の両立を図るため、防衛産業を低利融資で支援します。次期5年間では防衛費を70兆円前後への増額も視野に入れています。",
+        "source": "topics.smt.docomo.ne.jp",
+        "url": "https://topics.smt.docomo.ne.jp/amp/article/kyodo_nor/business/kyodo_nor-2026120401000892",
+        "relevance": "防衛産業へのAI・無人機関連技術の活用支援について、他分野への応用可能性や、技術開発・調達に関わるPMO/PjMOの留意点をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "質問するだけで制度を探せるAI駆動開発サイトのデモ公開",
+        "summary": "東京都の公開資料を基に、質問するだけで必要な制度を探せるAI駆動開発サイトの技術デモが公開されました。Claude CodeとMCPを組み合わせ、行政DXを目指すものです。",
+        "source": "note.kuroco.app",
+        "url": "https://note.kuroco.app/n/n7bfd41187bda",
+        "relevance": "AI駆動開発による行政情報検索ツールのデモについて、国民や職員の利便性向上に繋がる可能性や、類似システムの開発・導入をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "NEC、Anthropicの「Claude Code」を活用したモダナイゼーションサービスを提供開始、開発工数削減へ",
+        "summary": "NECは、Anthropicの「Claude Code」を活用し、既存システム分析からコード生成・変換までをAIで行うモダナイゼーションサービスを12月から提供開始します。これにより、実装・テスト工数を最大7割削減することを目指します。",
+        "source": "news.mynavi.jp",
+        "url": "https://news.mynavi.jp/techplus/article/20261204-5464631/",
+        "relevance": "「Claude Code」を活用したNECのシステム刷新サービスについて、AI駆動開発によるプロジェクト効率化や、AI-Human協働開発体制の構築についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "AWS、業務向けAIサービス「AWS Quick」にオフィスソフト機能追加、機密データを社外に出さずAI活用可能に",
+        "summary": "AWSは、業務向けAIサービス「AWS Quick」にオフィスソフト機能を追加し、従業員やAIとの共同編集を可能にします。また、金融機関や政府機関向けに、機密データを社外へ出さずに最先端AIを利用できるオンプレミス提供も拡充します。",
+        "source": "xtech.nikkei.com",
+        "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12213/",
+        "relevance": "AWSのAIサービス機能拡充やオンプレミス提供について、既存システムとの連携やセキュリティ要件との適合性をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-04",
         "date_ja": "2026年12月4日（金）",
@@ -10533,6 +10583,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "デジタル庁、「さくらのクラウド」を国産ガバメントクラウドとして採用",
+        "summary": "デジタル庁は、政府共通のクラウドサービス利用環境であるガバメントクラウドとして、さくらインターネットの「さくらのクラウド」の採用を本格化させます。これにより、国産クラウドの活用が進みます。",
+        "source": "dempa-digital.com",
+        "url": "https://dempa-digital.com/article/732812",
+        "relevance": "「さくらのクラウド」のガバメントクラウドとしての採用状況について、既存・新規プロジェクトにおける活用可能性をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-04",
         "date_ja": "2026年12月4日（金）",
         "title": "AWSトレーニング、国産クラウド、Google Cloud Partner",
@@ -13507,6 +13567,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "ネットワンシステムズ、福岡県自治体向け情報セキュリティクラウドの構築・移行業務を受注",
+        "summary": "ネットワンシステムズは、福岡県の自治体情報セキュリティクラウドの構築・移行業務を受注しました。システム全体の設計・構築・保守を担当し、高度なセキュリティ機能を提供します。",
+        "source": "enterprisezine.jp",
+        "url": "https://enterprisezine.jp/news/detail/25655",
+        "relevance": "福岡県における自治体情報セキュリティクラウドの構築事例について、他自治体への横展開の可能性や、PMOとしてのプロジェクト遂行体制をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-02",
         "date_ja": "2026年12月2日（水）",
         "title": "東京都が「Tokyo DX / AX Connect Day 2026」開催、Microsoft 365 Copilotによる自治体業務変革に焦点",
@@ -14658,6 +14728,24 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "AWS DevOps Agent から AWS Ops Agent への進化",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "AWS がデベロッパーのためにアイデアからアプリケーションまでの新しい道筋を構築",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-builds-new-paths-from-idea-to-app-for-developers/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-04",
         "date_ja": "2026年12月4日（金）",
@@ -20160,6 +20248,51 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "Google Kubernetes Engine クラスタの IPv6 による大規模 AI / ML ワークロードのスケーリング",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/networking/run-aiml-workloads-on-ipv6-only-gke-clusters/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "警視庁「特別捜査官等研究会」に Google Cloud が登壇──捜査・業務を変革する AI エージェントと最前線の脅威インテリジェンス",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/threat-intelligence/generative-ai-and-threat-intelligence-transforming-investigations-and-operations-2026/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "ニトリホールディングス: BigQuery のエージェントや会話型分析機能でデータ基盤の進化し、全社活用を加速",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/nitori-holdings-advances-its-data-infrastructure-through-agents-and-conversational-analytics/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "モダナイゼーションへの架け橋: IDC Market Note に見る「Google の Cameyo」の評価",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/chrome-enterprise/a-bridge-to-modernization-what-idcs-market-note-says-about-cameyo-by-google/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "December 04, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_04_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-04",
         "date_ja": "2026年12月4日（金）",
         "title": "AlloyDB の新しい AI 関数、ai.classify と ai.extract のご紹介",
@@ -24147,6 +24280,15 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "「さくらのクラウド」がガバメントクラウドとしてデジタル庁の「サービス紹介サイト」に採用",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/12/04/1968226460/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-04",
         "date_ja": "2026年12月4日（金）",
         "title": "「さくらのクラウドサービス約款」改定のお知らせ",
@@ -25652,6 +25794,26 @@
     ],
     "AIガバナンス": [
       {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "AIガバナンスにおけるAIの進化と既存暗号技術への影響、内部通報・利益相反リスク検知の重要性",
+        "summary": "AIの進化が既存暗号技術の安全性に影響を与える懸念がある中、AIガバナンスにおいては、AIによる内部通報・利益相反リスクの検知や、記録の透明性・通報しやすさを高める仕組み作りが重要視されています。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=2026120404244&g=int",
+        "relevance": "AIガバナンスの観点から、AIの進化による暗号技術への影響と、リスク検知・管理体制の構築についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "F5、AIエージェントのセキュリティとガバナンス強化のためZenityを買収",
+        "summary": "F5は、AIエージェントのセキュリティとガバナンスを手がけるZenityを買収し、権限内でのAIエージェントの誤った行動を防ぐ機能統合を目指します。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189046",
+        "relevance": "AIエージェントのガバナンス強化に関するF5の買収動向について、行政におけるAI導入時のリスク管理や、ガバナンス体制構築の参考としてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-04",
         "date_ja": "2026年12月4日（金）",
         "title": "生成AI活用におけるガバナンス強化とセキュリティリスクへの対応",
@@ -26672,6 +26834,16 @@
     ],
     "プロジェクト管理": [
       {
+        "date": "2026-12-05",
+        "date_ja": "2026年12月5日（土）",
+        "title": "政府、基金のガバナンス強化に向けた方向性を決定",
+        "summary": "政府は行政改革推進会議で、各省庁所管の基金について、管理の透明化・適正化を進め、長期間滞留している資金は国庫に返納する方針を決定しました。",
+        "source": "news.livedoor.com",
+        "url": "https://news.livedoor.com/article/detail/32979910/",
+        "relevance": "基金のガバナンス強化に関する政府方針について、PMO/PjMOとして関連するプロジェクトにおける資金管理や透明性確保の観点からご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-11-26",
         "date_ja": "2026年11月26日（木）",
         "title": "複数企業、Google Cloud Partner Top Engineer / All-stars を多数受賞",
@@ -27319,26 +27491,26 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 184,
+    "セキュリティ": 185,
     "その他": 198,
     "行政AI": 42,
     "行政DX": 52,
-    "AI活用": 587,
-    "クラウド/インフラ": 163,
+    "AI活用": 591,
+    "クラウド/インフラ": 164,
     "制度/ガイドライン": 134,
-    "自治体DX事例": 115,
-    "AWS最新情報": 611,
-    "Google Cloud最新情報": 387,
+    "自治体DX事例": 116,
+    "AWS最新情報": 613,
+    "Google Cloud最新情報": 392,
     "働き方/業務改革": 50,
-    "さくらのクラウド最新情報": 167,
-    "AIガバナンス": 46,
+    "さくらのクラウド最新情報": 168,
+    "AIガバナンス": 48,
     "ガバメントクラウド": 10,
     "調達・契約": 28,
     "デジタル庁": 3,
     "調達/契約": 14,
-    "プロジェクト管理": 27,
+    "プロジェクト管理": 28,
     "行政DX事例": 1,
     "財務省": 38
   },
-  "updated_at": "2026-12-03T16:59:17.335Z"
+  "updated_at": "2026-12-04T22:17:21.690Z"
 }
