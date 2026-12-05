@@ -2,6 +2,26 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "IPA「サイバーセキュリティお助け隊サービス」実証事業への採択",
+        "summary": "IPAの「サイバーセキュリティお助け隊サービス（新類型）」実証事業に採択されたことが報じられています。また、生成AIの法的留意点に関するセミナーも開催されます。",
+        "source": "newprinet.co.jp",
+        "url": "https://www.newprinet.co.jp/%E3%83%AA%E3%82%B3%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-ipa%E5%AE%9F%E8%A8%BC%E4%BA%8B%E6%A5%AD%E3%81%AB%E6%8E%A1%E6%8A%9E",
+        "relevance": "PMO/PjMOの皆様は、IPAのサイバーセキュリティ支援サービスや、生成AIに関する法的留意点についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "AIによる暗号解読の進展と政府機関における暗号移行の加速指示",
+        "summary": "AIによる暗号解読技術の進展を受け、NSAは政府機関に暗号移行の加速を指示しました。耐量子暗号への移行前倒しも表明されています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/3e633ec064a1c751",
+        "relevance": "PMO/PjMOの皆様は、AIの進展がもたらす暗号技術への影響と、それに伴う政府機関のシステム移行計画についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-05",
         "date_ja": "2026年12月5日（土）",
         "title": "AIの進化による暗号技術への影響と、耐量子暗号への早期移行を促す米政府・IT大手による勧告",
@@ -4670,6 +4690,46 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "Googleの音声AI「Gemini 4 Live」と翻訳モデルの発表",
+        "summary": "Googleは、リアルタイム音声対話モデル「Gemini 4 Live」とリアルタイム音声翻訳モデル「Gemini 4 Live Translate」を発表しました。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189056",
+        "relevance": "PMO/PjMOの皆様は、Googleの最新AI技術動向と、行政業務への応用可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "AIガバナンスの重要性と多角的な動向",
+        "summary": "AIガバナンスの重要性が強調されており、AI兵器やサイバー混乱への警告、国際協定の呼びかけ、中国のAI＋天然資源ロードマップ策定、AIエージェントの脅威対抗、AIチップ密輸問題などが報じられています。",
+        "source": "tbs.co.jp",
+        "url": "https://www.tbs.co.jp/TBS-review/archive/202612061/",
+        "relevance": "PMO/PjMOの皆様は、AIの進化に伴うリスク管理と、国内外におけるAIガバナンスの最新動向についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "Claude Codeによる基幹システム刷新支援とfreeeのAIガバナンス協会加入",
+        "summary": "NECがClaude Codeを活用し、基幹システム刷新でコーディング・テスト工数を約70％削減する支援を開始しました。また、freeeは一般社団法人AIガバナンス協会に加入しました。",
+        "source": "mediadogs.jp",
+        "url": "https://mediadogs.jp/2026/12/05/nec-claude-code-modernization/",
+        "relevance": "PMO/PjMOの皆様は、生成AIを活用したシステム開発効率化の事例や、AIガバナンス体制構築の動向についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "行政相談システムにおけるAI活用と業務効率化の事例",
+        "summary": "5億円超の開発費用をかけた行政相談システムと同等の機能がAIで短時間で作成可能であるとの問題提起があり、AIが24時間稼働で業務を代替し、年収2000万円を実現した事例も紹介されています。",
+        "source": "news.tv-asahi.co.jp",
+        "url": "https://news.tv-asahi.co.jp/news_politics/articles/photos/900205974.html",
+        "relevance": "PMO/PjMOの皆様は、AI活用による行政サービスの開発効率化や業務改革の可能性についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-05",
         "date_ja": "2026年12月5日（土）",
@@ -10583,6 +10643,26 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "ガバメントクラウド活用とSAP S/4HANA Cloud導入支援",
+        "summary": "デジタル庁が「さくらのクラウド」を採用し、国産ガバメントクラウド活用が本格始動しました。また、SAP S/4HANA Cloud導入支援の2モデル提供が開始されました。",
+        "source": "japan.zdnet.com",
+        "url": "https://japan.zdnet.com/article/35255580/",
+        "relevance": "PMO/PjMOの皆様は、ガバメントクラウドの活用状況や、クラウドERP導入支援の最新動向についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "政府戦略に基づく約3兆円規模の新データセンター計画",
+        "summary": "政府戦略に基づき、AirTrunkが日本国内に約3兆円を投じてデータセンターを新設する計画が報じられています。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+        "relevance": "PMO/PjMOの皆様は、政府のデータセンター戦略と、それに伴うインフラ投資の動向についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-05",
         "date_ja": "2026年12月5日（土）",
         "title": "デジタル庁、「さくらのクラウド」を国産ガバメントクラウドとして採用",
@@ -13567,6 +13647,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "ふるさとチョイスガバメントクラウドファンディングの事例",
+        "summary": "神戸電鉄沿線を応援するクラウドファンディングが「ふるさとチョイスガバメントクラウドファンディング」として12月7日に開始されます。",
+        "source": "go2senkyo.com",
+        "url": "https://go2senkyo.com/seijika/186641/posts/1600572",
+        "relevance": "PMO/PjMOの皆様は、ガバメントクラウドファンディングの活用事例についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-05",
         "date_ja": "2026年12月5日（土）",
         "title": "ネットワンシステムズ、福岡県自治体向け情報セキュリティクラウドの構築・移行業務を受注",
@@ -14728,6 +14818,15 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "AWS が新たな調査で明らかにした、脅威アクターの標的として最も急増する AI システム",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-05",
         "date_ja": "2026年12月5日（土）",
@@ -23778,6 +23877,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2026-12-06",
+        "date_ja": "2026年12月6日（日）",
+        "title": "Copilot ChatとCopilot Coworkの契約業務での活用に関するセミナー開催",
+        "summary": "Copilot ChatとCopilot Coworkを契約業務で活用するための無料ウェブセミナーが開催されます。これらのツールは官公庁・自治体でも活用されています。",
+        "source": "news.nicovideo.jp",
+        "url": "https://news.nicovideo.jp/watch/nw20089293?news_ref=60_60",
+        "relevance": "PMO/PjMOの皆様は、Microsoft Copilotシリーズの契約業務への適用可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-11-29",
         "date_ja": "2026年11月29日（日）",
         "title": "デジタル庁、経済産業省等でのデジタル人材育成に関する検討会委員の活動",
@@ -27491,17 +27600,17 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 185,
+    "セキュリティ": 187,
     "その他": 198,
     "行政AI": 42,
     "行政DX": 52,
-    "AI活用": 591,
-    "クラウド/インフラ": 164,
+    "AI活用": 595,
+    "クラウド/インフラ": 166,
     "制度/ガイドライン": 134,
-    "自治体DX事例": 116,
-    "AWS最新情報": 613,
+    "自治体DX事例": 117,
+    "AWS最新情報": 614,
     "Google Cloud最新情報": 392,
-    "働き方/業務改革": 50,
+    "働き方/業務改革": 51,
     "さくらのクラウド最新情報": 168,
     "AIガバナンス": 48,
     "ガバメントクラウド": 10,
@@ -27512,5 +27621,5 @@
     "行政DX事例": 1,
     "財務省": 38
   },
-  "updated_at": "2026-12-04T22:17:21.690Z"
+  "updated_at": "2026-12-05T22:07:14.853Z"
 }
