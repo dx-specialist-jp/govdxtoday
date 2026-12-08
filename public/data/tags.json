@@ -2,6 +2,25 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "お知らせ：JPCERT/CC Eyes「2026年に観測した攻撃グループKimsukyによる攻撃活動」",
+        "summary": "JPCERT/CC Eyesが攻撃グループKimsukyの活動を公表\n\n",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "AIによる暗号解読の脅威と政府・企業間の危機感の温度差",
+        "summary": "AIが既存の暗号を破る脅威が現実化しており、AWSのCEOは脆弱性発見から攻撃までの速さを警告。米英政府とテック大手8社は耐量子計算機暗号への移行を促している。",
+        "source": "news.infoseek.co.jp",
+        "url": "https://news.infoseek.co.jp/article/toyokeizai_20261207_966548/",
+        "relevance": "AIによる暗号解読リスクを踏まえ、政府システムにおける暗号技術の脆弱性評価と対策の検討をご提案します。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-06",
         "date_ja": "2026年12月6日（日）",
         "title": "IPA「サイバーセキュリティお助け隊サービス」実証事業への採択",
@@ -4690,6 +4709,46 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "AI Copilot・Gemini等の性能比較と法人プランの学習利用",
+        "summary": "GitHub Copilot Fusionは全サービスに。法人プランでは学習に使わない明記は7プラン中7プラン。Gemini 4 NeonやClaude Opus 5.5の性能比較も行われている。",
+        "source": "article.auone.jp",
+        "url": "https://article.auone.jp/87378c15-4876-46a9-a2d4-f912e62ebf42",
+        "relevance": "AI CopilotやGemini等の法人向けプランにおける機能比較と、学習利用に関するポリシーの確認をご提案します。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "政府のAI活用行動計画決定と医療・建設分野での業務削減見込み",
+        "summary": "政府はAI・デジタル改革推進会議でAIの積極活用に向けた行動計画を決定。人手不足が深刻な医療や建設分野で、AI導入率5割、4.8万人分の業務削減を目指す。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189065",
+        "relevance": "政府のAI活用行動計画と、医療・建設分野における業務削減目標を踏まえ、自組織でのAI活用による生産性向上策の検討をご提案します。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "総務省・デジタル庁運営のGovbotと行政向け生成AI基盤「源内」の展開状況",
+        "summary": "総務省とデジタル庁が運営する行政相談チャットボットGovbotについて、デジタル庁は2026年5月に行政向け生成AI基盤「源内」の展開状況を発表した。",
+        "source": "coki.jp",
+        "url": "https://coki.jp/article/column/99943/",
+        "relevance": "行政相談チャットボットの運用状況と、行政向け生成AI基盤の展開状況に関する情報共有の検討をご提案します。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "生成AIの法人利用におけるリスクとガバナンス策定の重要性",
+        "summary": "法人向け生成AIプランの比較が困難な中、IPAは生成AIの導入状況を調査。Microsoft 365 Copilotのセキュリティリスクも指摘されており、AIガバナンスの策定が求められている。",
+        "source": "prtimes.jp",
+        "url": "https://prtimes.jp/main/html/rd/p/000000025.000176535.html",
+        "relevance": "生成AIの法人利用におけるリスク評価と、利用ガイドライン・AIガバナンスの策定の検討をご提案します。",
+        "type": "news"
+      },
       {
         "date": "2026-12-07",
         "date_ja": "2026年12月7日（月）",
@@ -10683,6 +10742,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "AWS・Azure等のクラウド活用における協業拡大とセキュリティ・ガバナンス",
+        "summary": "SalesforceはAWSとの協業を拡大しエンタープライズAIワークフローを加速。日立製作所はAzure、AWS等のパブリッククラウドを活用した基盤開発に携わる。VSTECSは中国政府系企業との資本関係が判明。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/nvidia-partner-china-ties/",
+        "relevance": "AWS、Azure等のパブリッククラウド活用における協業拡大や、政府系資本との関係、システム開発におけるセキュリティ・ガバナンスの確認をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-07",
         "date_ja": "2026年12月7日（月）",
         "title": "ガバメントクラウド移行支援とAI活用、AWSのオンプレミス提供",
@@ -13707,6 +13776,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "自治体・行政機関におけるClaude、Gemini等の生成AI活用事例とサービス展開",
+        "summary": "全国12自治体がClaudeの行政実務での活用を検証し成果を報告。徳島県庁ではGeminiやPythonによる内製開発が現場を救い、NECはClaude Codeを活用したシステム刷新サービスを開始した。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
+        "relevance": "生成AIの自治体・行政機関における活用事例を踏まえ、自組織でのAI導入可能性と関連サービスの検討をご提案します。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-06",
         "date_ja": "2026年12月6日（日）",
         "title": "ふるさとチョイスガバメントクラウドファンディングの事例",
@@ -14878,6 +14957,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "AWS IAM が AI エージェントとワークロードごとに一意のアイデンティティを付与する機能を提供開始 (プレビュー)",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/introducing-aws-credential-daemon/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "今月の AWS DevOps Agent: 2026 年 11 月",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/this-month-in-aws-devops-agent-november-2026/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "週刊生成AI with AWS – re:Invent 2026 特別号 part 1",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-1/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "週刊AWS – re:Invent 2026 特別号 part 2",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-2/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-06",
         "date_ja": "2026年12月6日（日）",
@@ -20407,6 +20531,24 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/hitachi-power-solutions-automates-ai-agent-development-with-gemini/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "December 07, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_07_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-07",
         "date_ja": "2026年12月7日（月）",
         "title": "December 06, 2026",
@@ -23946,6 +24088,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "AIエージェント・生成AI導入による業務改革とクラウド基盤のガバナンス強化",
+        "summary": "三菱食品はAIエージェント事例アワードでファイナリストに選出。SalesforceはAWSとの協業でエンタープライズAIワークフローを加速。MUFGはAIエージェントによる業務削減やクラウド基盤のガバナンス強化を進めている。",
+        "source": "news.infoseek.co.jp",
+        "url": "https://news.infoseek.co.jp/article/shokuhin_161291/",
+        "relevance": "AIエージェントや生成AIの活用による業務改革と、クラウド基盤のガバナンス強化の進め方についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-06",
         "date_ja": "2026年12月6日（日）",
         "title": "Copilot ChatとCopilot Coworkの契約業務での活用に関するセミナー開催",
@@ -24457,6 +24609,24 @@
       }
     ],
     "さくらのクラウド最新情報": [
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "ローカルLLMの業務活用を解説する書籍「業務に組み込むためのローカルLLM入門」発売のお知らせ",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/07/1968226463/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "株式会社QTmediaとビジネス活動をサポートする「さくらのレンタルサーバビジネスソリューション」の取り組みについて合意",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/alliance/2026/12/07/1968226448/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-05",
         "date_ja": "2026年12月5日（土）",
@@ -25971,6 +26141,16 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-08",
+        "date_ja": "2026年12月8日（火）",
+        "title": "AIガバナンスとAIエージェントの安全な業務組み込みに関するサービスと動向",
+        "summary": "DAIJOBUとPolaris.AIはAIガバナンス・セキュリティ構築支援サービスを提供開始。SAPはAIガバナンス一元化の理想と限界について言及。グローバルではAI規制が「制定」から「執行」の時代へ移行している。",
+        "source": "ict-enews.net",
+        "url": "https://ict-enews.net/2026/12/08daijobu/",
+        "relevance": "AIエージェントの安全な業務組み込みと、AIガバナンス体制構築に関するサービスや最新動向の把握をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-07",
         "date_ja": "2026年12月7日（月）",
@@ -27679,19 +27859,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 187,
+    "セキュリティ": 189,
     "その他": 198,
     "行政AI": 42,
     "行政DX": 52,
-    "AI活用": 599,
-    "クラウド/インフラ": 167,
+    "AI活用": 603,
+    "クラウド/インフラ": 168,
     "制度/ガイドライン": 135,
-    "自治体DX事例": 117,
-    "AWS最新情報": 614,
-    "Google Cloud最新情報": 393,
-    "働き方/業務改革": 51,
-    "さくらのクラウド最新情報": 168,
-    "AIガバナンス": 49,
+    "自治体DX事例": 118,
+    "AWS最新情報": 619,
+    "Google Cloud最新情報": 395,
+    "働き方/業務改革": 52,
+    "さくらのクラウド最新情報": 170,
+    "AIガバナンス": 50,
     "ガバメントクラウド": 10,
     "調達・契約": 28,
     "デジタル庁": 3,
@@ -27700,5 +27880,5 @@
     "行政DX事例": 1,
     "財務省": 38
   },
-  "updated_at": "2026-12-06T22:12:43.178Z"
+  "updated_at": "2026-12-08T03:32:53.219Z"
 }

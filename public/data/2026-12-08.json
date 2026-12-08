@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-08",
+  "date_ja": "2026年12月8日（火）",
+  "news_summary": [
+    "攻撃グループKimsukyによる2026年の活動がJPCERT/CC Eyesにより公表された。",
+    "AIによる暗号解読の脅威が現実化し、耐量子計算機暗号への移行が政府・企業間で促されている。",
+    "生成AIの法人利用におけるリスクとMicrosoft 365 Copilotのセキュリティリスクが指摘されている。",
+    "政府はAI活用行動計画を決定し、医療・建設分野での業務削減目標を設定した。",
+    "総務省・デジタル庁は行政相談チャットボットGovbotと行政向け生成AI基盤「源内」の展開状況を発表した。",
+    "全国12自治体でClaudeの行政実務活用が検証され、成果が報告されている。"
+  ],
+  "security_alerts": [
+    {
+      "title": "JVN: 会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
+      "url": "https://jvn.jp/jp/JVN63837644/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: 複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU97751833/",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": {
+    "section_name": "セキュリティ速報",
+    "title": "お知らせ：JPCERT/CC Eyes「2026年に観測した攻撃グループKimsukyによる攻撃活動」",
+    "summary": "JPCERT/CC Eyesが攻撃グループKimsukyの活動を公表\n\n",
+    "source_name": "JPCERT/CC 注意喚起",
+    "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html",
+    "pub_date": "2026-12-08"
+  },
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "AIによる暗号解読の脅威と政府・企業間の危機感の温度差",
+      "summary": "AIが既存の暗号を破る脅威が現実化しており、AWSのCEOは脆弱性発見から攻撃までの速さを警告。米英政府とテック大手8社は耐量子計算機暗号への移行を促している。",
+      "relevance": "AIによる暗号解読リスクを踏まえ、政府システムにおける暗号技術の脆弱性評価と対策の検討をご提案します。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/toyokeizai_20261207_966548/"
+        },
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/f6a9e855-d25b-4d1f-9f4e-c96b55687488"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/4c74f81a5ac2d1b2d60bbf97731669e671e0317a/images/000"
+        },
+        {
+          "name": "cloud.watch.impress.co.jp",
+          "url": "https://cloud.watch.impress.co.jp/docs/column/techwatch/2162398.html"
+        },
+        {
+          "name": "gizmodo.jp",
+          "url": "https://www.gizmodo.jp/article/2612-canada-government-ai-cyber-attack-data-breach/"
+        },
+        {
+          "name": "techno-edge.net",
+          "url": "https://www.techno-edge.net/article/img/2026/12/07/5923/36459.html"
+        }
+      ],
+      "score": 10
+    },
+    {
+      "title": "生成AIの法人利用におけるリスクとガバナンス策定の重要性",
+      "summary": "法人向け生成AIプランの比較が困難な中、IPAは生成AIの導入状況を調査。Microsoft 365 Copilotのセキュリティリスクも指摘されており、AIガバナンスの策定が求められている。",
+      "relevance": "生成AIの法人利用におけるリスク評価と、利用ガイドライン・AIガバナンスの策定の検討をご提案します。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000025.000176535.html"
+        },
+        {
+          "name": "atmarkit.itmedia.co.jp",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news024.html"
+        },
+        {
+          "name": "seprogrammerjobs.com",
+          "url": "https://www.seprogrammerjobs.com/job/25324"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "総務省・デジタル庁運営のGovbotと行政向け生成AI基盤「源内」の展開状況",
+      "summary": "総務省とデジタル庁が運営する行政相談チャットボットGovbotについて、デジタル庁は2026年5月に行政向け生成AI基盤「源内」の展開状況を発表した。",
+      "relevance": "行政相談チャットボットの運用状況と、行政向け生成AI基盤の展開状況に関する情報共有の検討をご提案します。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "coki.jp",
+          "url": "https://coki.jp/article/column/99943/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "政府のAI活用行動計画決定と医療・建設分野での業務削減見込み",
+      "summary": "政府はAI・デジタル改革推進会議でAIの積極活用に向けた行動計画を決定。人手不足が深刻な医療や建設分野で、AI導入率5割、4.8万人分の業務削減を目指す。",
+      "relevance": "政府のAI活用行動計画と、医療・建設分野における業務削減目標を踏まえ、自組織でのAI活用による生産性向上策の検討をご提案します。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189065"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AI Copilot・Gemini等の性能比較と法人プランの学習利用",
+      "summary": "GitHub Copilot Fusionは全サービスに。法人プランでは学習に使わない明記は7プラン中7プラン。Gemini 4 NeonやClaude Opus 5.5の性能比較も行われている。",
+      "relevance": "AI CopilotやGemini等の法人向けプランにおける機能比較と、学習利用に関するポリシーの確認をご提案します。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/87378c15-4876-46a9-a2d4-f912e62ebf42"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "AWS・Azure等のクラウド活用における協業拡大とセキュリティ・ガバナンス",
+      "summary": "SalesforceはAWSとの協業を拡大しエンタープライズAIワークフローを加速。日立製作所はAzure、AWS等のパブリッククラウドを活用した基盤開発に携わる。VSTECSは中国政府系企業との資本関係が判明。",
+      "relevance": "AWS、Azure等のパブリッククラウド活用における協業拡大や、政府系資本との関係、システム開発におけるセキュリティ・ガバナンスの確認をご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/nvidia-partner-china-ties/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "自治体・行政機関におけるClaude、Gemini等の生成AI活用事例とサービス展開",
+      "summary": "全国12自治体がClaudeの行政実務での活用を検証し成果を報告。徳島県庁ではGeminiやPythonによる内製開発が現場を救い、NECはClaude Codeを活用したシステム刷新サービスを開始した。",
+      "relevance": "生成AIの自治体・行政機関における活用事例を踏まえ、自組織でのAI導入可能性と関連サービスの検討をご提案します。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html"
+        },
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=000005276.000003670&g=prt"
+        },
+        {
+          "name": "kn.itmedia.co.jp",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/"
+        },
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1559673/"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000137.000125579.html"
+        },
+        {
+          "name": "j-net21.smrj.go.jp",
+          "url": "https://j-net21.smrj.go.jp/news/bt5puv00000144lz.html"
+        },
+        {
+          "name": "ascii.jp",
+          "url": "https://ascii.jp/elem/000/004/458/4458646/galleryimg.html?num=2&utm_source=yahoonews&utm_medium=feed&utm_campaign=4458646"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/topics/detail/33000775/"
+        },
+        {
+          "name": "aismiley.co.jp",
+          "url": "https://aismiley.co.jp/ai_news/claude-mythos-5-2/"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/mycom/business/mycom_3253078?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/nec-claude-code-system-renewal-service/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "AIエージェント・生成AI導入による業務改革とクラウド基盤のガバナンス強化",
+      "summary": "三菱食品はAIエージェント事例アワードでファイナリストに選出。SalesforceはAWSとの協業でエンタープライズAIワークフローを加速。MUFGはAIエージェントによる業務削減やクラウド基盤のガバナンス強化を進めている。",
+      "relevance": "AIエージェントや生成AIの活用による業務改革と、クラウド基盤のガバナンス強化の進め方についてご検討ください。",
+      "category": "働き方/業務改革",
+      "sources": [
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/shokuhin_161291/"
+        },
+        {
+          "name": "salesforce.com",
+          "url": "https://www.salesforce.com/jp/news/stories/informatica-aws-enterprise-ai-workflows/"
+        },
+        {
+          "name": "doda.jp",
+          "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016485959/"
+        },
+        {
+          "name": "atmarkit.itmedia.co.jp",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/960c503b7a812d75a82ed1c65e352841b51ed0d2"
+        },
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/article/35255530/2/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "AIガバナンスとAIエージェントの安全な業務組み込みに関するサービスと動向",
+      "summary": "DAIJOBUとPolaris.AIはAIガバナンス・セキュリティ構築支援サービスを提供開始。SAPはAIガバナンス一元化の理想と限界について言及。グローバルではAI規制が「制定」から「執行」の時代へ移行している。",
+      "relevance": "AIエージェントの安全な業務組み込みと、AIガバナンス体制構築に関するサービスや最新動向の把握をご検討ください。",
+      "category": "AIガバナンス",
+      "sources": [
+        {
+          "name": "ict-enews.net",
+          "url": "https://ict-enews.net/2026/12/08daijobu/"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000038.000125583.html"
+        },
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html"
+        },
+        {
+          "name": "enterprisezine.jp",
+          "url": "https://enterprisezine.jp/article/detail/24919"
+        },
+        {
+          "name": "getnews.jp",
+          "url": "https://getnews.jp/archives/3760355"
+        },
+        {
+          "name": "pwc.com",
+          "url": "https://www.pwc.com/jp/ja/knowledge/column/awareness-cyber-security/global-ai-regulation.html"
+        },
+        {
+          "name": "news.cube-soft.jp",
+          "url": "https://news.cube-soft.jp/article/4121873"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18071125/?ref=pickstream_2085"
+        }
+      ],
+      "score": 8
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "週刊AWS – re:Invent 2026 特別号 part 2",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-2/",
+          "pub_date": "2026-12-07T11:15:39.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "週刊生成AI with AWS – re:Invent 2026 特別号 part 1",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-1/",
+          "pub_date": "2026-12-07T05:56:37.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "今月の AWS DevOps Agent: 2026 年 11 月",
+          "url": "https://aws.amazon.com/jp/blogs/news/this-month-in-aws-devops-agent-november-2026/",
+          "pub_date": "2026-12-07T02:13:04.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護",
+          "url": "https://aws.amazon.com/jp/blogs/news/introducing-aws-credential-daemon/",
+          "pub_date": "2026-12-07T00:04:28.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AWS IAM が AI エージェントとワークロードごとに一意のアイデンティティを付与する機能を提供開始 (プレビュー)",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+          "pub_date": "2026-12-07T00:04:12.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "December 07, 2026",
+          "url": "https://docs.cloud.google.com/release-notes#December_07_2026",
+          "pub_date": "2026-12-07T08:00:00.000Z",
+          "source": "Google Cloud リリースノート"
+        },
+        {
+          "title": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求",
+          "url": "https://cloud.google.com/blog/ja/topics/customers/hitachi-power-solutions-automates-ai-agent-development-with-gemini/",
+          "pub_date": "2026-12-07T01:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "さくらのクラウド",
+      "items": [
+        {
+          "title": "株式会社QTmediaとビジネス活動をサポートする「さくらのレンタルサーバビジネスソリューション」の取り組みについて合意",
+          "url": "https://www.sakura.ad.jp/corporate/information/alliance/2026/12/07/1968226448/",
+          "pub_date": "2026-12-07T05:00:32.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "ローカルLLMの業務活用を解説する書籍「業務に組み込むためのローカルLLM入門」発売のお知らせ",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/07/1968226463/",
+          "pub_date": "2026-12-07T02:00:29.000Z",
+          "source": "さくらインターネット ニュース"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-08T03:32:53.210Z"
+}
