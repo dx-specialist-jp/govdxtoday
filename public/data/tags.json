@@ -2,6 +2,46 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
+        "summary": "Linux向けバックドア「CJDoor」の分析結果\n\n",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "お知らせ：JPCERT/CC Eyes「2026年に観測した攻撃グループKimsukyによる攻撃活動」",
+        "summary": "JPCERT/CC Eyes、攻撃グループKimsukyによる攻撃活動を公開\n\n",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "AWSおとりサーバーでAIエージェントによる操作が確認、既知の脆弱性を狙う試行か",
+        "summary": "AWSのおとりMCPサーバーで、自律型AIエージェントによるとみられる94件の操作が12.7分間に記録され、AIソフトの既知の脆弱性を狙う試行が確認されました。",
+        "source": "zaikei.co.jp",
+        "url": "https://www.zaikei.co.jp/photo/881119.html",
+        "relevance": "PMO/PjMO担当者は、AIエージェントの悪用リスクと、クラウド環境におけるセキュリティ対策の現状を評価し、プロジェクトでのAI活用におけるリスク管理体制の強化を検討することを推奨します。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "12月の月例パッチで1300件超の脆弱性に対応、Exchange Serverの実悪用ゼロデイは未修正",
+        "summary": "12月の月例パッチで1300件超の脆弱性に対応。オンプレミス版Exchange Serverの「CVE-2026-145693」とAzureにおける脆弱性への対応が進められました。",
+        "source": "rocket-boys.co.jp",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/microsoft-december-2026-patch-tuesday-lab/",
+        "relevance": "PMO/PjMO担当者は、関連するシステムにおける月例パッチ適用状況と、未修正のゼロデイ脆弱性への対応方針について、セキュリティ担当部門と連携し、プロジェクトへの影響がないか確認することを推奨します。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-08",
         "date_ja": "2026年12月8日（火）",
         "title": "お知らせ：JPCERT/CC Eyes「2026年に観測した攻撃グループKimsukyによる攻撃活動」",
@@ -4720,6 +4760,16 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "Anthropic、Claudeでの暗号解読研究を禁止、AIによる暗号研究の混乱も",
+        "summary": "AnthropicはAIアシスタント「Claude」の利用規約を改定し、暗号解読研究への利用を禁止。AIによる暗号研究を巡っては、情報が錯綜し、米政府機関への対策実施要請も行われました。",
+        "source": "tsuhannews.jp",
+        "url": "https://www.tsuhannews.jp/event/detail/1386",
+        "relevance": "PMO/PjMO担当者は、AIツールの利用規約変更や、AIによる研究成果がもたらすセキュリティリスク、および規制動向について、プロジェクトでのAI活用計画への影響を評価することを推奨します。",
+        "type": "news"
+      },
       {
         "date": "2026-12-08",
         "date_ja": "2026年12月8日（火）",
@@ -10763,6 +10813,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "AWS・AzureがEUのIT規制対象に、タイでのDX推進とAWSリージョン開設も進む",
+        "summary": "EUはAWSとMicrosoft Azureをデジタル市場法（DMA）上のクラウドゲートキーパーに指定。一方、タイでは「タイランド4.0」のもとDXが推進されており、AWSリージョン開設も予定されています。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=2026120800397&g=int",
+        "relevance": "PMO/PjMO担当者は、国内外のクラウドサービスに関する規制動向と、政府・自治体におけるクラウド利用方針の整合性、および海外進出におけるITインフラの活用可能性について検討することを推奨します。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-08",
         "date_ja": "2026年12月8日（火）",
         "title": "政府系金融機関を支えるセキュリティエンジニアの募集、パブリッククラウド活用基盤開発",
@@ -12445,6 +12505,16 @@
     ],
     "制度/ガイドライン": [
       {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "政府、成長戦略実行計画の原案提示とAX社会実装加速化プランを決定",
+        "summary": "政府は2027年度からの5年間を見据えた日本成長戦略実行計画の原案を提示し、医療・介護・物流分野でのAI活用を進める「AX社会実装加速化プラン」を決定しました。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/japan-investment-growth-plan/",
+        "relevance": "PMO/PjMO担当者は、政府の成長戦略や重点施策の動向を把握し、自組織のプロジェクトがこれらの計画とどのように連携・貢献できるかを検討することを推奨します。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-07",
         "date_ja": "2026年12月7日（月）",
         "title": "高市首相、AIガバナンス議論を国際的にリードする意向を示す",
@@ -13797,6 +13867,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "自治体におけるICT活用とAI導入の課題、無償ICT教材の利用状況可視化",
+        "summary": "自治体からの国への確認依頼に多額の人件費がかかっている現状が指摘される一方、無償ICT教材「eboard」の利用状況を地図で可視化する取り組みも進んでいます。",
+        "source": "topics.smt.docomo.ne.jp",
+        "url": "https://topics.smt.docomo.ne.jp/article/itmedia_business/trend/itmedia_business-20261119_007?page=4",
+        "relevance": "PMO/PjMO担当者は、自治体におけるICT活用やAI導入の現場課題を把握し、国や先進自治体の取り組みを参考に、効率的かつ効果的なDX推進策の立案・実行に役立てることを推奨します。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-08",
         "date_ja": "2026年12月8日（火）",
         "title": "自治体向け「窓口統合支援システム つながる窓口」の提供開始",
@@ -14988,6 +15068,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "月刊 AWS 製造 2026 年 12 月号",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/monthly-manufacturing-202612/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "AWS 上の Smartsheet MCP で AI エージェントにワークフローのコンテキストを提供する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/workflow-context-for-ai-agents-with-smartsheet-mcp-on-aws/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "AWS Transit Gateway と AWS Cloud WAN の 1:1 NAT のご紹介",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/introducing-11-nat-on-aws-transit-gateway-and-aws-cloud-wan/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "Chronos-3 の紹介：自然言語で予測をステアリングする",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/introducing-chronos-3/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-08",
         "date_ja": "2026年12月8日（火）",
@@ -20562,6 +20687,33 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "GKE での AI エージェント運用管理: Gemini プラットフォームの Agent Governance を詳細解説",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "Ray-Kubernetes のオブザーバビリティ: Ray on GKE の包括的なログ、イベント、TPU トレース",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "December 08, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_08_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-08",
         "date_ja": "2026年12月8日（火）",
         "title": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求",
@@ -24119,6 +24271,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "内閣広報官、政府広報における「数百万円で広報」の依頼を否定、代理店経由説は争点に",
+        "summary": "内閣広報官は、政府広報における「数百万円で広報」という依頼があったとの報道を否定しましたが、代理店経由での活動については争点となっています。",
+        "source": "hashout.jp",
+        "url": "https://hashout.jp/sns/15472/",
+        "relevance": "PMO/PjMO担当者は、政府広報のあり方や、行政における広報委託に関する動向を把握し、プロジェクトの広報・情報発信戦略に活かすことを推奨します。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-06",
         "date_ja": "2026年12月6日（日）",
         "title": "Copilot ChatとCopilot Coworkの契約業務での活用に関するセミナー開催",
@@ -24630,6 +24792,42 @@
       }
     ],
     "さくらのクラウド最新情報": [
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "「NIKKEI FORUM グローバル GX/AI金融会議札幌 2026」にて弊社執行役員の前田が登壇します",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/08/1968226482/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "「【SIer・コンサル向け】省庁・独法案件を勝ち取る『さくらのクラウド』学習塾」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/08/1968226485/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "「オープンソースカンファレンス2026 Fukuoka」にて弊社メンバーが登壇・ブース出展を行います",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/08/1968226488/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "「Zennfes Autumn 2026 オフライン」にて弊社メンバーが登壇・ブース出展を行います",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/08/1968226491/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-08",
         "date_ja": "2026年12月8日（火）",
@@ -26162,6 +26360,26 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "加速するAIと追いつかないガバナンス、評価方法の模索",
+        "summary": "AIの進化速度が速まる中で、人間の評価能力が追いつかず、ガバナンスのあり方が問われています。",
+        "source": "ideasforgood.jp",
+        "url": "https://ideasforgood.jp/2026/12/09/ralph-lauren-ai-executive-compensation/",
+        "relevance": "PMO/PjMO担当者は、AI技術の急速な進化に対応するためのガバナンス体制のあり方や、評価手法について、最新の議論を参考に検討することを推奨します。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-09",
+        "date_ja": "2026年12月9日（水）",
+        "title": "AIガバナンスの重要性が高まる、シャドーAI対策や規制構築の動き",
+        "summary": "AIエージェントの導入におけるセキュリティとガバナンス支援、従業員によるシャドーAIの管理、AI安全性確保のための国際的枠組み構築、フィジカルAIのロボット開発、経理AIエージェントのサービスサイト公開など、AIガバナンスの重要性が増しています。",
+        "source": "crystal-method.com",
+        "url": "https://crystal-method.com/ja/news/claude-bug-report-token-cost-for-business/",
+        "relevance": "PMO/PjMO担当者は、AIツールの導入・運用におけるガバナンス体制の構築、シャドーAIのリスク管理、および国内外のAIガバナンスに関する最新動向を把握し、組織内でのAI活用方針を検討することを推奨します。",
+        "type": "news"
+      },
       {
         "date": "2026-12-08",
         "date_ja": "2026年12月8日（火）",
@@ -27890,19 +28108,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 189,
+    "セキュリティ": 193,
     "その他": 198,
     "行政AI": 42,
     "行政DX": 53,
-    "AI活用": 604,
-    "クラウド/インフラ": 168,
-    "制度/ガイドライン": 135,
-    "自治体DX事例": 119,
-    "AWS最新情報": 619,
-    "Google Cloud最新情報": 395,
-    "働き方/業務改革": 51,
-    "さくらのクラウド最新情報": 170,
-    "AIガバナンス": 50,
+    "AI活用": 605,
+    "クラウド/インフラ": 169,
+    "制度/ガイドライン": 136,
+    "自治体DX事例": 120,
+    "AWS最新情報": 624,
+    "Google Cloud最新情報": 398,
+    "働き方/業務改革": 52,
+    "さくらのクラウド最新情報": 174,
+    "AIガバナンス": 52,
     "ガバメントクラウド": 10,
     "調達・契約": 28,
     "デジタル庁": 3,
@@ -27911,5 +28129,5 @@
     "行政DX事例": 1,
     "財務省": 39
   },
-  "updated_at": "2026-12-08T03:57:17.966Z"
+  "updated_at": "2026-12-09T01:07:15.722Z"
 }

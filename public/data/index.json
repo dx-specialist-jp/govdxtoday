@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-09",
+      "summary_short": "12月の月例パッチで1300件超の脆弱性に対応、Exch…など11件",
+      "article_count": 11,
+      "has_security_alert": true
+    },
+    {
       "date": "2026-12-08",
       "summary_short": "AIによるサイバー攻撃の高度化と既存暗号への脅威、政府・…など12件",
       "article_count": 12,
@@ -533,12 +539,6 @@
       "summary_short": "Microsoft、Azure GovernmentへM…など10件",
       "article_count": 10,
       "has_security_alert": true
-    },
-    {
-      "date": "2026-09-09",
-      "summary_short": "AIガバナンスの重要性と実装ギャップ、および国内市場の拡…など8件",
-      "article_count": 8,
-      "has_security_alert": false
     }
   ]
 }
