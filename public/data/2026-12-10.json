@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-10",
+  "date_ja": "2026年12月10日（木）",
+  "news_summary": [
+    "cjdnsを悪用したLinux向けバックドア「CJDoor」が確認され、コマンド実行の恐れがある。",
+    "Lenovo製タブレットのAndroid Verified Boot機能で、既知のテスト用鍵が使用されている問題が指摘された。",
+    "AWS上のデータがランサムウェア攻撃でバックアップごと失われるリスクへの備えが重要視されている。",
+    "マイクロソフトの月例更新で1329件のCVEが公表、Exchange ServerとAzure API Managementで悪用が検出されている。",
+    "JPCERT/CC EyesがAI悪用攻撃インフラの追跡から見えた長期的対処の課題について公開した。",
+    "AnthropicのClaudeが暗号解読技術を発見し、脆弱性診断への活用や日本での利用拡大が進んでいる。",
+    "Googleは企業向けGeminiエージェントを世界展開、自治体AI zevoにGemini 4 Neonを追加した。",
+    "AIガバナンス強化とEU法対応を含む国際的な規制強化の動向が注目されている。",
+    "韓国政府が全人民AI秘書「みんなのAI」を開始、セキュリティとアクセス権限確保が重要課題である。",
+    "韓国ではChatGPTとClaudeの利用が増加、法人向けClaude研修でバックオフィス業務AI化を推進している。"
+  ],
+  "security_alerts": [
+    {
+      "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260038.html",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260037.html",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#2",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#3",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#4",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: OpenSSLに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#5",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Android 17 QPR2に複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#6",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のHPE製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#7",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Apache Struts 2に複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#8",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#9",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#11",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU90818181/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: キーエンス製VT STUDIOにおける複数の脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU96566295/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU98062224/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性",
+      "url": "https://jvn.jp/jp/JVN20337390/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）",
+      "url": "https://jvn.jp/vu/JVNVU94419353/",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": {
+    "section_name": "セキュリティ速報",
+    "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
+    "summary": "Linux向けバックドア「CJDoor」を分析、cjdns経由でコマンド実行",
+    "source_name": "JPCERT/CC 注意喚起",
+    "source_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10",
+    "pub_date": "2026-12-09"
+  },
+  "sub_articles": [
+    {
+      "section_name": "セキュリティ速報",
+      "title": "JVN: 複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+      "summary": "Lenovo製タブレットでテスト用鍵が使用されている問題",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://jvn.jp/jp/JVN33436631/",
+      "pub_date": "2026-12-10"
+    }
+  ],
+  "news_topics": [
+    {
+      "title": "AWS上のデータ、ランサムウェア攻撃でバックアップまで失うリスクに備える重要性",
+      "summary": "国内大手企業でも相次ぐランサムウェア被害を受け、侵入防止だけでは守りきれない事業継続性のため、AWS上のデータのバックアップリスクへの備えが重要である。",
+      "relevance": "AWS上のデータに対するランサムウェア攻撃リスクと事業継続性確保の重要性について、PMO/PjMOの皆様は、システム運用のセキュリティ対策とBCP（事業継続計画）をご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20109041?news_ref=60_60"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "マイクロソフトの月例更新、1329件のCVE公表とExchange/Azure API Managementの脆弱性",
+      "summary": "マイクロソフトは12月8日に月例セキュリティ更新プログラムを公開し、1329件のCVEを公表した。Exchange ServerとAzure API Managementの2件は悪用が検出されている。",
+      "relevance": "マイクロソフトの月例更新で公表されたCVEと、Exchange ServerおよびAzure API Managementの脆弱性について、PMO/PjMOの皆様は、庁内システムのセキュリティパッチ適用状況をご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189134"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "お知らせ：JPCERT/CC Eyes「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」",
+      "summary": "JPCERT EyesがAI悪用攻撃インフラの長期課題について公開",
+      "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "JPCERT/CC 注意喚起",
+          "url": "https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "title": "AnthropicのClaude、暗号解読技術の発見と脆弱性診断への活用、および日本での利用拡大",
+      "summary": "AnthropicのClaudeが暗号に関する弱点を発見し、米政府に報告した。また、Claude Mythosは顧客企業の脆弱性診断に活用され、日本でも利用が拡大している。",
+      "relevance": "AnthropicのClaudeによる暗号解読技術の発見や脆弱性診断への活用事例について、PMO/PjMOの皆様は、AIのセキュリティリスクと活用可能性をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/expert/articles/70a22c9201fd3022381738c2bfcfe508efaae663"
+        },
+        {
+          "name": "agara.co.jp",
+          "url": "https://www.agara.co.jp/article/724449?rct=pr_times"
+        },
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/article/35256130/"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-10-125579-138/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20108818?news_ref=60_60"
+        },
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/anthropic-claude-cryptanalysis-safeguards-ecc-pqc-202612/"
+        },
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/itmedia_news_202612102000003888/"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000241.000056138.html"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/andot-anthropic-mythos-vulnerability-assessment/"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/ai-news-daily-2026-12-10/"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000138.000125579.html"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "Google、企業向けGeminiエージェントの提供開始と自治体AI zevoへのGemini 4 Neon追加",
+      "summary": "Googleは企業向けGeminiエージェントを日本含む世界で本格展開し、Gmailなどに組み込む。自治体AI zevoではGemini 4 Neonの提供を開始し、長い資料の整理や分析に活用できる。",
+      "relevance": "GoogleのGeminiエージェント提供開始と自治体AI zevoへのGemini 4 Neon追加について、PMO/PjMOの皆様は、AIエージェントの業務への適用可能性をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/itmedia_news/trend/itmedia_news-20261210_2000003888?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch5"
+        },
+        {
+          "name": "mediadogs.jp",
+          "url": "https://mediadogs.jp/2026/12/10/google-gemini-agent-global-expansion/"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/pr_topics/detail/33024140/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "AIガバナンスの強化とリスク管理、および国際的な規制動向",
+      "summary": "AIガバナンスの持続可能性を目指す数理基盤の研究が進む一方、EU法対応を含むAIガバナンスやデータ保護規制の強化が求められている。AI開発の減速に関する議論も存在する。",
+      "relevance": "AIガバナンスの強化やリスク管理、国際的な規制動向について、PMO/PjMOの皆様は、組織としてのAI活用方針やセキュリティ対策をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "newscast.jp",
+          "url": "https://newscast.jp/smart/news/3327927"
+        },
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/prtimes_000000012_000182721/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20109224?news_ref=media274_media274"
+        },
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1603842/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/dae2da3f-544d-47ee-be3a-57e6ea242a39"
+        },
+        {
+          "name": "mainichi.jp",
+          "url": "https://mainichi.jp/articles/20261210/pr2/00m/020/125000c"
+        },
+        {
+          "name": "jomo-news.co.jp",
+          "url": "https://www.jomo-news.co.jp/articles/-/1084061"
+        },
+        {
+          "name": "techtarget.itmedia.co.jp",
+          "url": "https://techtarget.itmedia.co.jp/tt/article/2612/10/2000003880/"
+        },
+        {
+          "name": "levtech.jp",
+          "url": "https://levtech.jp/media/detail_986/"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/64cbbf8d3e1e360c8080309191a202a711968ce4?source=rss"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "韓国における全人民AI秘書「みんなのAI」の開始とセキュリティ・アクセス権限の確保",
+      "summary": "韓国政府が全人民にAI秘書を普及させる事業「みんなのAI」を開始するにあたり、セキュリティとアクセス権限の確保が鍵となっている。",
+      "relevance": "韓国の「みんなのAI」事業におけるセキュリティとアクセス権限の確保の重要性について、PMO/PjMOの皆様は、個人情報保護やシステムアクセス管理の観点をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/a9e93680-6234-481b-bb84-231307b8e68f"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "韓国におけるAI秘書・AIアプリの利用動向と業務効率化",
+      "summary": "韓国ではChatGPTとClaudeの利用者が増加する一方、韓国企業独立型AIアプリの利用者は減少している。法人向けClaude Code研修により、バックオフィス業務のAI化を推進する。",
+      "relevance": "韓国におけるAI秘書・AIアプリの利用動向と業務効率化の事例について、PMO/PjMOの皆様は、民間企業のAI活用による業務改革の参考になる点をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=000000017.000166537&g=prt"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/1b064e3236a84e38aebae195255efd0be672fb42"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "AI・ロボティクス分野におけるAWSの技術動向と半導体産業",
+      "summary": "AWS re:Inventでは遠隔クラウドでのロボットハンド制御デモが紹介され、半導体産業ではAIの急速な普及を背景とした技術動向が注目されている。",
+      "relevance": "AI・ロボティクス分野におけるAWSの技術動向や半導体産業の動向について、PMO/PjMOの皆様は、将来的な技術導入や調達戦略への影響をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "korit.jp",
+          "url": "https://www.korit.jp/news/robot/platum-rlwrld-aws-relnvent-261210/"
+        },
+        {
+          "name": "miyazaki.keizai.biz",
+          "url": "https://miyazaki.keizai.biz/gpnews/1779752/"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "AWS、政府機関向けクラウド拡充とAI/量子セキュリティ分野での提携強化",
+      "summary": "AWSは政府機関向けクラウドを拡充し、OpenAI、Anthropicなど6大モデルを集結させる。IBMとの共同事業体設立により、AI・量子セキュリティ分野での提携も強化する。",
+      "relevance": "AWSの政府機関向けクラウド拡充およびAI・量子セキュリティ分野での提携強化の動向について、PMO/PjMOの皆様は、導入可能性やセキュリティ要件への影響をご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news032.html"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/3803cb74-493e-4f66-b63f-0f91df1181e8"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/4dd9fc5a6ab7087c"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/podcast/4dd9fc5a6ab7087c"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/0dd46982-0ae3-412e-a991-9d821588eb11"
+        },
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/company-news/article-93CH-1784488"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-09-103307-117/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "自治体システム標準化とガバメントクラウド移行の課題",
+      "summary": "自治体システム標準化とガバメントクラウド移行において、現場のCIO補佐官から見た課題が指摘されている。",
+      "relevance": "自治体システム標準化とガバメントクラウド移行における現場の課題について、PMO/PjMOの皆様は、中央省庁における同様の施策の推進にあたっての留意点をご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/10/news021.html"
+        }
+      ],
+      "score": 7
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "【開催報告】あなたの隣で、AI が働く — AI チームメイト体験ワークショップ in 大阪",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-business-innovation-series-west-japan-04-20261028/",
+          "pub_date": "2026-12-09T11:43:29.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化",
+          "url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/",
+          "pub_date": "2026-12-09T07:42:47.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "ノンパートナーのエンジニアも Japan All AWS Credentials Engineers を目指そう！",
+          "url": "https://aws.amazon.com/jp/blogs/news/2027-japan-all-aws-credentials-engineers/",
+          "pub_date": "2026-12-09T06:10:48.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "NTTドコモ『dメニュー』が実践する Amazon OpenSearch Service による記事レコメンド",
+          "url": "https://aws.amazon.com/jp/blogs/news/docomo-dmenu-news-recommendation/",
+          "pub_date": "2026-12-09T01:18:39.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "December 09, 2026",
+          "url": "https://docs.cloud.google.com/release-notes#December_09_2026",
+          "pub_date": "2026-12-09T08:00:00.000Z",
+          "source": "Google Cloud リリースノート"
+        },
+        {
+          "title": "Google、クラウドおよび AI サービスにおいて NATO 制限付きワークロードの承認を取得",
+          "url": "https://cloud.google.com/blog/ja/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
+          "pub_date": "2026-12-09T01:30:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "ソニー・ミュージックエンタテインメント: 内製 SIEM から Google SecOps に移行し、制作現場の「熱気」と「スピード感」を支えるセキュリティ運用を追求",
+          "url": "https://cloud.google.com/blog/ja/topics/customers/sme-migrates-from-an-in-house-siem-to-google-secops/",
+          "pub_date": "2026-12-09T01:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "Google Cloud Next 27 の参加登録受付を公式に開始しました",
+          "url": "https://cloud.google.com/blog/ja/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+          "pub_date": "2026-12-09T01:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "BigQuery Document AI で PDF を処理してスケーラブルな検索と分析を実現",
+          "url": "https://cloud.google.com/blog/ja/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+          "pub_date": "2026-12-08T17:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-10T05:26:38.636Z"
+}

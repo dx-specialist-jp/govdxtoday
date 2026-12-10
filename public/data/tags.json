@@ -2,6 +2,54 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "JVN: 複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+        "summary": "Lenovo製タブレットでテスト用鍵が使用されている問題",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://jvn.jp/jp/JVN33436631/",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
+        "summary": "Linux向けバックドア「CJDoor」を分析、cjdns経由でコマンド実行",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "お知らせ：JPCERT/CC Eyes「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」",
+        "summary": "JPCERT EyesがAI悪用攻撃インフラの長期課題について公開",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "マイクロソフトの月例更新、1329件のCVE公表とExchange/Azure API Managementの脆弱性",
+        "summary": "マイクロソフトは12月8日に月例セキュリティ更新プログラムを公開し、1329件のCVEを公表した。Exchange ServerとAzure API Managementの2件は悪用が検出されている。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189134",
+        "relevance": "マイクロソフトの月例更新で公表されたCVEと、Exchange ServerおよびAzure API Managementの脆弱性について、PMO/PjMOの皆様は、庁内システムのセキュリティパッチ適用状況をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "AWS上のデータ、ランサムウェア攻撃でバックアップまで失うリスクに備える重要性",
+        "summary": "国内大手企業でも相次ぐランサムウェア被害を受け、侵入防止だけでは守りきれない事業継続性のため、AWS上のデータのバックアップリスクへの備えが重要である。",
+        "source": "news.nicovideo.jp",
+        "url": "https://news.nicovideo.jp/watch/nw20109041?news_ref=60_60",
+        "relevance": "AWS上のデータに対するランサムウェア攻撃リスクと事業継続性確保の重要性について、PMO/PjMOの皆様は、システム運用のセキュリティ対策とBCP（事業継続計画）をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-09",
         "date_ja": "2026年12月9日（水）",
         "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
@@ -4760,6 +4808,66 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "AI・ロボティクス分野におけるAWSの技術動向と半導体産業",
+        "summary": "AWS re:Inventでは遠隔クラウドでのロボットハンド制御デモが紹介され、半導体産業ではAIの急速な普及を背景とした技術動向が注目されている。",
+        "source": "korit.jp",
+        "url": "https://www.korit.jp/news/robot/platum-rlwrld-aws-relnvent-261210/",
+        "relevance": "AI・ロボティクス分野におけるAWSの技術動向や半導体産業の動向について、PMO/PjMOの皆様は、将来的な技術導入や調達戦略への影響をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "韓国におけるAI秘書・AIアプリの利用動向と業務効率化",
+        "summary": "韓国ではChatGPTとClaudeの利用者が増加する一方、韓国企業独立型AIアプリの利用者は減少している。法人向けClaude Code研修により、バックオフィス業務のAI化を推進する。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=000000017.000166537&g=prt",
+        "relevance": "韓国におけるAI秘書・AIアプリの利用動向と業務効率化の事例について、PMO/PjMOの皆様は、民間企業のAI活用による業務改革の参考になる点をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "韓国における全人民AI秘書「みんなのAI」の開始とセキュリティ・アクセス権限の確保",
+        "summary": "韓国政府が全人民にAI秘書を普及させる事業「みんなのAI」を開始するにあたり、セキュリティとアクセス権限の確保が鍵となっている。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/a9e93680-6234-481b-bb84-231307b8e68f",
+        "relevance": "韓国の「みんなのAI」事業におけるセキュリティとアクセス権限の確保の重要性について、PMO/PjMOの皆様は、個人情報保護やシステムアクセス管理の観点をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "AIガバナンスの強化とリスク管理、および国際的な規制動向",
+        "summary": "AIガバナンスの持続可能性を目指す数理基盤の研究が進む一方、EU法対応を含むAIガバナンスやデータ保護規制の強化が求められている。AI開発の減速に関する議論も存在する。",
+        "source": "newscast.jp",
+        "url": "https://newscast.jp/smart/news/3327927",
+        "relevance": "AIガバナンスの強化やリスク管理、国際的な規制動向について、PMO/PjMOの皆様は、組織としてのAI活用方針やセキュリティ対策をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "Google、企業向けGeminiエージェントの提供開始と自治体AI zevoへのGemini 4 Neon追加",
+        "summary": "Googleは企業向けGeminiエージェントを日本含む世界で本格展開し、Gmailなどに組み込む。自治体AI zevoではGemini 4 Neonの提供を開始し、長い資料の整理や分析に活用できる。",
+        "source": "topics.smt.docomo.ne.jp",
+        "url": "https://topics.smt.docomo.ne.jp/article/itmedia_news/trend/itmedia_news-20261210_2000003888?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch5",
+        "relevance": "GoogleのGeminiエージェント提供開始と自治体AI zevoへのGemini 4 Neon追加について、PMO/PjMOの皆様は、AIエージェントの業務への適用可能性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "AnthropicのClaude、暗号解読技術の発見と脆弱性診断への活用、および日本での利用拡大",
+        "summary": "AnthropicのClaudeが暗号に関する弱点を発見し、米政府に報告した。また、Claude Mythosは顧客企業の脆弱性診断に活用され、日本でも利用が拡大している。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/expert/articles/70a22c9201fd3022381738c2bfcfe508efaae663",
+        "relevance": "AnthropicのClaudeによる暗号解読技術の発見や脆弱性診断への活用事例について、PMO/PjMOの皆様は、AIのセキュリティリスクと活用可能性をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-09",
         "date_ja": "2026年12月9日（水）",
@@ -10813,6 +10921,26 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "自治体システム標準化とガバメントクラウド移行の課題",
+        "summary": "自治体システム標準化とガバメントクラウド移行において、現場のCIO補佐官から見た課題が指摘されている。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/10/news021.html",
+        "relevance": "自治体システム標準化とガバメントクラウド移行における現場の課題について、PMO/PjMOの皆様は、中央省庁における同様の施策の推進にあたっての留意点をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "AWS、政府機関向けクラウド拡充とAI/量子セキュリティ分野での提携強化",
+        "summary": "AWSは政府機関向けクラウドを拡充し、OpenAI、Anthropicなど6大モデルを集結させる。IBMとの共同事業体設立により、AI・量子セキュリティ分野での提携も強化する。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news032.html",
+        "relevance": "AWSの政府機関向けクラウド拡充およびAI・量子セキュリティ分野での提携強化の動向について、PMO/PjMOの皆様は、導入可能性やセキュリティ要件への影響をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-09",
         "date_ja": "2026年12月9日（水）",
         "title": "AWS・AzureがEUのIT規制対象に、タイでのDX推進とAWSリージョン開設も進む",
@@ -15068,6 +15196,42 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "NTTドコモ『dメニュー』が実践する Amazon OpenSearch Service による記事レコメンド",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/docomo-dmenu-news-recommendation/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "ノンパートナーのエンジニアも Japan All AWS Credentials Engineers を目指そう！",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/2027-japan-all-aws-credentials-engineers/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "【開催報告】あなたの隣で、AI が働く — AI チームメイト体験ワークショップ in 大阪",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-business-innovation-series-west-japan-04-20261028/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-09",
         "date_ja": "2026年12月9日（水）",
@@ -20686,6 +20850,51 @@
       }
     ],
     "Google Cloud最新情報": [
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "BigQuery Document AI で PDF を処理してスケーラブルな検索と分析を実現",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "Google Cloud Next 27 の参加登録受付を公式に開始しました",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "ソニー・ミュージックエンタテインメント: 内製 SIEM から Google SecOps に移行し、制作現場の「熱気」と「スピード感」を支えるセキュリティ運用を追求",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/sme-migrates-from-an-in-house-siem-to-google-secops/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "Google、クラウドおよび AI サービスにおいて NATO 制限付きワークロードの承認を取得",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-10",
+        "date_ja": "2026年12月10日（木）",
+        "title": "December 09, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_09_2026",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-09",
         "date_ja": "2026年12月9日（水）",
@@ -28108,16 +28317,16 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 193,
+    "セキュリティ": 198,
     "その他": 198,
     "行政AI": 42,
     "行政DX": 53,
-    "AI活用": 605,
-    "クラウド/インフラ": 169,
+    "AI活用": 611,
+    "クラウド/インフラ": 171,
     "制度/ガイドライン": 136,
     "自治体DX事例": 120,
-    "AWS最新情報": 624,
-    "Google Cloud最新情報": 398,
+    "AWS最新情報": 628,
+    "Google Cloud最新情報": 403,
     "働き方/業務改革": 52,
     "さくらのクラウド最新情報": 174,
     "AIガバナンス": 52,
@@ -28129,5 +28338,5 @@
     "行政DX事例": 1,
     "財務省": 39
   },
-  "updated_at": "2026-12-09T01:07:15.722Z"
+  "updated_at": "2026-12-10T05:26:38.652Z"
 }
