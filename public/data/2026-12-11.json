@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-11",
+  "date_ja": "2026年12月11日（金）",
+  "news_summary": [
+    "Microsoft製品の脆弱性更新プログラム適用とIPA等からの最新情報注視が不可欠です",
+    "AIリソースの悪用リスク認識とアクセス管理・監視体制の強化が求められています",
+    "東芝テック製複合機の初期設定見直しとセキュリティ設定ガイドライン遵守が必要です",
+    "GROWIにおける権限チェック欠如の脆弱性対応とアップデート実施が急務です",
+    "AI活用に伴う人材育成・組織変革の動向把握とリスク考慮が重要です",
+    "政策立案プロセスにおけるデータ分析活用高度化の動向を把握すべきです",
+    "ポスト量子時代に向けた基盤構築組織設立とデータ保護の重要性が示唆されました",
+    "AIの安全性評価義務化提言とAIガバナンスへの注目が不可欠です",
+    "AI業務エージェントの活用が加速、Claude Duet提供開始に注目です",
+    "AWSはAIエージェントの「暴走」「高コスト」対策にデータと管理体制を強調",
+    "外為法改正に伴う届出書・報告書の取扱いや経過措置期間を確認すべきです"
+  ],
+  "security_alerts": [
+    {
+      "title": "お知らせ：CyberNewsFlash「F5 BIG-IP Access Policy Managerにおけるリモートコード実行につながる脆弱性（CVE-2026-145717）について」",
+      "url": "https://www.jpcert.or.jp/newsflash/2026121101.html",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": {
+    "section_name": "セキュリティ速報",
+    "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+    "summary": "Microsoft製品の脆弱性対策について(2026年12月)\n\n▶ 各府省庁・独立行政法人は、Microsoft製品の利用状況を確認し、速やかにセキュリティ更新プログラムを適用してください。\n▶ IPA、JPCERT/CC、NISCからの最新情報を注視し、脆弱性対応計画を更新してください。\n▶ 脆弱性情報（CVE番号等）の詳細を把握し、影響を受けるシステムを特定してください。",
+    "source_name": "IPA 重要なセキュリティ情報",
+    "source_url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+    "pub_date": "2026-12-11"
+  },
+  "sub_articles": [
+    {
+      "section_name": "セキュリティ速報",
+      "title": "お知らせ：JPCERT/CC Eyes「攻撃者によるAIリソースの悪用」",
+      "summary": "攻撃者によるAIリソースの悪用に関する注意喚起\n\n▶ 各府省庁・独立行政法人の情報セキュリティ担当者は、AIリソースの悪用リスクを認識し、対策を強化してください。\n▶ AI関連プロジェクトにおいて、不正利用や悪用を防ぐためのアクセス管理・監視体制を構築してください。\n▶ JPCERT/CC Eyesのガイダンスに基づき、AIツールの安全な利用に関するガイドラインを整備・周知してください。",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/ai_resource_hijacking.html",
+      "pub_date": "2026-12-10"
+    },
+    {
+      "section_name": "セキュリティ速報",
+      "title": "JVN: 東芝テック製複合機における安全ではない初期設定の問題",
+      "summary": "東芝テック製複合機に安全ではない初期設定の問題\n\n▶ 各府省庁・独立行政法人は、東芝テック製複合機の利用状況を確認し、初期設定を見直してください。\n▶ 複合機に関するセキュリティ設定ガイドラインを確認し、遵守状況を点検してください。\n▶ 機器の管理責任部署は、初期設定の変更漏れがないか確認し、必要に応じて監査を実施してください。",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://jvn.jp/vu/JVNVU95465400/",
+      "pub_date": "2026-12-11"
+    },
+    {
+      "section_name": "セキュリティ速報",
+      "title": "JVN: GROWIにおける権限チェックの欠如の脆弱性",
+      "summary": "GROWIに権限チェックの欠如の脆弱性\n\n▶ 各府省庁・独立行政法人は、GROWIの利用状況を確認し、速やかにアップデート等を実施してください。\n▶ 脆弱性の詳細を把握し、影響を受けるシステムとデータへのアクセス権限設定を確認してください。\n▶ IPA、JPCERT/CC、NISCからの最新情報を注視し、セキュリティパッチ適用のスケジュールを管理してください。",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://jvn.jp/jp/JVN08613919/",
+      "pub_date": "2026-12-11"
+    },
+    {
+      "section_name": "行政DXトピックス",
+      "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
+      "summary": "「AI時代の人材・組織開発に関するワークショップ」第２回会合開催\n\n▶ 各府省庁・独立行政法人のDX推進担当者および人事・組織開発担当者は、ワークショップの開催結果概要を確認してください。\n▶ AI活用推進に伴う人材育成・組織変革の動向について把握してください。\n▶ （PMO/PjMOとしては、AI活用プロジェクトにおける人材・組織開発の観点からのリスクを考慮してください。）",
+      "source_name": "財務省 新着情報",
+      "source_url": "https://www.mof.go.jp/insideLink/20261211134815.html",
+      "pub_date": "2026-12-11"
+    },
+    {
+      "section_name": "行政DXトピックス",
+      "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合を開催しました",
+      "summary": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合開催\n\n▶ 各府省庁・独立行政法人のEBPM担当者および政策立案・分析担当者は、研究会の議論内容を確認してください。\n▶ 政策立案プロセスにおけるデータ分析の活用高度化に関する動向を把握してください。\n▶ （PMO/PjMOとしては、EBPM推進プロジェクトの進捗や目標設定に参考としてください。）",
+      "source_name": "財務省 新着情報",
+      "source_url": "https://www.mof.go.jp/insideLink/20261210152236.html",
+      "pub_date": "2026-12-11"
+    }
+  ],
+  "news_topics": [
+    {
+      "title": "Cygames、不正アクセスを受け緊急メンテナンス中のタイトルをAWSへ移行、一部データ漏洩も確認",
+      "summary": "Cygamesは、サーバーへの不正アクセスにより緊急メンテナンス中の「ウマ娘」「グラブル」など5タイトルを、早期復旧のためAWSへ移行。一部ゲーム利用データの漏洩も確認された。",
+      "relevance": "クラウド環境におけるセキュリティインシデント発生時の対応計画や、インフラ移行の検討をご提案ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/xronos-xsion-cyberattack-aws-restriction-202612/"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189203"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/impress_watch_1503699854588101091/"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/internet_watch_1503689799952335322/"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/www_watch/trend/www_watch-2163783"
+        },
+        {
+          "name": "togetter.com",
+          "url": "https://togetter.com/li/2781174"
+        },
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "IBMとAWS、ポスト量子時代に向けた基盤構築の新組織「IATG」を設立 - データ保護の重要性",
+      "summary": "IBMとAWSは、ポスト量子時代を見据えた基盤構築のため新組織「IATG」を設立。自社データを安全にAIへ開放するための実践的な要件が重要となる。",
+      "relevance": "将来的な技術動向（ポスト量子暗号など）を踏まえた、データセキュリティとAI連携のあり方についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "techtarget.itmedia.co.jp",
+          "url": "https://techtarget.itmedia.co.jp/tt/article/2612/11/2000003931/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）",
+      "summary": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）\n\n▶ 関連部署は、外為法改正に伴う届出書・報告書の取扱い（経過措置期間）を確認してください。\n▶ （PMO/PjMOとしては、法改正が関連プロジェクトのスケジュールや要件に影響しないか確認してください。）",
+      "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+      "category": "行政DX",
+      "sources": [
+        {
+          "name": "財務省 新着情報",
+          "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261124114759.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "title": "Microsoft・Anthropic CEO、AIの安全性と政府評価の義務化を提言 - AIガバナンスの重要性が浮上",
+      "summary": "MicrosoftやAnthropicのCEOらが、AIの進化に安全対策が追いついていないと警告し、政府による安全性評価の義務化など5つの政策提言を行っている。AIガバナンスへの注目が高まっている。",
+      "relevance": "AI導入におけるリスク管理とガバナンス体制の構築について、最新の動向を踏まえた検討をご提案ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "innovatopia.jp",
+          "url": "https://innovatopia.jp/ai/ai-news/122816/"
+        },
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/63c00207-b160-45eb-930a-888a149423c2"
+        },
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/d39ce639-baca-4aeb-9b50-56a3d192528d"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18095241/?ref=pickstream_116675"
+        },
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/amp/article/itmedia_news_202612112000003936/"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/anthropic-ceo-dario-amodei-time-person-of-the-year/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "Anthropic、「Claude Duet」を150カ国超で提供開始 - AIが仕事を進める業務エージェントの活用が進む",
+      "summary": "Anthropicは、メールやカレンダーを確認し、頼まれる前に動く業務エージェント「Claude Duet」を150カ国超で提供開始。Googleも同様の企業向けAIエージェントを提供しており、業務でのAI活用が加速。",
+      "relevance": "AIエージェントによる業務効率化の可能性について、具体的な活用シナリオや導入効果の検証をご提案ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189201"
+        },
+        {
+          "name": "mediadogs.jp",
+          "url": "https://mediadogs.jp/2026/12/11/anthropic-claude-duet-general-availability/"
+        },
+        {
+          "name": "thebridge.jp",
+          "url": "https://thebridge.jp/2026/12/claude-duet-general-availability"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "政府が「フィジカルAI」と「原子力潜水艦」に言及 - 先端技術への関心と課題",
+      "summary": "政府は「フィジカルAI」の成長戦略における「最初の顧客」となることを目指す一方、大型潜水艦の動力源として原子力導入の可能性に言及した。先端技術への関心と、その実現に向けた課題が示唆されている。",
+      "relevance": "AIや原子力といった先進技術の導入・活用における、技術的・制度的課題についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "thebridge.jp",
+          "url": "https://thebridge.jp/2026/12/mizuho-summit-2026-physical-ai-japan-anchor-tenancy"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/topics/detail/33025207/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AWS、AIエージェントの「暴走」と「高コスト」を防ぐ本番運用の鍵を解説 - データと管理体制の重要性",
+      "summary": "AWSは、AIエージェントの本番運用における「暴走」や「高コスト」を防ぐ鍵として、モデルの賢さだけでなく「データ」と「管理体制」の重要性を強調している。",
+      "relevance": "AIエージェント導入後の運用管理体制の構築と、それに伴うコスト管理についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/article/35256152/"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/sp/188434"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "産廃業界向け業務自動化クラウド、ChatGPT・Claudeと連携 - 製造業向け生成AI講座も新設",
+      "summary": "産廃業界向け業務自動化クラウドに生成AI連携機能が追加され、ChatGPTやClaudeと接続可能になった。また、製造業向けに現場課題を題材とした生成AIハンズオン講座が新設された。",
+      "relevance": "特定の業界や業務に特化したAI活用事例や、現場課題解決に繋がるAI研修のあり方についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "atpress.ne.jp",
+          "url": "https://www.atpress.ne.jp/news/656612"
+        },
+        {
+          "name": "biz.chunichi.co.jp",
+          "url": "https://biz.chunichi.co.jp/blog/42380OUAGNGRL/article/3142380000/10340/"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "AWS、顧客データセンターでAI基盤構築・運用サービスを提供 - Google Cloudもデータ移動不要なAIエージェント提供",
+      "summary": "AWSは、顧客データセンターにAIインフラを構築・運用するサービスを開始。Google Cloudは、データを移動せずにBigQueryやAWS、Azureなどのデータと連携できるAIエージェントを提供。",
+      "relevance": "行政システムにおけるAI基盤の構築・運用や、データ連携の可能性について、最新のクラウドサービス動向を踏まえた検討をご提案ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "xtech.nikkei.com",
+          "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/"
+        },
+        {
+          "name": "ai.watch.impress.co.jp",
+          "url": "https://ai.watch.impress.co.jp/docs/news/2163545.html"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "AWSアドバンストティアサービスパートナー認定 - クラウドから生成AIまで対応",
+      "summary": "フラーがAWSアドバンストティアサービスパートナーに認定され、クラウドから生成AIまで幅広く対応可能となった。",
+      "relevance": "クラウドサービスや生成AIの活用を検討する際に、パートナー選定の参考情報としてご活用ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=000006231.000054842&g=prt"
+        },
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/prtimes_000000564_000005362/"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "全国12自治体の「Claude」活用事例とAI研修会社の選定基準に関する調査",
+      "summary": "全国12自治体で「Claude」がアプリ試作や改修などに活用され、9つの実務成果が報告された。また、AI研修会社の選定について、ChatGPT・Geminiの回答から共通する上位企業が示された。",
+      "relevance": "自治体における生成AIの具体的な活用事例や、AI人材育成のための研修選定における参考情報としてご検討ください。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "kn.itmedia.co.jp",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/11/2000003928/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20112463?news_ref=tag"
+        }
+      ],
+      "score": 6
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "How aegise centralizes keys for remote key injection (RKI) and decryption with AWS Payment Cryptography",
+          "url": "https://aws.amazon.com/jp/blogs/news/aegise_apc_en/",
+          "pub_date": "2026-12-10T11:50:35.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "December 10, 2026",
+          "url": "https://docs.cloud.google.com/release-notes#December_10_2026",
+          "pub_date": "2026-12-10T08:00:00.000Z",
+          "source": "Google Cloud リリースノート"
+        },
+        {
+          "title": "AI によってデータセンター ハードウェアの診断と修理を加速する Google Cloud",
+          "url": "https://cloud.google.com/blog/ja/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
+          "pub_date": "2026-12-10T02:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "GKE で 5 分以内に 5,000 ノードまでセルフサービスでスケーリング可能に",
+          "url": "https://cloud.google.com/blog/ja/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+          "pub_date": "2026-12-10T01:30:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "Google Cloud、 Gemini エージェントを提供開始",
+          "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent/",
+          "pub_date": "2026-12-10T01:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "GKE Dataplane V2 へのインプレース移行のご紹介",
+          "url": "https://cloud.google.com/blog/ja/products/networking/gke-dataplane-v2-in-place-migration/",
+          "pub_date": "2026-12-10T01:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-11T07:25:51.755Z"
+}
