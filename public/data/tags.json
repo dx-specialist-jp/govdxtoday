@@ -2,6 +2,43 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "JVN: Siemens製品に対するアップデート（2026年12月）",
+        "summary": "Siemens製品に対するアップデート（2026年12月）\n\n▶ Siemens製品の脆弱性情報（ICS Advisory）を確認し、該当システムのアップデートを検討\n▶ CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）を参照",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://jvn.jp/vu/JVNVU94213869/",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "JVN: GROWIにおける権限チェックの欠如の脆弱性",
+        "summary": "GROWIに権限チェック欠如の脆弱性\n\n▶ 権限管理における脆弱性（GROWI）を確認し、システム運用におけるアクセス制御を見直し\n▶ JVNの公開情報を参照",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://jvn.jp/jp/JVN08613919/",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "JVN: 東芝テック製複合機における安全ではない初期設定の問題",
+        "summary": "東芝テック製複合機に安全ではない初期設定の問題\n\n▶ 複合機における初期設定の不備を確認し、セキュリティ設定の見直しを検討\n▶ JVNの公開情報を参照",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://jvn.jp/vu/JVNVU95465400/",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "英国政府、6カ国出入国システムに欠陥指摘、自国民データ流出の可能性を緊急調査",
+        "summary": "英国政府は、6カ国の出入国システムに欠陥があるとの指摘を受け、英国民のデータ流出の可能性について緊急調査を開始した。",
+        "source": "newspicks.com",
+        "url": "https://newspicks.com/news/18100859/?ref=picked-news_20729&tabKey=U%3A20729",
+        "relevance": "国際的な出入国管理システムにおけるセキュリティインシデントの可能性について、同様のシステムを運用する際のセキュリティ対策強化をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-11",
         "date_ja": "2026年12月11日（金）",
         "title": "JVN: GROWIにおける権限チェックの欠如の脆弱性",
@@ -4366,6 +4403,33 @@
     ],
     "行政DX": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）",
+        "summary": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）\n\n▶ 法改正に伴う実務手続きの変更点として把握。該当するプロジェクトがあれば、関係部署と連携し影響を確認。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261124114759.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合を開催しました",
+        "summary": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合開催\n\n▶ EBPM（証拠に基づく政策立案）の推進状況として把握。DX・AI活用プロジェクトにおける効果測定・評価手法の参考とする。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/insideLink/20261210152236.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
+        "summary": "「AI時代の人材・組織開発に関するワークショップ」第２回会合開催\n\n▶ AI活用における人材・組織開発の動向として把握。\n▶ 今後のDX推進やAI導入プロジェクトにおける組織体制・人材育成の参考情報として位置づける。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/insideLink/20261211134815.html",
+        "type": "government"
+      },
+      {
         "date": "2026-12-11",
         "date_ja": "2026年12月11日（金）",
         "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合を開催しました",
@@ -4892,6 +4956,46 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "Google、Gemini搭載スマートグラス「Intelligent Eyewear」販売開始、70言語翻訳に対応",
+        "summary": "Googleは、Geminiを搭載したスマートグラス「Intelligent Eyewear」の販売を開始し、70言語の翻訳に対応する。",
+        "source": "moguravr.com",
+        "url": "https://www.moguravr.com/google-intelligent-eyewear-launch/",
+        "relevance": "Gemini搭載スマートグラスの機能と、70言語翻訳という特性について、公共サービスや窓口業務での活用可能性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "Google、Geminiエージェントのグローバル提供開始、AIエージェントのビジネス活用や画像生成テクニックに焦点",
+        "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始し、ビジネスでの活用や画像生成テクニックに焦点を当てた情報を提供している。",
+        "source": "atmarkit.itmedia.co.jp",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+        "relevance": "Geminiエージェントのビジネス活用事例や、AIによる画像生成テクニックについて、業務効率化や新たなコンテンツ制作の可能性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "OpenAI財団理事が「政府転覆級AI」の1年以内の登場を警告し、開発一時停止を提言",
+        "summary": "OpenAI財団の理事を務めるAI安全性研究者が、政府転覆級の強力なAIが1年以内に登場する可能性を指摘し、開発の一時停止を提言した。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/articles/73e95a28c5836becb1ab71360c878506779c39b1/images/000",
+        "relevance": "AI開発の急速な進展と潜在的リスクについて、将来的な政府システムへの影響も考慮した情報収集とリスク評価の必要性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "AnthropicのAIエージェント「Claude Duet」が日本を含む150カ国で一般提供開始、AIモデルの数学的能力向上に伴い利用規約更新",
+        "summary": "Anthropicは、自律型AIエージェント「Claude Duet」の一般提供を日本含む150カ国以上で開始。高度なAIモデルの数学的能力向上を受け、暗号解読利用などを禁止する規約更新も実施。",
+        "source": "hashout.jp",
+        "url": "https://hashout.jp/ai/15630/",
+        "relevance": "AIエージェントの導入検討にあたり、利用規約の確認や、暗号解読などの禁止事項に関する組織内ルールの整備をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-11",
         "date_ja": "2026年12月11日（金）",
@@ -11055,6 +11159,26 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "NEC、Google Cloud Partner Top Engineer 2027受賞、防衛費68兆円で調整",
+        "summary": "NECから3名が「Google Cloud Partner Top Engineer」を受賞。一方、政府は2027年度からの5年間の防衛費を約68兆円で調整している。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=000001510.000078149&g=prt",
+        "relevance": "クラウドパートナーとしての技術力評価、および防衛関連予算の動向について、将来的なIT投資計画との関連性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "シスコ、日本市場向けに政府機関・重要インフラ向けデジタル基盤「Sovereign Critical Infrastructure」を発表、自治体ITシステム満足度調査でストレージ部門1位",
+        "summary": "シスコシステムズは、日本市場向けに「Sovereign Critical Infrastructure」を発表。一方、自治体ITシステム満足度調査では、ストレージ部門で3年連続1位となった。",
+        "source": "internet.watch.impress.co.jp",
+        "url": "https://internet.watch.impress.co.jp/docs/news/2163617.html",
+        "relevance": "政府機関や重要インフラ向けデジタル基盤の動向、および自治体ITシステムにおけるストレージ部門の評価について、情報収集とベンダー選定の参考にご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-11",
         "date_ja": "2026年12月11日（金）",
         "title": "AWSアドバンストティアサービスパートナー認定 - クラウドから生成AIまで対応",
@@ -12787,6 +12911,16 @@
     ],
     "制度/ガイドライン": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "約40自治体でマイナンバーカード署名用電子証明書が意図せず失効、本人確認に影響",
+        "summary": "約40の地方自治体で、一部住民のマイナンバーカード署名用電子証明書が意図せず失効したことが判明し、謝罪を公表している。",
+        "source": "xtech.nikkei.com",
+        "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00989/120700226/",
+        "relevance": "マイナンバーカード関連システムの運用状況や、本人確認手続きへの影響について、関連自治体の対応事例を参考に確認をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-09",
         "date_ja": "2026年12月9日（水）",
         "title": "政府、成長戦略実行計画の原案提示とAX社会実装加速化プランを決定",
@@ -14149,6 +14283,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "クラウドサイン、全国の自治体における累計送信件数60万件を突破、導入自治体数は400超",
+        "summary": "弁護士ドットコムの電子契約サービス「クラウドサイン」は、全国の自治体で累計60万件以上の送信件数を記録し、400を超える自治体に導入されている。",
+        "source": "prtimes.jp",
+        "url": "https://prtimes.jp/main/html/rd/p/000000624.000044347.html",
+        "relevance": "電子契約サービスの普及状況や、400を超える自治体での導入事例について、行政手続きのデジタル化推進における参考情報としてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-11",
         "date_ja": "2026年12月11日（金）",
         "title": "全国12自治体の「Claude」活用事例とAI研修会社の選定基準に関する調査",
@@ -15360,6 +15504,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "Flutter UKI における Amazon Redshift の 10 年",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/a-decade-of-amazon-redshift-at-flutter-uki/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "Aurora DSQL クラスターをポイントインタイムリカバリで保護する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/protect-aurora-dsql-clusters-with-point-in-time-recovery/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "Well-Architected Foundations Accelerator と継続的なアセスメント",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-11",
         "date_ja": "2026年12月11日（金）",
@@ -21024,6 +21213,42 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "Google Cloud パートナーが Gemini のライブデモを 15 分未満で構築している方法",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "エンタープライズ グレードの信頼性を実現する設計: AI 時代を支える Google の自己修復型グローバル ネットワークの仕組み",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "ポスト量子暗号への移行: 今すぐできる企業の備え",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "December 11, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_11_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-11",
         "date_ja": "2026年12月11日（金）",
         "title": "GKE Dataplane V2 へのインプレース移行のご紹介",
@@ -25220,6 +25445,15 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "「AI・人工知能EXPO NEO」にサービス統括本部 中植が登壇します",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/11/1968226504/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-09",
         "date_ja": "2026年12月9日（水）",
         "title": "「NIKKEI FORUM グローバル GX/AI金融会議札幌 2026」にて弊社執行役員の前田が登壇します",
@@ -26788,6 +27022,16 @@
     ],
     "AIガバナンス": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "AIガバナンス、AI法・AI事業者ガイドライン整備、ISO42001認証取得、AI倫理憲章策定など、AI活用におけるガバナンス体制構築とリスク管理の動向",
+        "summary": "AI活用促進とリスク管理の両立に向け、AI法・AI事業者ガイドライン整備、ISO42001認証取得、AI倫理憲章策定、セキュアなエージェント型企業の設計図、組織内の知識・データ統合、物理AIのガバナンスなど、多岐にわたるAIガバナンスの取り組みが進んでいる。",
+        "source": "crystal-method.com",
+        "url": "https://crystal-method.com/ja/news/attuned-motivation-mcp-hr-ai-integration-2/",
+        "relevance": "AI活用におけるガバナンス体制の構築、AI法・ガイドラインへの対応、AI倫理の考慮、およびISO42001のような国際規格の導入検討についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-09",
         "date_ja": "2026年12月9日（水）",
         "title": "加速するAIと追いつかないガバナンス、評価方法の模索",
@@ -28162,6 +28406,33 @@
     ],
     "財務省": [
       {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）",
+        "summary": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）\n\n▶ 法改正に伴う実務手続きの変更点として把握。該当するプロジェクトがあれば、関係部署と連携し影響を確認。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261124114759.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合を開催しました",
+        "summary": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合開催\n\n▶ EBPM（証拠に基づく政策立案）の推進状況として把握。DX・AI活用プロジェクトにおける効果測定・評価手法の参考とする。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/insideLink/20261210152236.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-12",
+        "date_ja": "2026年12月12日（土）",
+        "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
+        "summary": "「AI時代の人材・組織開発に関するワークショップ」第２回会合開催\n\n▶ AI活用における人材・組織開発の動向として把握。\n▶ 今後のDX推進やAI導入プロジェクトにおける組織体制・人材育成の参考情報として位置づける。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/insideLink/20261211134815.html",
+        "type": "government"
+      },
+      {
         "date": "2026-12-11",
         "date_ja": "2026年12月11日（金）",
         "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合を開催しました",
@@ -28563,26 +28834,26 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 204,
+    "セキュリティ": 208,
     "その他": 198,
     "行政AI": 42,
-    "行政DX": 56,
-    "AI活用": 616,
-    "クラウド/インフラ": 173,
-    "制度/ガイドライン": 136,
-    "自治体DX事例": 121,
-    "AWS最新情報": 629,
-    "Google Cloud最新情報": 408,
+    "行政DX": 59,
+    "AI活用": 620,
+    "クラウド/インフラ": 175,
+    "制度/ガイドライン": 137,
+    "自治体DX事例": 122,
+    "AWS最新情報": 634,
+    "Google Cloud最新情報": 412,
     "働き方/業務改革": 52,
-    "さくらのクラウド最新情報": 174,
-    "AIガバナンス": 52,
+    "さくらのクラウド最新情報": 175,
+    "AIガバナンス": 53,
     "ガバメントクラウド": 10,
     "調達・契約": 28,
     "デジタル庁": 3,
     "調達/契約": 14,
     "プロジェクト管理": 28,
     "行政DX事例": 1,
-    "財務省": 42
+    "財務省": 45
   },
-  "updated_at": "2026-12-11T07:25:51.768Z"
+  "updated_at": "2026-12-12T07:21:46.493Z"
 }

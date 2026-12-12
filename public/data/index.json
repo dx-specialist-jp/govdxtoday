@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-12",
+      "summary_short": "JVN: 東芝テック製複合機における安全ではない初期設定の問…など6件",
+      "article_count": 16,
+      "has_security_alert": true
+    },
+    {
       "date": "2026-12-11",
       "summary_short": "更新：Microsoft 製品の脆弱性対策について(2026…など6件",
       "article_count": 17,
@@ -533,12 +539,6 @@
       "summary_short": "デジタル庁運用システムへの不正アクセスによる個人情報漏え…など7件",
       "article_count": 7,
       "has_security_alert": false
-    },
-    {
-      "date": "2026-09-12",
-      "summary_short": "デジタル庁運用の政府共通基盤システムへの不正アクセス、公…など7件",
-      "article_count": 7,
-      "has_security_alert": true
     }
   ]
 }
