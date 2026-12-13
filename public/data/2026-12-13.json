@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-13",
+  "date_ja": "2026年12月13日（日）",
+  "news_summary": [
+    "米国政府はAIサイバー攻撃対策でAI防御強化、ネット公開システムを30日以内に洗い出す方針です。",
+    "米州政府ではサイバー攻撃で支払い・失業保険システムに被害、メリーランド州は非常事態宣言です。",
+    "行政・自治体でAIエージェントによるOutlook連携やAIモデル性能向上、脆弱性検査機能が進展しています。",
+    "EUはAWS・Azureをデジタル市場法（DMA）でゲートキーパー指定、AWS Amplify機能刷新を発表しました。",
+    "英国はAI安全協定へ最先端AIモデルの安全基準公開、国内NTT東日本グループはAIガバナンス設計を進めます。",
+    "茨城県龍ケ崎市は行政手続きデジタル化推進のためPoliPoli Govを導入、SIB活用プロジェクトとも関連します。"
+  ],
+  "security_alerts": [],
+  "hero_article": null,
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "AI・サイバー攻撃に対する米政府・州政府の防御強化と影響",
+      "summary": "米政府はAIを使ったサイバー攻撃に対抗するため、AIによる防御強化を進め、ネット公開システムを30日以内に洗い出す方針です。一方、米州政府ではサイバー攻撃により支払いシステムや失業保険システムに被害が出ており、メリーランド州では非常事態宣言が出されました。",
+      "relevance": "行政システムにおけるサイバー攻撃のリスクと、それに対する防御策の検討についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189238"
+        },
+        {
+          "name": "zaikei.co.jp",
+          "url": "https://www.zaikei.co.jp/article/20261212/881954.html"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18104741/?ref=pickstream_1002"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18106154/?block=headline&ref=index"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18102505/?block=categories&ref=index&tabKey=U%3A20729"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "行政・自治体でのAI（生成AI含む）活用と連携機能の進展",
+      "summary": "AIエージェントがOutlookの空き時間検索やメール下書き作成を自動化し、行政書士が事務所サイトを自作する事例が報告されています。また、ChatGPT、Claude、GeminiなどのAIモデルの性能向上や、GitHub Copilotの脆弱性検査機能も紹介されています。",
+      "relevance": "行政手続きの効率化や職員の業務支援に活用できるAI連携機能や、AIモデルの最新動向についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18107285/?ref=news-summary_4212306"
+        },
+        {
+          "name": "hashout.jp",
+          "url": "https://hashout.jp/ai/15697/"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18107153/?ref=picked-news_20191&tabKey=U%3A20191"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/12d0cb3b-fcae-438d-b4b4-7b7f519cf73f"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189208"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/50cc0bf9e80e7162"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/pcwatch_1504229612158206015/"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/pcwatch_1504282637448921133/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20118999?news_ref=60_60"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20118433?news_ref=tag"
+        },
+        {
+          "name": "hireplanner.com",
+          "url": "https://www.hireplanner.com/frontend/companies/gemini-group-kk/jobs/%E6%94%BF%E7%AD%96%E6%B8%89%E5%A4%96%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%E3%82%A2%E3%83%95%E3%82%A7%E3%82%A2%E3%83%BC%E3%82%BA-%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/7b15160d7f867a4fc20e70608301384845e7b072/images/000"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "EUによるAWS・AzureのDMAゲートキーパー指定とクラウドサービスの動向",
+      "summary": "欧州委員会はEUデジタル市場法（DMA）に基づき、Amazon Web Services（AWS）とMicrosoft Azureをゲートキーパーに指定しました。また、AWS Amplifyが刷新され、Webアプリの公開・運用に必要な機能が月額定額で提供されるようになります。",
+      "relevance": "政府システムにおけるクラウドサービスの利用状況と、海外の規制動向についてご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "sustainablejapan.jp",
+          "url": "https://sustainablejapan.jp/2026/12/12/eu-dma-meta-amazon/133601"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20119000?news_ref=top_newComments"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AIガバナンスの国際的動向と国内での制度設計・リスク管理",
+      "summary": "英国ではAI安全協定の締結を目指し、最先端モデルの安全基準が公開されました。米国ではAI軍拡競争と安全ガバナンスの間の課題が指摘され、AIエージェントの自動停止機構の導入状況や、十分なガバナンスがない場合の事業中断リスクが示されています。国内ではNTT東日本グループがAIガバナンスの企画・運営に携わり、AIリスクマネジメントの制度設計を進めています。",
+      "relevance": "AI活用におけるリスク管理とガバナンス体制の構築についてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/economy-news/article-1788390"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/fcf754e3-e389-4968-a255-7ed656b58579"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/uk-aisi-frontier-model-safety-standards/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/podcast/3c1e934af82d5f50"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/90e2e7bf-de80-4a01-a6d7-c3b222a234b7"
+        },
+        {
+          "name": "tocana.jp",
+          "url": "https://tocana.jp/2026/12/post_302588_entry.html"
+        },
+        {
+          "name": "zaikei.co.jp",
+          "url": "https://www.zaikei.co.jp/article/20261212/881991.html"
+        },
+        {
+          "name": "dmm.com",
+          "url": "https://www.dmm.com/mono/book/-/detail/=/cid=bkt34938702/"
+        },
+        {
+          "name": "jp.indeed.com",
+          "url": "https://jp.indeed.com/viewjob?jk=3b6ff8a1a4eda685"
+        },
+        {
+          "name": "liber-craft.co.jp",
+          "url": "https://liber-craft.co.jp/column/ai-governance"
+        },
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/627431/?from=related_list"
+        },
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=000000082.000048280&g=prt"
+        },
+        {
+          "name": "robotstart.info",
+          "url": "https://robotstart.info/article/2026/12/11/382729.html"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20117598?news_ref=top_newComments"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "米国政府による給食栄養基準案と超加工食品研究定義案の発表",
+      "summary": "米国政府は、給食栄養基準案と超加工食品研究定義案を発表し、食品栄養改善の強化を進めます。",
+      "relevance": "国民の健康増進に資する政策立案におけるデータ活用や基準策定の動向についてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "sustainablejapan.jp",
+          "url": "https://sustainablejapan.jp/2026/12/13/usa-nutrition/133635"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "総務省会議におけるソフトバンクの「原則、規制なし」提唱",
+      "summary": "総務省の会議において、ソフトバンクはモバイル事業に関して「原則、規制なし」を提唱しました。",
+      "relevance": "通信インフラやデジタルサービスに関する規制緩和の動向についてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/mobile/amp/2612/13/news007.html"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "title": "茨城県龍ケ崎市における行政手続きデジタル化へのPoliPoli Gov導入",
+      "summary": "茨城県龍ケ崎市が、行政手続きのデジタル化推進のため、PoliPoli Govを導入します。SIBを活用した地域課題解決プロジェクト「自治体共創ファンド」とも関連しています。",
+      "relevance": "先進的な自治体における行政手続きのデジタル化事例についてご検討ください。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/600348/?from=related_list"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "ふるさと納税を活用したガバメントクラウドファンディングの事例",
+      "summary": "ふるさと納税を活用したガバメントクラウドファンディングの寄附募集が開始されており、子供たちが安心して学べる環境整備や、通学頻度に応じた授業料設定に役立てられています。",
+      "relevance": "行政サービス提供における新たな資金調達手法としてのガバメントクラウドファンディングについてご検討ください。",
+      "category": "調達・契約",
+      "sources": [
+        {
+          "name": "u-kosodate.com",
+          "url": "https://u-kosodate.com/news/214/"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/2e37b12b872d21fd4cf744cf1934f629925bbd27?page=3"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "生成AIが変える「求められるスキル」とフリーランスの正社員回帰",
+      "summary": "生成AIの普及により、求められるスキルが変化し、フリーランスの正社員回帰が加速しています。内閣官房が2020年に行った調査では、国内のフリーランスについて分析されていました。",
+      "relevance": "AI活用がもたらす働き方や人材育成への影響についてご検討ください。",
+      "category": "働き方/業務改革",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/732a84e67e85f36c915b4850b784500634156012?page=2"
+        },
+        {
+          "name": "yomiuri.co.jp",
+          "url": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00145/"
+        }
+      ],
+      "score": 6
+    }
+  ],
+  "cloud_updates": [],
+  "generated_at": "2026-12-13T05:48:08.834Z"
+}

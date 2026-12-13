@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-13",
+      "summary_short": "AI・サイバー攻撃に対する米政府・州政府の防御強化と影響…など9件",
+      "article_count": 9,
+      "has_security_alert": false
+    },
+    {
       "date": "2026-12-12",
       "summary_short": "JVN: 東芝テック製複合機における安全ではない初期設定の問…など6件",
       "article_count": 16,
@@ -531,12 +537,6 @@
     {
       "date": "2026-09-14",
       "summary_short": "デジタル庁運用システムへの不正アクセスと個人情報漏洩、ガ…など7件",
-      "article_count": 7,
-      "has_security_alert": false
-    },
-    {
-      "date": "2026-09-13",
-      "summary_short": "デジタル庁運用システムへの不正アクセスによる個人情報漏え…など7件",
       "article_count": 7,
       "has_security_alert": false
     }
