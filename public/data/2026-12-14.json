@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-14",
+  "date_ja": "2026年12月14日（月）",
+  "news_summary": [
+    "Microsoft Azureで大規模障害発生、政府システムへの影響の可能性あり",
+    "政府はAI・デジタル改革を進める一方、自治体DX推進の遅れが課題",
+    "AIエージェント活用や不正アクセスによるシステム停止事例が報告",
+    "AIガバナンス、データ品質、セキュリティ対策、リスクマネジメントの重要性が高まる"
+  ],
+  "security_alerts": [
+    {
+      "title": "お知らせ：JPCERT/CC Eyes「AIエージェントを用いた.NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」",
+      "url": "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性",
+      "url": "https://jvn.jp/jp/JVN73724633/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: 決済ナビEC-CUBE決済モジュールにおける複数の脆弱性",
+      "url": "https://jvn.jp/jp/JVN40700717/",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": null,
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "政府・自治体におけるAI活用と導入・運用における課題",
+      "summary": "政府はAI・デジタル改革を進める一方、自治体ではDX推進の遅れや職員のITリテラシー不足が課題となっている。AIエージェントの活用や、不正アクセスによるシステム停止事例も報告されている。",
+      "relevance": "AI導入・活用における、職員研修、システム標準化、セキュリティ対策、ガバナンス体制の構築についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "london3.jp",
+          "url": "https://london3.jp/aiwords/news/2026-12-14-weekly-roundup-1207.html"
+        },
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/14/news006_5.html"
+        },
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/14/news004.html"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/cead189e3193a570"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189251"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189255"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189254"
+        },
+        {
+          "name": "bcnretail.com",
+          "url": "https://www.bcnretail.com/news/detail/20261213_686789.html"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/cf11d5cc09ddb4d6"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/7a01e0e2-fb6a-4691-bbd5-993848d9b203"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "http://www.excite.co.jp/news/article/Macotakara_macotakara_52565/"
+        },
+        {
+          "name": "gyosei-sasakidaicyou.com",
+          "url": "https://www.gyosei-sasakidaicyou.com/%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB%E4%BD%90%E3%80%85%E6%9C%A8%E5%A4%A7%E5%85%86%E4%BA%8B%E5%8B%99%E6%89%80web/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "Microsoft Azureで複数リージョンに影響する大規模障害発生、政府システムにも影響の可能性",
+      "summary": "Microsoft Azureでストレージ基盤の一部に不具合が発生し、日本を含む複数リージョンで障害が発生した。過去にもMicrosoft 365で同様の障害が発生し、政府システムに影響を与えた。",
+      "relevance": "Azureを利用する政府システムにおける、障害発生時の代替策や影響範囲の特定、復旧対応計画についてご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189263"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18110388/?block=headline&ref=index"
+        },
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/8fbd5ecd-221f-4f6c-b777-d8c7dde46635"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/97e88f91844dba2d6d5b605cae25301a756f2348/images/000"
+        },
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/01c2cb64-8760-4ab2-9251-7390ff87342d"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/97e88f91844dba2d6d5b605cae25301a756f2348"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "政府、非核三原則の「例外明記」を見送りへ",
+      "summary": "政府が年内に目指す安全保障関連の3文書改定において、非核三原則の「持ち込ませず」に関する例外明記を見送ることが明らかになった。",
+      "relevance": "安全保障関連政策の変更が、ITインフラやシステム要件に与える影響についてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/tbs/politics/tbs-3154663"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "AIガバナンスとリスク管理の重要性が高まる",
+      "summary": "AIの進化に伴い、AIガバナンス、データ品質、セキュリティ対策、リスクマネジメントの重要性が増している。企業はAIの安全な活用に向けた体制構築を進めている。",
+      "relevance": "AI導入・運用における、AIガバナンス体制の構築、リスク評価、セキュリティ対策、法規制遵守についてご検討ください。",
+      "category": "AIガバナンス",
+      "sources": [
+        {
+          "name": "enterprisezine.jp",
+          "url": "https://enterprisezine.jp/article/detail/25722"
+        },
+        {
+          "name": "active.nikkeibp.co.jp",
+          "url": "https://active.nikkeibp.co.jp/atcl/act/19/00012/121401799/?i_cid=nbpnxta_sied_newarticles"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/australia-pm-ai-human-control-cyberattacks/"
+        },
+        {
+          "name": "bizzine.jp",
+          "url": "https://bizzine.jp/article/detail/13940"
+        },
+        {
+          "name": "atpress.ne.jp",
+          "url": "https://www.atpress.ne.jp/news/658634"
+        },
+        {
+          "name": "legalontech.jp",
+          "url": "https://legalontech.jp/11424/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20122610?news_ref=20_20"
+        },
+        {
+          "name": "robotstart.info",
+          "url": "https://robotstart.info/article/2026/12/14/382730.html"
+        },
+        {
+          "name": "nri-secure.co.jp",
+          "url": "https://www.nri-secure.co.jp/blog/interview-isaca-nris-2026"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000112.000115680.html"
+        },
+        {
+          "name": "note.intimatemerger.com",
+          "url": "https://note.intimatemerger.com/n/ne5830b929084"
+        },
+        {
+          "name": "khb-tv.co.jp",
+          "url": "https://www.khb-tv.co.jp/news/17129586"
+        },
+        {
+          "name": "weeklybcn.com",
+          "url": "https://www.weeklybcn.com/journal/column/detail/20261214_218708.html"
+        },
+        {
+          "name": "cresco.co.jp",
+          "url": "https://www.cresco.co.jp/ja/news/news8917172286861888816.html"
+        },
+        {
+          "name": "japan.cnet.com",
+          "url": "https://japan.cnet.com/release/31232076/"
+        },
+        {
+          "name": "the-miyanichi.co.jp",
+          "url": "https://www.the-miyanichi.co.jp/pressrelease/dreamnews/1338014.html"
+        },
+        {
+          "name": "newscast.jp",
+          "url": "https://newscast.jp/smart/news/6157857"
+        },
+        {
+          "name": "doda.jp",
+          "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016536569/"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000196613.html"
+        }
+      ],
+      "score": 9
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする",
+          "url": "https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa/",
+          "pub_date": "2026-12-13T14:10:01.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AWS Billing and Cost Management のデータハブ (プレビュー) を使って、AWS Ops Agent for FinOps にリソースレベルのコストを質問する",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/",
+          "pub_date": "2026-12-13T13:04:01.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "December 13, 2026",
+          "url": "https://docs.cloud.google.com/release-notes#December_13_2026",
+          "pub_date": "2026-12-13T08:00:00.000Z",
+          "source": "Google Cloud リリースノート"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-14T05:24:15.598Z"
+}

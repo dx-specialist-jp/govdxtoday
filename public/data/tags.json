@@ -4967,6 +4967,16 @@
     ],
     "AI活用": [
       {
+        "date": "2026-12-14",
+        "date_ja": "2026年12月14日（月）",
+        "title": "政府・自治体におけるAI活用と導入・運用における課題",
+        "summary": "政府はAI・デジタル改革を進める一方、自治体ではDX推進の遅れや職員のITリテラシー不足が課題となっている。AIエージェントの活用や、不正アクセスによるシステム停止事例も報告されている。",
+        "source": "london3.jp",
+        "url": "https://london3.jp/aiwords/news/2026-12-14-weekly-roundup-1207.html",
+        "relevance": "AI導入・活用における、職員研修、システム標準化、セキュリティ対策、ガバナンス体制の構築についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-13",
         "date_ja": "2026年12月13日（日）",
         "title": "行政・自治体でのAI（生成AI含む）活用と連携機能の進展",
@@ -11179,6 +11189,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-14",
+        "date_ja": "2026年12月14日（月）",
+        "title": "Microsoft Azureで複数リージョンに影響する大規模障害発生、政府システムにも影響の可能性",
+        "summary": "Microsoft Azureでストレージ基盤の一部に不具合が発生し、日本を含む複数リージョンで障害が発生した。過去にもMicrosoft 365で同様の障害が発生し、政府システムに影響を与えた。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189263",
+        "relevance": "Azureを利用する政府システムにおける、障害発生時の代替策や影響範囲の特定、復旧対応計画についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-13",
         "date_ja": "2026年12月13日（日）",
         "title": "EUによるAWS・AzureのDMAゲートキーパー指定とクラウドサービスの動向",
@@ -12940,6 +12960,16 @@
       }
     ],
     "制度/ガイドライン": [
+      {
+        "date": "2026-12-14",
+        "date_ja": "2026年12月14日（月）",
+        "title": "政府、非核三原則の「例外明記」を見送りへ",
+        "summary": "政府が年内に目指す安全保障関連の3文書改定において、非核三原則の「持ち込ませず」に関する例外明記を見送ることが明らかになった。",
+        "source": "topics.smt.docomo.ne.jp",
+        "url": "https://topics.smt.docomo.ne.jp/article/tbs/politics/tbs-3154663",
+        "relevance": "安全保障関連政策の変更が、ITインフラやシステム要件に与える影響についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-13",
         "date_ja": "2026年12月13日（日）",
@@ -15574,6 +15604,24 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-14",
+        "date_ja": "2026年12月14日（月）",
+        "title": "AWS Billing and Cost Management のデータハブ (プレビュー) を使って、AWS Ops Agent for FinOps にリソースレベルのコストを質問する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-14",
+        "date_ja": "2026年12月14日（月）",
+        "title": "Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-12",
         "date_ja": "2026年12月12日（土）",
@@ -21282,6 +21330,15 @@
       }
     ],
     "Google Cloud最新情報": [
+      {
+        "date": "2026-12-14",
+        "date_ja": "2026年12月14日（月）",
+        "title": "December 13, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_13_2026",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-12",
         "date_ja": "2026年12月12日（土）",
@@ -27102,6 +27159,16 @@
     ],
     "AIガバナンス": [
       {
+        "date": "2026-12-14",
+        "date_ja": "2026年12月14日（月）",
+        "title": "AIガバナンスとリスク管理の重要性が高まる",
+        "summary": "AIの進化に伴い、AIガバナンス、データ品質、セキュリティ対策、リスクマネジメントの重要性が増している。企業はAIの安全な活用に向けた体制構築を進めている。",
+        "source": "enterprisezine.jp",
+        "url": "https://enterprisezine.jp/article/detail/25722",
+        "relevance": "AI導入・運用における、AIガバナンス体制の構築、リスク評価、セキュリティ対策、法規制遵守についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-12",
         "date_ja": "2026年12月12日（土）",
         "title": "AIガバナンス、AI法・AI事業者ガイドライン整備、ISO42001認証取得、AI倫理憲章策定など、AI活用におけるガバナンス体制構築とリスク管理の動向",
@@ -28928,15 +28995,15 @@
     "その他": 198,
     "行政AI": 42,
     "行政DX": 59,
-    "AI活用": 621,
-    "クラウド/インフラ": 176,
-    "制度/ガイドライン": 140,
+    "AI活用": 622,
+    "クラウド/インフラ": 177,
+    "制度/ガイドライン": 141,
     "自治体DX事例": 123,
-    "AWS最新情報": 634,
-    "Google Cloud最新情報": 412,
+    "AWS最新情報": 636,
+    "Google Cloud最新情報": 413,
     "働き方/業務改革": 53,
     "さくらのクラウド最新情報": 175,
-    "AIガバナンス": 53,
+    "AIガバナンス": 54,
     "ガバメントクラウド": 10,
     "調達・契約": 29,
     "デジタル庁": 3,
@@ -28945,5 +29012,5 @@
     "行政DX事例": 1,
     "財務省": 45
   },
-  "updated_at": "2026-12-13T05:48:08.847Z"
+  "updated_at": "2026-12-14T05:24:15.611Z"
 }

@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-14",
+      "summary_short": "政府・自治体におけるAI活用と導入・運用における課題…など4件",
+      "article_count": 4,
+      "has_security_alert": true
+    },
+    {
       "date": "2026-12-13",
       "summary_short": "AI・サイバー攻撃に対する米政府・州政府の防御強化と影響…など9件",
       "article_count": 9,
@@ -533,12 +539,6 @@
       "summary_short": "Anthropic、カリフォルニア州と提携し公的機関へA…など8件",
       "article_count": 8,
       "has_security_alert": true
-    },
-    {
-      "date": "2026-09-14",
-      "summary_short": "デジタル庁運用システムへの不正アクセスと個人情報漏洩、ガ…など7件",
-      "article_count": 7,
-      "has_security_alert": false
     }
   ]
 }
