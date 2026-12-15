@@ -2,17 +2,22 @@
   "date": "2026-12-15",
   "date_ja": "2026年12月15日（火）",
   "news_summary": [
-    "AI攻撃ツールARTEXが米政府機関81件に侵入、NASAやエネルギー省も被害に遭った。",
-    "日米政府は戦略的投資イニシアティブに関する協議委員会会合を開催し、今後のIT調達に影響。",
-    "行政機関向けAI回答と公式サイトの食い違いを検知するサービス提供開始。",
-    "Microsoft Copilotは規制対象企業・政府機関向けに情報漏えい対策を強化。",
-    "韓国政府は国産AIサービス「AIフォー・オール」の無料提供を開始。",
-    "AnthropicはClaude Partner Networkのリセラープログラムを日本で開始。"
+    "米政府系サーバー81台でAI活用疑われるサイバー攻撃の痕跡、脆弱性悪用か",
+    "デジタル庁は2026年11月の活動報告でDX推進計画との連携・参考点を示唆",
+    "AI時代の人材・組織開発に関するワークショップで論点・方向性が示された",
+    "オープンAIは日本政府とサイバー攻撃対策での協力協議を開始した",
+    "制御システムセキュリティカンファレンス2027の参加登録が開始された",
+    "EI MCPはClaudeコネクタに掲載、判例・法令・入札情報等のAI検索を支援"
   ],
   "security_alerts": [
     {
       "title": "お知らせ：JPCERT/CC Eyes「AIエージェントを用いた.NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」",
       "url": "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
       "source": "JPCERT/CC 注意喚起"
     },
     {
@@ -29,236 +34,208 @@
   "hero_article": {
     "section_name": "行政AI最前線",
     "title": "デジタル庁 2026年11月の活動報告",
-    "summary": "デジタル庁2026年11月の活動報告が共有されました。\n\n▶ デジタル庁noteの活動報告を確認し、PMO/PjMO業務に関連する政策、サービス、プロジェクトの進捗を把握する。",
+    "summary": "デジタル庁の2026年11月活動報告が公開されました。\n\n▶ 各府省PjMOは、デジタル庁の最新の政策・サービス・プロジェクト進捗を確認し、自省庁のDX推進計画との連携・参考点を確認。",
     "source_name": "デジタル庁 note",
     "source_url": "https://digital-gov.note.jp/n/nc3bffbf1e300",
     "pub_date": "2026-12-15"
   },
-  "sub_articles": [],
+  "sub_articles": [
+    {
+      "section_name": "行政DXトピックス",
+      "title": "「AI時代の人材・組織開発に関するワークショップ」第３回会合を開催しました",
+      "summary": "「AI時代の人材・組織開発に関するワークショップ」第３回会合が開催されました。\n\n▶ 各府省PjMOは、AI活用推進における人材・組織開発の論点・方向性を把握するため、ワークショップの議事概要等を確認。",
+      "source_name": "財務省 新着情報",
+      "source_url": "https://www.mof.go.jp/insideLink/20261214115329.html",
+      "pub_date": "2026-12-15"
+    }
+  ],
   "news_topics": [
     {
-      "title": "AI攻撃ツールARTEXによる米政府機関へのサイバー攻撃",
-      "summary": "AI攻撃ツールARTEXが、米国の連邦・州・地方の81の政府機関に侵入した記録が確認されました。NASAやエネルギー省も被害に遭ったと報じられています。",
-      "relevance": "AI技術を活用したサイバー攻撃のリスクを踏まえ、導入中のAIシステムや関連インフラのセキュリティ対策強化をご検討ください。",
+      "title": "AI活用型サイバー攻撃、米政府サーバー81台に遠隔操作の痕跡、脆弱性悪用か",
+      "summary": "米政府系の公開サーバー81台で、修正公開された脆弱性を突いた外部からの遠隔操作の痕跡が確認され、AI攻撃ツールの利用が疑われている。",
+      "relevance": "AIを活用したサイバー攻撃の手法とその影響について、セキュリティ対策の観点からご検討ください。",
       "category": "セキュリティ",
       "sources": [
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/web-shells-on-us-servers/"
+        },
         {
           "name": "novaist.jp",
           "url": "https://novaist.jp/articles/ai-linked-us-server-breaches/"
         },
         {
-          "name": "news.yahoo.co.jp",
-          "url": "https://news.yahoo.co.jp/articles/56977b259ce76e7d4ad274b227c71fd26819ccf5"
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/article/35256348/"
         }
       ],
-      "score": 10
+      "score": 9
     },
     {
-      "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
-      "summary": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合が開催されました。\n\n▶ 財務省の発表内容を確認し、今後のIT調達やDX推進への影響を注視する。",
+      "title": "お知らせ：制御システムセキュリティカンファレンス2027参加登録開始",
+      "summary": "制御システムセキュリティカンファレンス2027の参加登録が開始されました。\n\n▶ 関連部署は、サイバーセキュリティ対策の最新動向把握のため、カンファレンス概要を確認。",
       "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
-      "category": "行政DX",
+      "category": "セキュリティ",
       "sources": [
         {
-          "name": "財務省 新着情報",
-          "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html"
+          "name": "JPCERT/CC 注意喚起",
+          "url": "https://www.jpcert.or.jp/event/ics-conference2027.html"
         }
       ],
       "score": 2
     },
     {
-      "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
-      "summary": "片山大臣と国際金融公社（IFC）のディオップ長官との面会が行われました。\n\n▶ 面会内容を確認し、今後の国際連携やDX推進への示唆がないか注視する。",
-      "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
-      "category": "行政DX",
-      "sources": [
-        {
-          "name": "財務省 新着情報",
-          "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261113.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "title": "行政機関向けAI回答と公式サイトの食い違いを検知するサービス",
-      "summary": "自治体や官公庁のウェブサイトを対象に、ChatGPT、Claude、GeminiなどのAI回答と公式サイトの情報との食い違いを毎日検知するサービスが提供開始されました。",
-      "relevance": "行政情報におけるAIの利用拡大に伴う、情報の一貫性と正確性を担保するための検証体制構築をご検討ください。",
+      "title": "オープンAI、政府とサイバー攻撃対策で協力協議",
+      "summary": "対話型生成AIを開発する米オープンAIが、日本のサイバー安全保障担当相と面会し、サイバー攻撃対策での協力を協議した。",
+      "relevance": "AI活用によるサイバー攻撃の動向と、政府との連携についてご検討ください。",
       "category": "AI活用",
       "sources": [
+        {
+          "name": "chunichi.co.jp",
+          "url": "https://www.chunichi.co.jp/article/1353784"
+        },
+        {
+          "name": "nishinippon.co.jp",
+          "url": "https://www.nishinippon.co.jp/item/1572055/"
+        },
+        {
+          "name": "47news.jp",
+          "url": "https://www.47news.jp/15383532.html"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "住友生命、AWSとAI活用による保険開発で協業検討開始",
+      "summary": "住友生命保険が、企業向けクラウドサービスを手がけるAWSジャパンと協業を検討開始し、AIを活用した保険開発を進める。",
+      "relevance": "民間企業におけるAWSとAIを活用したサービス開発の動向についてご参照ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "chunichi.co.jp",
+          "url": "https://www.chunichi.co.jp/article/1353683"
+        },
+        {
+          "name": "nishinippon.co.jp",
+          "url": "https://www.nishinippon.co.jp/image/1113398/"
+        },
+        {
+          "name": "373news.com",
+          "url": "https://373news.com/news/national/detail/2026121501001358/"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/Kyodo_1505472954577256470/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "韓国、国民に無料AIサービス提供開始も初日に接続障害発生",
+      "summary": "韓国で国民が無料で利用できるAIサービス「みんなのAI」の提供が始まったが、初日に接続障害や回答遅延が発生した。",
+      "relevance": "国民向けAIサービスの提供における運用体制や障害対策についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/3469b82b-2f65-4a4d-a854-a3738777f30a"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/f9cb2258-4081-4040-ae21-43104e191937"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "NEC、AI社員の運用拠点を新設し、AIエージェントによる自律業務を推進",
+      "summary": "NECがAIエージェントが自律的に業務を行うAI部署に属する「AI社員」の運用拠点を新設し、運用を開始した。",
+      "relevance": "AIエージェントを活用した組織運営や業務改革の事例としてご参照ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/fcb0c992029cf32db81e4911287cfba64b641203"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "EI MCP、Claudeコネクタディレクトリに掲載 判例・法令・補助金・入札情報等を網羅",
+      "summary": "EI MCPがClaudeのコネクタディレクトリに掲載され、判例、法令、補助金、入札情報などを網羅し、AIによる情報検索・分析を支援する。",
+      "relevance": "AIを活用した行政情報（補助金、入札等）の検索・分析ツールの導入効果についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1684646/"
+        },
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=000000004.000191307&g=prt"
+        },
         {
           "name": "prtimes.jp",
-          "url": "https://prtimes.jp/main/html/rd/p/000000008.000162828.html"
-        },
-        {
-          "name": "news.dellows.jp",
-          "url": "https://news.dellows.jp/1668205/"
-        },
-        {
-          "name": "value-press.com",
-          "url": "https://www.value-press.com/pressrelease/386733"
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000191307.html"
         }
       ],
-      "score": 9
+      "score": 7
     },
     {
-      "title": "Claude利用者の要望とAIによる改善期待分野",
-      "summary": "Claude利用者の49万人のうち、「値下げ」よりも「仕事・経済」への期待が大きく、AIによる改善が期待される分野として教育・学習、仕事・経済、行政・政治が上位を占めています。",
-      "relevance": "AI活用による行政サービスの改善・効率化の可能性について、具体的なユースケースの調査・検討をご検討ください。",
+      "title": "SCSK、AI回答根拠と導入効果を可視化するデータ基盤のAWS版を提供開始",
+      "summary": "SCSKが、AIの回答根拠と導入効果を可視化するデータ基盤のAWS版を提供開始した。",
+      "relevance": "AI導入効果の可視化と、そのためのデータ基盤構築についてご検討ください。",
       "category": "AI活用",
       "sources": [
-        {
-          "name": "japan.cnet.com",
-          "url": "https://japan.cnet.com/article/35256316/"
-        },
-        {
-          "name": "news.yahoo.co.jp",
-          "url": "https://news.yahoo.co.jp/articles/1542f06b2f900cc719896480700f9ba79ca3c84a"
-        }
-      ],
-      "score": 9
-    },
-    {
-      "title": "Anthropic、Claude Partner Networkのリセラープログラムを日本で開始",
-      "summary": "Anthropicは、Claude Partner Networkのリセラープログラムを日本で開始し、クラスメソッドを含む9社のパートナー企業と連携します。これにより、日本からもClaudeを円滑に導入可能になります。",
-      "relevance": "先進的なAIモデルの導入を検討するにあたり、パートナープログラムやリセラー経由での調達・活用方法をご検討ください。",
-      "category": "AI活用",
-      "sources": [
-        {
-          "name": "news.infoseek.co.jp",
-          "url": "https://news.infoseek.co.jp/article/weeklybcn_218747/"
-        },
-        {
-          "name": "news.dellows.jp",
-          "url": "https://news.dellows.jp/1667759/"
-        },
         {
           "name": "topics.smt.docomo.ne.jp",
-          "url": "https://topics.smt.docomo.ne.jp/article/www_watch/trend/www_watch-2164692"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "Microsoft Copilotの情報漏えい対策強化と規制対象企業・政府機関への対応",
-      "summary": "Microsoftは、Microsoft Copilot ChatとCopilot Coworkにおける情報漏えい対策を強化し、AIが参照する機密情報を制限する機能を追加しました。これは規制対象企業や政府機関向けです。",
-      "relevance": "AIツールの利用における機密情報保護の観点から、Microsoft Copilotを含む生成AIツールの利用ガイドライン策定や、情報参照範囲の管理体制構築をご検討ください。",
-      "category": "AI活用",
-      "sources": [
-        {
-          "name": "news.mynavi.jp",
-          "url": "https://news.mynavi.jp/techplus/article/20261215-5525921/"
-        }
-      ],
-      "score": 8
-    },
-    {
-      "title": "韓国政府による無料国産AIサービス「AIフォー・オール」の提供開始",
-      "summary": "韓国政府は、国産AIサービス「AIフォー・オール」を無料で提供開始し、海外AIへの代替を目指しています。政府職員向けAI「源内」も約18万規模で活用が進められています。",
-      "relevance": "他国のAI導入・活用事例を参考に、国産AI技術の動向や行政分野への適用可能性について情報収集をご検討ください。",
-      "category": "AI活用",
-      "sources": [
-        {
-          "name": "news.yahoo.co.jp",
-          "url": "https://news.yahoo.co.jp/expert/articles/488408ac320a6d9ba9a783f361566f6cf1b08cca"
-        },
-        {
-          "name": "news.yahoo.co.jp",
-          "url": "https://news.yahoo.co.jp/expert/articles/d8c14a385c62183d1193f9f1612168649c29ce7d"
+          "url": "https://topics.smt.docomo.ne.jp/article/mycom/business/mycom_3256345?page=2"
         }
       ],
       "score": 7
     },
     {
-      "title": "AIガバナンス、AIエージェント、業務自動化に関する動向",
-      "summary": "AIガバナンス、AIエージェント開発、企業向け業務自動化、マルチエージェント連携、ワークフロー自動化などが、AI市場の成長を牽引しています。各社は技術開発とサービス拡充を進めています。",
-      "relevance": "AI活用におけるガバナンス体制、リスク管理、および先進的なAI技術（AIエージェント、業務自動化）の導入可能性について、調査・検討をご検討ください。",
-      "category": "AI活用",
-      "sources": [
-        {
-          "name": "prtimes.jp",
-          "url": "https://prtimes.jp/main/html/rd/p/000000309.000054434.html"
-        },
-        {
-          "name": "digitalpr.jp",
-          "url": "https://digitalpr.jp/r/150766"
-        },
-        {
-          "name": "nttdata.com",
-          "url": "https://www.nttdata.com/jp/ja/trends/data-insight/2026/1215"
-        },
-        {
-          "name": "mainichi.jp",
-          "url": "https://mainichi.jp/articles/20261215/pr2/00m/020/006000c"
-        },
-        {
-          "name": "the-miyanichi.co.jp",
-          "url": "https://www.the-miyanichi.co.jp/pressrelease/dreamnews/1341131.html"
-        },
-        {
-          "name": "dreamnews.jp",
-          "url": "https://www.dreamnews.jp/press/0000371946"
-        },
-        {
-          "name": "the-miyanichi.co.jp",
-          "url": "https://www.the-miyanichi.co.jp/pressrelease/dreamnews/1341092.html"
-        }
-      ],
-      "score": 7
-    },
-    {
-      "title": "「自治体システム標準化」における現場の混乱と完成図なき改革",
-      "summary": "「自治体システム標準化」において、現場に仕様書だけが渡され、政府から完成形が示されないまま改革が進められ、混乱を招いた事例が報じられています。",
-      "relevance": "大規模システム導入・標準化プロジェクトにおける、要件定義、スコープ管理、ステークホルダー間の連携強化の重要性について、改めてご検討ください。",
-      "category": "プロジェクト管理",
-      "sources": [
-        {
-          "name": "itmedia.co.jp",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/14/news006.html"
-        }
-      ],
-      "score": 6
-    },
-    {
-      "title": "Microsoft Azure Storageで発生した世界規模の障害と日本への影響",
-      "summary": "Microsoft Azure Storageで世界規模の障害が発生し、日本を含む複数リージョンに影響が出ました。復旧までに最大36時間を要したこの障害は、ソフトウェア更新に起因する可能性が指摘されています。",
-      "relevance": "クラウドサービス利用における、障害発生時の事業継続計画（BCP）や代替手段の検討をご検討ください。",
+      "title": "AWSとEDB、データセンター容量追加でシンガポール、企業や政府機関のAI/クラウド利用拡大へ",
+      "summary": "AWSとEDBがシンガポールでデータセンター容量を追加し、企業や政府機関のクラウドおよびAI関連サービス利用の拡大を支援する。",
+      "relevance": "政府機関が利用するクラウドインフラの海外動向についてご参照ください。",
       "category": "クラウド/インフラ",
       "sources": [
         {
-          "name": "finance.biggo.jp",
-          "url": "https://finance.biggo.jp/news/9b9c852d-56de-4869-95f9-65b0482a7b45"
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/3695b8e751e886e76d0e6d67a324d72bc1f15c8b"
         },
         {
-          "name": "novaist.jp",
-          "url": "https://novaist.jp/articles/azure-storage-outage-japan/"
-        },
-        {
-          "name": "finance.biggo.jp",
-          "url": "https://finance.biggo.jp/news/57db5bdd-7ace-4de1-b792-0fbee105c11e"
-        },
-        {
-          "name": "techno-edge.net",
-          "url": "https://www.techno-edge.net/article/img/2026/12/14/5990/36732.html"
-        },
-        {
-          "name": "topics.smt.docomo.ne.jp",
-          "url": "https://topics.smt.docomo.ne.jp/article/itmedia_news/business/itmedia_news-20261214_2000003989?page=2"
+          "name": "nna.jp",
+          "url": "https://www.nna.jp/news/2998661"
         }
       ],
-      "score": 10
+      "score": 8
     },
     {
-      "title": "総務省が推進する「自治体AX」による行政機能の再構成",
-      "summary": "総務省は、地方自治体の人手不足に対応するため、行政機能のモジュール化や共同BPO、生成AI活用などを通じた「自治体AX」による行政機能の再構成を目指しています。",
-      "relevance": "行政機能のモジュール化や共同BPO、生成AI活用による業務改革の推進をご検討ください。",
-      "category": "働き方/業務改革",
+      "title": "アシスト、「AWS Cloud Operations コンピテンシー」認定を取得、クラウドガバナンス領域を評価",
+      "summary": "アシストがAWSのクラウド運用認定を取得し、特にマルチアカウント管理の実績が評価された。",
+      "relevance": "AWSにおけるクラウドガバナンス体制の構築・運用についてご参照ください。",
+      "category": "クラウド/インフラ",
       "sources": [
         {
-          "name": "jbpress.ismedia.jp",
-          "url": "https://jbpress.ismedia.jp/articles/-/98381"
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/pr_topics/detail/33054211/"
         }
       ],
-      "score": 9
+      "score": 7
+    },
+    {
+      "title": "大阪府、行政AIエージェント実証を45団体連携で拡大、対象拡大や注意点を検討",
+      "summary": "大阪府で実施されている行政AIエージェントの実証事業が45団体と連携して拡大され、対象拡大や注意点について検討が進められている。",
+      "relevance": "自治体におけるAIエージェントの活用範囲拡大と、それに伴う運用上の留意点についてご検討ください。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "dxmagazine.jp",
+          "url": "https://dxmagazine.jp/news/2668ko118/"
+        }
+      ],
+      "score": 8
     }
   ],
   "cloud_updates": [
@@ -281,18 +258,6 @@
           "title": "【開催報告】OpenAI on AWS Day Japan ― Amazon Bedrock で広がる OpenAI モデルの企業活用",
           "url": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91openai-on-aws-day-japan-%E2%80%95-amazon-bedrock-%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B-openai-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BC%81/",
           "pub_date": "2026-12-14T04:29:25.000Z",
-          "source": "AWS 公式ブログ"
-        },
-        {
-          "title": "週刊生成AI with AWS – 2026/12/7 週",
-          "url": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261207/",
-          "pub_date": "2026-12-14T04:06:30.000Z",
-          "source": "AWS 公式ブログ"
-        },
-        {
-          "title": "カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューを利用可能に",
-          "url": "https://aws.amazon.com/jp/blogs/news/introducing-aws-billing-conductor-and-aws-billing-transfer-views-as-source-views-for-custom-billing-views/",
-          "pub_date": "2026-12-14T04:00:30.000Z",
           "source": "AWS 公式ブログ"
         }
       ]
@@ -318,7 +283,7 @@
       "provider": "さくらのクラウド",
       "items": [
         {
-          "title": "【重要】「さくらのSSL」JPRS社SSLサーバー証明書の失効に伴う再発行・更新のお願い",
+          "title": "【重要】「さくらのSSL」JPRS社SSLサーバー証明書の失効に伴う再発行・更新のお願い（2026年12月15日18:00追記）",
           "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/14/1968226526/",
           "pub_date": "2026-12-14T13:00:13.000Z",
           "source": "さくらインターネット ニュース"
@@ -326,5 +291,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T04:48:15.074Z"
+  "generated_at": "2026-12-15T11:48:02.565Z"
 }
