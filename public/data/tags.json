@@ -2,6 +2,16 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "AI攻撃ツールARTEXによる米政府機関へのサイバー攻撃",
+        "summary": "AI攻撃ツールARTEXが、米国の連邦・州・地方の81の政府機関に侵入した記録が確認されました。NASAやエネルギー省も被害に遭ったと報じられています。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/ai-linked-us-server-breaches/",
+        "relevance": "AI技術を活用したサイバー攻撃のリスクを踏まえ、導入中のAIシステムや関連インフラのセキュリティ対策強化をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-13",
         "date_ja": "2026年12月13日（日）",
         "title": "AI・サイバー攻撃に対する米政府・州政府の防御強化と影響",
@@ -4032,6 +4042,15 @@
     ],
     "行政AI": [
       {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "デジタル庁 2026年11月の活動報告",
+        "summary": "デジタル庁2026年11月の活動報告が共有されました。\n\n▶ デジタル庁noteの活動報告を確認し、PMO/PjMO業務に関連する政策、サービス、プロジェクトの進捗を把握する。",
+        "source": "デジタル庁 note",
+        "url": "https://digital-gov.note.jp/n/nc3bffbf1e300",
+        "type": "government"
+      },
+      {
         "date": "2026-12-02",
         "date_ja": "2026年12月2日（水）",
         "title": "ミニストップ、メルカリ、ご当地Suicaでも。マイナカードの便利な使い方（マイナチャレンジのお知らせ）",
@@ -4412,6 +4431,26 @@
       }
     ],
     "行政DX": [
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
+        "summary": "片山大臣と国際金融公社（IFC）のディオップ長官との面会が行われました。\n\n▶ 面会内容を確認し、今後の国際連携やDX推進への示唆がないか注視する。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261113.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+        "summary": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合が開催されました。\n\n▶ 財務省の発表内容を確認し、今後のIT調達やDX推進への影響を注視する。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
       {
         "date": "2026-12-12",
         "date_ja": "2026年12月12日（土）",
@@ -4966,6 +5005,66 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "AIガバナンス、AIエージェント、業務自動化に関する動向",
+        "summary": "AIガバナンス、AIエージェント開発、企業向け業務自動化、マルチエージェント連携、ワークフロー自動化などが、AI市場の成長を牽引しています。各社は技術開発とサービス拡充を進めています。",
+        "source": "prtimes.jp",
+        "url": "https://prtimes.jp/main/html/rd/p/000000309.000054434.html",
+        "relevance": "AI活用におけるガバナンス体制、リスク管理、および先進的なAI技術（AIエージェント、業務自動化）の導入可能性について、調査・検討をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "韓国政府による無料国産AIサービス「AIフォー・オール」の提供開始",
+        "summary": "韓国政府は、国産AIサービス「AIフォー・オール」を無料で提供開始し、海外AIへの代替を目指しています。政府職員向けAI「源内」も約18万規模で活用が進められています。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/expert/articles/488408ac320a6d9ba9a783f361566f6cf1b08cca",
+        "relevance": "他国のAI導入・活用事例を参考に、国産AI技術の動向や行政分野への適用可能性について情報収集をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "Microsoft Copilotの情報漏えい対策強化と規制対象企業・政府機関への対応",
+        "summary": "Microsoftは、Microsoft Copilot ChatとCopilot Coworkにおける情報漏えい対策を強化し、AIが参照する機密情報を制限する機能を追加しました。これは規制対象企業や政府機関向けです。",
+        "source": "news.mynavi.jp",
+        "url": "https://news.mynavi.jp/techplus/article/20261215-5525921/",
+        "relevance": "AIツールの利用における機密情報保護の観点から、Microsoft Copilotを含む生成AIツールの利用ガイドライン策定や、情報参照範囲の管理体制構築をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "Anthropic、Claude Partner Networkのリセラープログラムを日本で開始",
+        "summary": "Anthropicは、Claude Partner Networkのリセラープログラムを日本で開始し、クラスメソッドを含む9社のパートナー企業と連携します。これにより、日本からもClaudeを円滑に導入可能になります。",
+        "source": "news.infoseek.co.jp",
+        "url": "https://news.infoseek.co.jp/article/weeklybcn_218747/",
+        "relevance": "先進的なAIモデルの導入を検討するにあたり、パートナープログラムやリセラー経由での調達・活用方法をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "Claude利用者の要望とAIによる改善期待分野",
+        "summary": "Claude利用者の49万人のうち、「値下げ」よりも「仕事・経済」への期待が大きく、AIによる改善が期待される分野として教育・学習、仕事・経済、行政・政治が上位を占めています。",
+        "source": "japan.cnet.com",
+        "url": "https://japan.cnet.com/article/35256316/",
+        "relevance": "AI活用による行政サービスの改善・効率化の可能性について、具体的なユースケースの調査・検討をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "行政機関向けAI回答と公式サイトの食い違いを検知するサービス",
+        "summary": "自治体や官公庁のウェブサイトを対象に、ChatGPT、Claude、GeminiなどのAI回答と公式サイトの情報との食い違いを毎日検知するサービスが提供開始されました。",
+        "source": "prtimes.jp",
+        "url": "https://prtimes.jp/main/html/rd/p/000000008.000162828.html",
+        "relevance": "行政情報におけるAIの利用拡大に伴う、情報の一貫性と正確性を担保するための検証体制構築をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-14",
         "date_ja": "2026年12月14日（月）",
@@ -11189,6 +11288,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "Microsoft Azure Storageで発生した世界規模の障害と日本への影響",
+        "summary": "Microsoft Azure Storageで世界規模の障害が発生し、日本を含む複数リージョンに影響が出ました。復旧までに最大36時間を要したこの障害は、ソフトウェア更新に起因する可能性が指摘されています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/9b9c852d-56de-4869-95f9-65b0482a7b45",
+        "relevance": "クラウドサービス利用における、障害発生時の事業継続計画（BCP）や代替手段の検討をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-14",
         "date_ja": "2026年12月14日（月）",
         "title": "Microsoft Azureで複数リージョンに影響する大規模障害発生、政府システムにも影響の可能性",
@@ -15604,6 +15713,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューを利用可能に",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/introducing-aws-billing-conductor-and-aws-billing-transfer-views-as-source-views-for-custom-billing-views/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "週刊生成AI with AWS – 2026/12/7 週",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261207/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "【開催報告】OpenAI on AWS Day Japan ― Amazon Bedrock で広がる OpenAI モデルの企業活用",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91openai-on-aws-day-japan-%E2%80%95-amazon-bedrock-%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B-openai-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BC%81/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "SAP のパブリッククラウド ERP「SAP GROW」が AWS アジアパシフィック（東京）リージョンで利用可能に",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/sap-grow-saps-public-cloud-erp-is-now-available-on-aws-in-the-asia-pacific-tokyo-region/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "週刊AWS – 2026/12/07週",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-14",
         "date_ja": "2026年12月14日（月）",
@@ -21331,6 +21485,24 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "アソビュー: BigQuery エディションと Looker で AI Ready なデータ基盤を構築し、レジャー産業全体の DX と活性化に貢献",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/asoview-builds-an-ai-ready-data-infrastructure-using-bigquery-edition-and-looker/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "December 14, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_14_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-14",
         "date_ja": "2026年12月14日（月）",
         "title": "December 13, 2026",
@@ -25050,6 +25222,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "総務省が推進する「自治体AX」による行政機能の再構成",
+        "summary": "総務省は、地方自治体の人手不足に対応するため、行政機能のモジュール化や共同BPO、生成AI活用などを通じた「自治体AX」による行政機能の再構成を目指しています。",
+        "source": "jbpress.ismedia.jp",
+        "url": "https://jbpress.ismedia.jp/articles/-/98381",
+        "relevance": "行政機能のモジュール化や共同BPO、生成AI活用による業務改革の推進をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-13",
         "date_ja": "2026年12月13日（日）",
         "title": "生成AIが変える「求められるスキル」とフリーランスの正社員回帰",
@@ -25581,6 +25763,15 @@
       }
     ],
     "さくらのクラウド最新情報": [
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "【重要】「さくらのSSL」JPRS社SSLサーバー証明書の失効に伴う再発行・更新のお願い",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/14/1968226526/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-12",
         "date_ja": "2026年12月12日（土）",
@@ -28269,6 +28460,16 @@
     ],
     "プロジェクト管理": [
       {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "「自治体システム標準化」における現場の混乱と完成図なき改革",
+        "summary": "「自治体システム標準化」において、現場に仕様書だけが渡され、政府から完成形が示されないまま改革が進められ、混乱を招いた事例が報じられています。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/14/news006.html",
+        "relevance": "大規模システム導入・標準化プロジェクトにおける、要件定義、スコープ管理、ステークホルダー間の連携強化の重要性について、改めてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-05",
         "date_ja": "2026年12月5日（土）",
         "title": "政府、基金のガバナンス強化に向けた方向性を決定",
@@ -28562,6 +28763,26 @@
       }
     ],
     "財務省": [
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
+        "summary": "片山大臣と国際金融公社（IFC）のディオップ長官との面会が行われました。\n\n▶ 面会内容を確認し、今後の国際連携やDX推進への示唆がないか注視する。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261113.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-15",
+        "date_ja": "2026年12月15日（火）",
+        "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+        "summary": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合が開催されました。\n\n▶ 財務省の発表内容を確認し、今後のIT調達やDX推進への影響を注視する。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
       {
         "date": "2026-12-12",
         "date_ja": "2026年12月12日（土）",
@@ -28991,26 +29212,26 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 209,
+    "セキュリティ": 210,
     "その他": 198,
-    "行政AI": 42,
-    "行政DX": 59,
-    "AI活用": 622,
-    "クラウド/インフラ": 177,
+    "行政AI": 43,
+    "行政DX": 61,
+    "AI活用": 628,
+    "クラウド/インフラ": 178,
     "制度/ガイドライン": 141,
     "自治体DX事例": 123,
-    "AWS最新情報": 636,
-    "Google Cloud最新情報": 413,
-    "働き方/業務改革": 53,
-    "さくらのクラウド最新情報": 175,
+    "AWS最新情報": 641,
+    "Google Cloud最新情報": 415,
+    "働き方/業務改革": 54,
+    "さくらのクラウド最新情報": 176,
     "AIガバナンス": 54,
     "ガバメントクラウド": 10,
     "調達・契約": 29,
     "デジタル庁": 3,
     "調達/契約": 14,
-    "プロジェクト管理": 28,
+    "プロジェクト管理": 29,
     "行政DX事例": 1,
-    "財務省": 45
+    "財務省": 47
   },
-  "updated_at": "2026-12-14T05:24:15.611Z"
+  "updated_at": "2026-12-15T04:48:15.088Z"
 }
