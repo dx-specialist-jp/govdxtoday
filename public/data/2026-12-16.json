@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-16",
+  "date_ja": "2026年12月16日（水）",
+  "news_summary": [
+    "米政府機関はAI悪用サイバー攻撃で脆弱性悪用、認証情報窃取の疑い。",
+    "JPCERT/CCはAI悪用攻撃インフラとAIリソース悪用の課題を公開。",
+    "日本政府はOpenAIとサイバーセキュリティ対策で協力覚書を締結。",
+    "AIサイバー攻撃は意図的に脆弱性を持たせたAIゲームで妨害可能。",
+    "デジタル庁の2026年11月活動報告でDX推進計画との連携を検討。",
+    "SalesforceとGoogleがAIエージェント提供開始、政府・自治体での活用も視野。"
+  ],
+  "security_alerts": [
+    {
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Sambaに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: MongoDBに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Unboundに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のFortinet製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Google Chromeに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のIvanti製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のSAP製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のアドビ製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性",
+      "url": "https://jvn.jp/jp/JVN57289356/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+      "url": "https://jvn.jp/jp/JVN11335265/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）",
+      "url": "https://jvn.jp/vu/JVNVU92029921/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）",
+      "url": "https://jvn.jp/vu/JVNVU92950774/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU91150771/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU91554235/",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": {
+    "section_name": "行政AI最前線",
+    "title": "デジタル庁 2026年11月の活動報告",
+    "summary": "デジタル庁 2026年11月の活動報告\n\n▶ デジタル庁の政策・サービス・プロジェクト進捗を確認し、自組織のDX推進計画との連携を検討すること。",
+    "source_name": "デジタル庁 note",
+    "source_url": "https://digital-gov.note.jp/n/nc3bffbf1e300",
+    "pub_date": "2026-12-15"
+  },
+  "sub_articles": [
+    {
+      "section_name": "セキュリティ速報",
+      "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+      "summary": "JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題」を公開\n\n▶ JPCERT/CCの公開資料を確認し、AI悪用攻撃に関する組織の対策状況をレビューすること。",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "section_name": "セキュリティ速報",
+      "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+      "summary": "JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開\n\n▶ JPCERT/CCの公開資料を確認し、AIリソースの不正利用に関する組織の対策状況をレビューすること。",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "section_name": "セキュリティ速報",
+      "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+      "summary": "JPCERT/CCが攻撃グループKimsukyの攻撃活動を公開\n\n▶ JPCERT/CCの公開資料を確認し、類似の攻撃手法に対する組織の対策状況をレビューすること。",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
+      "pub_date": "2026-12-16"
+    }
+  ],
+  "news_topics": [
+    {
+      "title": "AI活用型サイバー攻撃により米政府機関が被害、脆弱性悪用で認証情報窃取の疑い",
+      "summary": "米航空宇宙局（NASA）を含む約80の米連邦・州・地方政府機関が、AIを利用したサイバー攻撃の標的となりました。マイクロソフトの脆弱性を悪用した攻撃では、わずか13時間で認証情報が窃取された疑いがあるとされています。",
+      "relevance": "AIを活用したサイバー攻撃の手法や、政府機関におけるセキュリティ脆弱性への対応状況についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/ai-cyberattacks-target-us-agencies/"
+        },
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/article/35256348/"
+        },
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/web-shells-on-us-servers/"
+        },
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/us-government-cyberattack-65-organizations-81-servers-2026/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "AIサイバー攻撃を「テトリス」等で妨害する手法が判明",
+      "summary": "意図的に脆弱性を持たせたAWS環境で、AIにゲームをプレイさせることでサイバー攻撃を妨害できることが判明しました。AIの自律性とセキュリティ対策の競争が加速しています。",
+      "relevance": "AIの自律性を利用したサイバー攻撃への新たな防御策について、その実現可能性と効果をご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/9708477d-4315-4d76-961a-11090438f9a2"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
+      "summary": "片山財務大臣閣議後記者会見の概要(12月15日)\n\n▶ 閣議後記者会見の概要を確認し、財政・経済政策の動向を把握すること。",
+      "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+      "category": "行政DX",
+      "sources": [
+        {
+          "name": "財務省 新着情報",
+          "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
+      "summary": "財政投融資分科会（11月17日）議事要旨\n\n▶ 財政投融資分科会の議事要旨を確認し、今後の財政投融資の方向性を把握すること。",
+      "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+      "category": "行政DX",
+      "sources": [
+        {
+          "name": "財務省 新着情報",
+          "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "title": "貿易統計(令和8年11月分速報)【税関ホームページ】",
+      "summary": "貿易統計(11月分速報)\n\n▶ 貿易統計速報を確認し、貿易動向を把握すること。",
+      "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+      "category": "行政DX",
+      "sources": [
+        {
+          "name": "財務省 新着情報",
+          "url": "https://www.mof.go.jp/outside_link/20261215101304.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "title": "政府、サイバー攻撃対策でOpenAIと協力覚書を締結",
+      "summary": "政府の国家サイバー統括室は、対話型生成AIを手がける米OpenAIとサイバーセキュリティ対策で協力する覚書を締結しました。OpenAIはサイバー攻撃対策で政府に協力する姿勢を示しています。",
+      "relevance": "AIを活用したサイバー攻撃の最新動向や、政府とAI企業との連携におけるセキュリティリスク管理についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "47news.jp",
+          "url": "https://www.47news.jp/15383959.html"
+        },
+        {
+          "name": "chunichi.co.jp",
+          "url": "https://www.chunichi.co.jp/article/1353784"
+        },
+        {
+          "name": "sakigake.jp",
+          "url": "https://www.sakigake.jp/news/article/20261215CO0147/"
+        },
+        {
+          "name": "nishinippon.co.jp",
+          "url": "https://www.nishinippon.co.jp/item/1572055/"
+        },
+        {
+          "name": "47news.jp",
+          "url": "https://www.47news.jp/15383532.html"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "住友生命、AWSと協業検討開始：AI活用による保険開発を推進",
+      "summary": "住友生命保険は、Amazon Web Services（AWS）と協業の検討を開始しました。高田社長は、AIを活用した保険開発への期待を述べています。",
+      "relevance": "AWSをはじめとするクラウドベンダーとの協業における、AI活用による業務効率化や新サービス開発の可能性についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "47news.jp",
+          "url": "https://www.47news.jp/15382741.html"
+        },
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/ee9c9fdd-c750-483d-ab61-6bc5b59de4b6"
+        },
+        {
+          "name": "tokyo-np.co.jp",
+          "url": "https://www.tokyo-np.co.jp/article/535031?rct=economics"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/article/detail/33064784/"
+        },
+        {
+          "name": "minyu-net.com",
+          "url": "https://www.minyu-net.com/newspack/detail/2026121501001358"
+        },
+        {
+          "name": "shinmai.co.jp",
+          "url": "https://www.shinmai.co.jp/news/article/gfkn2026121501001358"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/jiji/business/jiji-20261215Y850?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch16"
+        },
+        {
+          "name": "chunichi.co.jp",
+          "url": "https://www.chunichi.co.jp/article/1353683"
+        },
+        {
+          "name": "nishinippon.co.jp",
+          "url": "https://www.nishinippon.co.jp/image/1113398/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "各社AIエージェントの提供開始と連携強化、政府・自治体での活用可能性",
+      "summary": "SalesforceはAnthropicのAI「Claude」との連携を正式版とし、Googleは「Gemini」のAIエージェントを提供開始しました。Anthropicは日本国内で複数の企業と連携しClaudeの再販を開始しており、政府・自治体での活用も視野に入れています。",
+      "relevance": "主要AIベンダーによるAIエージェントの進化と連携状況について、行政業務への応用可能性やデータ連携時のセキュリティポリシーについてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189318"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000132.000115680.html"
+        },
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/article/35256429/"
+        },
+        {
+          "name": "atpartners.co.jp",
+          "url": "https://www.atpartners.co.jp/news/2026-12-15-article-2477cbf20f"
+        },
+        {
+          "name": "toyokeizai.net",
+          "url": "https://toyokeizai.net/articles/photo/963582?pn=6"
+        },
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/stock-market-news/article-1790793"
+        },
+        {
+          "name": "mediadogs.jp",
+          "url": "https://mediadogs.jp/2026/12/15/google-workspace-ai-data-30-days/"
+        },
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=000000001.000196591&g=prt"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "韓国政府の無料AIサービスに課題、国産AI開発への機運高まる",
+      "summary": "韓国政府が提供する無料AIサービス「みんなのAI」が、初日から誤答を複数するなど推論の信頼性に課題が見つかりました。一方、日本では「国産AI」開発への機運が高まっており、ガバメントクラウド上での専用推論環境構築が進められています。",
+      "relevance": "AIの性能評価や信頼性確保、および国産AI開発におけるガバメントクラウドの活用についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "hashout.jp",
+          "url": "https://hashout.jp/ai/15820/"
+        },
+        {
+          "name": "mbp-japan.com",
+          "url": "https://mbp-japan.com/gunma/monozukuri-takasaki/column/5248822/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AIによる口腔内写真解析で早期発見、移動型歯科医療とデジタル義歯",
+      "summary": "AIが口腔内の写真を解析し異常の早期発見につなげる移動型歯科医療サービスが、エンジェルラウンドで資金調達しました。高齢者の口腔環境の重要性を伝え、入れ歯の需要掘り起こしを目指しています。",
+      "relevance": "AIを活用したヘルスケア分野における先進事例について、行政サービスへの応用可能性をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "thebridge.jp",
+          "url": "https://thebridge.jp/2026/12/ogai-angel-round"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "MVB Financial、Claude AIワーカーで年間8万7000時間削減、リスク管理フレームワーク準拠",
+      "summary": "MVB Financialは、Claude AIワーカーを導入し、年間8万7000時間の削減を達成しました。各デジタルワーカーは、連邦政府のモデルリスク管理ガイダンスおよびNISTのAIリスク管理フレームワークに準拠した枠組みでリスク評価が行われています。",
+      "relevance": "AI導入による業務効率化の先進事例と、公的機関が参照すべきAIリスク管理フレームワークについてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/company-news/article-93CH-1790880"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "DXスキルを「見える化」できている自治体はわずか0.5%、DX推進協議会が調査報告",
+      "summary": "自治体DX推進協議会は、人事・人材育成のDX実態調査の結果、職員のDXスキルを「見える化」できている自治体はわずか0.5%であると報告しました。",
+      "relevance": "自治体におけるDX推進人材育成の現状と課題について、中央省庁のPMO/PjMOとして、職員のスキル管理・育成策についてご検討ください。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "ict-enews.net",
+          "url": "https://ict-enews.net/2026/12/15gdx-2/"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "RISC-V命令セットアーキテクチャ、ISO/IEC国際標準として承認",
+      "summary": "RISC-Vの命令セットアーキテクチャがISO/IEC国際標準として正式承認されました。これにより、政府調達や長寿命システムでの採用が容易になることが期待されます。",
+      "relevance": "国際標準化された技術仕様が政府調達やシステム開発に与える影響についてご検討ください。",
+      "category": "調達・契約",
+      "sources": [
+        {
+          "name": "publickey1.jp",
+          "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html"
+        }
+      ],
+      "score": 6
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "【開催報告】 AWS 公共機関向け AX/DX MeetUp セミナー 2026 〜府省庁の垣根を越えて、AX/DX の実践知をつなぐ〜",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-public-sector-axdx-meetup2026/",
+          "pub_date": "2026-12-15T06:29:02.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AWS でエージェントのデータ活用能力を最大化",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-helps-agents-do-more-with-your-data/",
+          "pub_date": "2026-12-15T05:55:36.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "December 15, 2026",
+          "url": "https://docs.cloud.google.com/release-notes#December_15_2026",
+          "pub_date": "2026-12-15T08:00:00.000Z",
+          "source": "Google Cloud リリースノート"
+        },
+        {
+          "title": "Geospatial Analytics Playground のご紹介: AI でマップの分析情報を探索",
+          "url": "https://cloud.google.com/blog/ja/products/maps-platform/meet-the-geospatial-analytics-playground-explore-maps-insights-with-ai/",
+          "pub_date": "2026-12-15T02:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "Gemini 4 Hydrogen と Neon を活用し、企業が自律型作業をどのように拡大しているか",
+          "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+          "pub_date": "2026-12-15T01:30:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "BigQuery データ エージェントの CI / CD および AgentOps の自動化",
+          "url": "https://cloud.google.com/blog/ja/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+          "pub_date": "2026-12-15T01:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "Nano Banana 3 のご紹介: エンタープライズ規模で、あらゆる画像を高精度かつ自在に制御",
+          "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/announcing-nano-banana-3/",
+          "pub_date": "2026-12-15T01:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "さくらのクラウド",
+      "items": [
+        {
+          "title": "「トークン破産に悩まない。生成AIの利用拡大に耐える本番運用とは ～定額制・専有GPU環境で実現する生成AI運用～」を開催いたします",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/15/1968226541/",
+          "pub_date": "2026-12-15T08:00:39.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「実践事例から学ぶ、クラウド活用と運用最適化セミナー ～ミライト・ワンとさくらインターネットが語るクラウド基盤の選び方～」を開催いたします",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/15/1968226538/",
+          "pub_date": "2026-12-15T07:00:04.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「AI・人工知能EXPO NEO」にてブース出展いたします",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/15/1968226535/",
+          "pub_date": "2026-12-15T06:00:13.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「さくらウェブ」「バーチャルドメイン」「さくらポスト」サービス提供終了のお知らせ",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/15/1968226501/",
+          "pub_date": "2026-12-15T02:00:01.000Z",
+          "source": "さくらインターネット ニュース"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-16T07:15:41.224Z"
+}

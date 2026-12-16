@@ -2,6 +2,53 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+        "summary": "JPCERT/CCが攻撃グループKimsukyの攻撃活動を公開\n\n▶ JPCERT/CCの公開資料を確認し、類似の攻撃手法に対する組織の対策状況をレビューすること。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+        "summary": "JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開\n\n▶ JPCERT/CCの公開資料を確認し、AIリソースの不正利用に関する組織の対策状況をレビューすること。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+        "summary": "JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題」を公開\n\n▶ JPCERT/CCの公開資料を確認し、AI悪用攻撃に関する組織の対策状況をレビューすること。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "AIサイバー攻撃を「テトリス」等で妨害する手法が判明",
+        "summary": "意図的に脆弱性を持たせたAWS環境で、AIにゲームをプレイさせることでサイバー攻撃を妨害できることが判明しました。AIの自律性とセキュリティ対策の競争が加速しています。",
+        "source": "article.auone.jp",
+        "url": "https://article.auone.jp/9708477d-4315-4d76-961a-11090438f9a2",
+        "relevance": "AIの自律性を利用したサイバー攻撃への新たな防御策について、その実現可能性と効果をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "AI活用型サイバー攻撃により米政府機関が被害、脆弱性悪用で認証情報窃取の疑い",
+        "summary": "米航空宇宙局（NASA）を含む約80の米連邦・州・地方政府機関が、AIを利用したサイバー攻撃の標的となりました。マイクロソフトの脆弱性を悪用した攻撃では、わずか13時間で認証情報が窃取された疑いがあるとされています。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/ai-cyberattacks-target-us-agencies/",
+        "relevance": "AIを活用したサイバー攻撃の手法や、政府機関におけるセキュリティ脆弱性への対応状況についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
         "title": "お知らせ：制御システムセキュリティカンファレンス2027参加登録開始",
@@ -4052,6 +4099,15 @@
     ],
     "行政AI": [
       {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "デジタル庁 2026年11月の活動報告",
+        "summary": "デジタル庁 2026年11月の活動報告\n\n▶ デジタル庁の政策・サービス・プロジェクト進捗を確認し、自組織のDX推進計画との連携を検討すること。",
+        "source": "デジタル庁 note",
+        "url": "https://digital-gov.note.jp/n/nc3bffbf1e300",
+        "type": "government"
+      },
+      {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
         "title": "デジタル庁 2026年11月の活動報告",
@@ -4441,6 +4497,36 @@
       }
     ],
     "行政DX": [
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "貿易統計(令和8年11月分速報)【税関ホームページ】",
+        "summary": "貿易統計(11月分速報)\n\n▶ 貿易統計速報を確認し、貿易動向を把握すること。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/outside_link/20261215101304.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
+        "summary": "財政投融資分科会（11月17日）議事要旨\n\n▶ 財政投融資分科会の議事要旨を確認し、今後の財政投融資の方向性を把握すること。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
+        "summary": "片山財務大臣閣議後記者会見の概要(12月15日)\n\n▶ 閣議後記者会見の概要を確認し、財政・経済政策の動向を把握すること。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
       {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
@@ -5004,6 +5090,66 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "MVB Financial、Claude AIワーカーで年間8万7000時間削減、リスク管理フレームワーク準拠",
+        "summary": "MVB Financialは、Claude AIワーカーを導入し、年間8万7000時間の削減を達成しました。各デジタルワーカーは、連邦政府のモデルリスク管理ガイダンスおよびNISTのAIリスク管理フレームワークに準拠した枠組みでリスク評価が行われています。",
+        "source": "jp.investing.com",
+        "url": "https://jp.investing.com/news/company-news/article-93CH-1790880",
+        "relevance": "AI導入による業務効率化の先進事例と、公的機関が参照すべきAIリスク管理フレームワークについてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "AIによる口腔内写真解析で早期発見、移動型歯科医療とデジタル義歯",
+        "summary": "AIが口腔内の写真を解析し異常の早期発見につなげる移動型歯科医療サービスが、エンジェルラウンドで資金調達しました。高齢者の口腔環境の重要性を伝え、入れ歯の需要掘り起こしを目指しています。",
+        "source": "thebridge.jp",
+        "url": "https://thebridge.jp/2026/12/ogai-angel-round",
+        "relevance": "AIを活用したヘルスケア分野における先進事例について、行政サービスへの応用可能性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "韓国政府の無料AIサービスに課題、国産AI開発への機運高まる",
+        "summary": "韓国政府が提供する無料AIサービス「みんなのAI」が、初日から誤答を複数するなど推論の信頼性に課題が見つかりました。一方、日本では「国産AI」開発への機運が高まっており、ガバメントクラウド上での専用推論環境構築が進められています。",
+        "source": "hashout.jp",
+        "url": "https://hashout.jp/ai/15820/",
+        "relevance": "AIの性能評価や信頼性確保、および国産AI開発におけるガバメントクラウドの活用についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "各社AIエージェントの提供開始と連携強化、政府・自治体での活用可能性",
+        "summary": "SalesforceはAnthropicのAI「Claude」との連携を正式版とし、Googleは「Gemini」のAIエージェントを提供開始しました。Anthropicは日本国内で複数の企業と連携しClaudeの再販を開始しており、政府・自治体での活用も視野に入れています。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189318",
+        "relevance": "主要AIベンダーによるAIエージェントの進化と連携状況について、行政業務への応用可能性やデータ連携時のセキュリティポリシーについてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "住友生命、AWSと協業検討開始：AI活用による保険開発を推進",
+        "summary": "住友生命保険は、Amazon Web Services（AWS）と協業の検討を開始しました。高田社長は、AIを活用した保険開発への期待を述べています。",
+        "source": "47news.jp",
+        "url": "https://www.47news.jp/15382741.html",
+        "relevance": "AWSをはじめとするクラウドベンダーとの協業における、AI活用による業務効率化や新サービス開発の可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "政府、サイバー攻撃対策でOpenAIと協力覚書を締結",
+        "summary": "政府の国家サイバー統括室は、対話型生成AIを手がける米OpenAIとサイバーセキュリティ対策で協力する覚書を締結しました。OpenAIはサイバー攻撃対策で政府に協力する姿勢を示しています。",
+        "source": "47news.jp",
+        "url": "https://www.47news.jp/15383959.html",
+        "relevance": "AIを活用したサイバー攻撃の最新動向や、政府とAI企業との連携におけるセキュリティリスク管理についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
@@ -14491,6 +14637,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "DXスキルを「見える化」できている自治体はわずか0.5%、DX推進協議会が調査報告",
+        "summary": "自治体DX推進協議会は、人事・人材育成のDX実態調査の結果、職員のDXスキルを「見える化」できている自治体はわずか0.5%であると報告しました。",
+        "source": "ict-enews.net",
+        "url": "https://ict-enews.net/2026/12/15gdx-2/",
+        "relevance": "自治体におけるDX推進人材育成の現状と課題について、中央省庁のPMO/PjMOとして、職員のスキル管理・育成策についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
         "title": "大阪府、行政AIエージェント実証を45団体連携で拡大、対象拡大や注意点を検討",
@@ -15732,6 +15888,24 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "AWS でエージェントのデータ活用能力を最大化",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-helps-agents-do-more-with-your-data/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "【開催報告】 AWS 公共機関向け AX/DX MeetUp セミナー 2026 〜府省庁の垣根を越えて、AX/DX の実践知をつなぐ〜",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-public-sector-axdx-meetup2026/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
@@ -21486,6 +21660,51 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "Nano Banana 3 のご紹介: エンタープライズ規模で、あらゆる画像を高精度かつ自在に制御",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/announcing-nano-banana-3/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "BigQuery データ エージェントの CI / CD および AgentOps の自動化",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "Gemini 4 Hydrogen と Neon を活用し、企業が自律型作業をどのように拡大しているか",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "Geospatial Analytics Playground のご紹介: AI でマップの分析情報を探索",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/maps-platform/meet-the-geospatial-analytics-playground-explore-maps-insights-with-ai/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "December 15, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_15_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
         "title": "アソビュー: BigQuery エディションと Looker で AI Ready なデータ基盤を構築し、レジャー産業全体の DX と活性化に貢献",
@@ -25755,6 +25974,42 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "「さくらウェブ」「バーチャルドメイン」「さくらポスト」サービス提供終了のお知らせ",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/15/1968226501/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "「AI・人工知能EXPO NEO」にてブース出展いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/15/1968226535/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "「実践事例から学ぶ、クラウド活用と運用最適化セミナー ～ミライト・ワンとさくらインターネットが語るクラウド基盤の選び方～」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/15/1968226538/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "「トークン破産に悩まない。生成AIの利用拡大に耐える本番運用とは ～定額制・専有GPU環境で実現する生成AI運用～」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/15/1968226541/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
         "title": "【重要】「さくらのSSL」JPRS社SSLサーバー証明書の失効に伴う再発行・更新のお願い（2026年12月15日18:00追記）",
@@ -27985,6 +28240,16 @@
     ],
     "調達・契約": [
       {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "RISC-V命令セットアーキテクチャ、ISO/IEC国際標準として承認",
+        "summary": "RISC-Vの命令セットアーキテクチャがISO/IEC国際標準として正式承認されました。これにより、政府調達や長寿命システムでの採用が容易になることが期待されます。",
+        "source": "publickey1.jp",
+        "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+        "relevance": "国際標準化された技術仕様が政府調達やシステム開発に与える影響についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-13",
         "date_ja": "2026年12月13日（日）",
         "title": "ふるさと納税を活用したガバメントクラウドファンディングの事例",
@@ -28745,6 +29010,36 @@
     ],
     "財務省": [
       {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "貿易統計(令和8年11月分速報)【税関ホームページ】",
+        "summary": "貿易統計(11月分速報)\n\n▶ 貿易統計速報を確認し、貿易動向を把握すること。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/outside_link/20261215101304.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
+        "summary": "財政投融資分科会（11月17日）議事要旨\n\n▶ 財政投融資分科会の議事要旨を確認し、今後の財政投融資の方向性を把握すること。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-16",
+        "date_ja": "2026年12月16日（水）",
+        "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
+        "summary": "片山財務大臣閣議後記者会見の概要(12月15日)\n\n▶ 閣議後記者会見の概要を確認し、財政・経済政策の動向を把握すること。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
         "title": "「AI時代の人材・組織開発に関するワークショップ」第３回会合を開催しました",
@@ -29182,26 +29477,26 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 211,
+    "セキュリティ": 216,
     "その他": 198,
-    "行政AI": 43,
-    "行政DX": 60,
-    "AI活用": 628,
+    "行政AI": 44,
+    "行政DX": 63,
+    "AI活用": 634,
     "クラウド/インフラ": 179,
     "制度/ガイドライン": 141,
-    "自治体DX事例": 124,
-    "AWS最新情報": 639,
-    "Google Cloud最新情報": 415,
+    "自治体DX事例": 125,
+    "AWS最新情報": 641,
+    "Google Cloud最新情報": 420,
     "働き方/業務改革": 53,
-    "さくらのクラウド最新情報": 176,
+    "さくらのクラウド最新情報": 180,
     "AIガバナンス": 54,
     "ガバメントクラウド": 10,
-    "調達・契約": 29,
+    "調達・契約": 30,
     "デジタル庁": 3,
     "調達/契約": 14,
     "プロジェクト管理": 28,
     "行政DX事例": 1,
-    "財務省": 46
+    "財務省": 49
   },
-  "updated_at": "2026-12-15T11:48:02.576Z"
+  "updated_at": "2026-12-16T07:15:41.234Z"
 }
