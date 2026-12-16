@@ -2,6 +2,63 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+        "summary": "JPCERT/CCが攻撃グループKimsukyの攻撃活動を公開\n\n▶ 各府省PMO/PjMOは、JPCERT/CC公開資料「2026年に観測した攻撃グループKimsukyによる攻撃活動」を確認し、関連する攻撃手法（標的型攻撃メール、VBS/BAT/PowerShell/AnyDesk利用等）への対策を強化してください。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+        "summary": "JPCERT/CCが攻撃者によるAIリソース悪用事例を公開\n\n▶ 各府省PMO/PjMOは、JPCERT/CC公開資料「攻撃者によるAIリソースの悪用」を確認し、AIリソースの調達・利用におけるセキュリティ対策を強化してください。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+        "summary": "JPCERT/CCがAI悪用攻撃インフラの追跡と対処課題を公開\n\n▶ 各府省PMO/PjMOは、JPCERT/CC公開資料「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を確認し、AI悪用攻撃への対策を検討してください。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "総務省事業を通じASEAN地域のサイバーセキュリティ体制強化に協力、重要インフラ事業者も標的に",
+        "summary": "総務省の事業を通じてASEAN地域のサイバーセキュリティ体制強化に協力しており、政府機関や重要インフラ事業者を狙うサイバー攻撃は世界的に増加している。",
+        "source": "cscloud.co.jp",
+        "url": "https://www.cscloud.co.jp/news/info/20261216/",
+        "relevance": "PMO/PjMO担当者は、国際協力によるサイバーセキュリティ体制強化の動向として、ASEAN地域との連携や重要インフラ保護の観点から、自組織の対策をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "タイムズカー情報漏えい、脆弱性把握も対処せず、個人情報保護委員会が行政指導",
+        "summary": "個人情報保護委員会は、カーシェア「タイムズカー」の情報漏えい等に関し、パーク24とタイムズモビリティを行政指導した。脆弱性は4年前に把握されていた。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189346",
+        "relevance": "PMO/PjMO担当者は、情報漏えいインシデントにおける脆弱性管理と対応の遅延が招く影響について、事例を踏まえ、自組織のシステム管理体制の点検をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "米司法省の緊急警報システムに侵入、AIハッカーが大規模悪用か、政府機関等50超組織が標的に",
+        "summary": "米司法省の緊急警報システムがAIハッカーに侵入され、世界56カ国・532台のサーバーが被害を受けた可能性がある。政府機関や半導体企業など50超の組織が標的に。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/85afda7a-1eb8-481c-aeb9-1caf747e034d",
+        "relevance": "PMO/PjMO担当者は、AIを活用したサイバー攻撃の高度化・大規模化の脅威について、政府機関におけるインシデント事例を踏まえ、セキュリティ対策の強化をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
         "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
@@ -4498,6 +4555,25 @@
     ],
     "行政DX": [
       {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
+        "summary": "財政投融資分科会（11月17日開催）議事要旨公表\n\n▶ 各府省PMO/PjMOは、財政投融資に関する議論の概要を確認してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
+        "summary": "片山財務大臣閣議後記者会見の概要公表\n\n▶ 各府省PMO/PjMOは、大臣会見内容を確認し、関係する政策動向を把握してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
         "title": "貿易統計(令和8年11月分速報)【税関ホームページ】",
@@ -5090,6 +5166,56 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "政府AI「源内」や国産LLM選定など、企業のAI選択肢を形作る国内動向",
+        "summary": "日本の「骨太の方針2026」、デジタル庁の政府AI「源内」、国産LLM7社の選定、公的支援などが、企業のAI選択肢や主権AIのあり方を形作っている。",
+        "source": "rbbtoday.com",
+        "url": "https://www.rbbtoday.com/release/prtimes2-today/20261216/1427499.html",
+        "relevance": "PMO/PjMO担当者は、国産AI技術の発展や政府の支援策について、自組織におけるAI活用方針策定の参考として、最新動向をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "ICF、AnthropicのClaudeパートナーネットワークに参加、組織でのAI活用支援を強化",
+        "summary": "ICFはAnthropicのClaudeパートナーネットワークにセレクトパートナーとして参加し、規制が厳しくリスクの高い環境における政府・民間クライアント向けのClaude基盤ソリューション提供を強化する。",
+        "source": "jp.investing.com",
+        "url": "https://jp.investing.com/news/company-news/article-93CH-1792260",
+        "relevance": "PMO/PjMO担当者は、生成AI（Claude）の組織内活用におけるパートナーシップの動向として、既存業務環境との連携や研修提供についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "自治体向け生成AIシステム「自治体AI zevo」、画像生成可能な「Gemini Nano Banana 3」を追加",
+        "summary": "シフトプラスは、自治体向け生成AIシステム「自治体AI zevo」に、画像生成モデル「Gemini Nano Banana 3」を追加し、全利用自治体への提供を開始した。",
+        "source": "news.dellows.jp",
+        "url": "https://news.dellows.jp/1712079/",
+        "relevance": "PMO/PjMO担当者は、自治体におけるAI活用事例として、最新の画像生成AIモデルの導入状況について、先進事例の横展開の可能性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "ロシア軍、ClaudeやChatGPTを悪用し偽求人活動を展開、複数国が標的に",
+        "summary": "ロシア軍がAnthropicのClaudeやOpenAIのChatGPTを悪用し、フィリピンやインドネシアなどで偽の海外求人情報を作成・拡散していることが確認された。",
+        "source": "rocket-boys.co.jp",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/anthropic-openai-russia-deceptive-recruitment-oneclickvisa-2026/",
+        "relevance": "PMO/PjMO担当者は、生成AIの悪用事例として、偽情報拡散や勧誘活動への利用リスクについて、関係部署と情報共有や対策検討をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "Google、サイバー防御に特化したAIモデル「Gemini Titanium」を発表、政府機関等への提供を計画",
+        "summary": "Googleはサイバー攻撃対抗AIモデル「Gemini Titanium」を発表した。このモデルは、審査を通過した重要インフラ事業者や政府機関などに限定して提供される。",
+        "source": "japan.cnet.com",
+        "url": "https://japan.cnet.com/article/35256485/",
+        "relevance": "PMO/PjMO担当者は、政府機関でのAI活用やセキュリティ強化における最新動向として、Gemini Titaniumのようなサイバー防御AIの導入可能性についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
@@ -11433,6 +11559,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "AWS、AI事業をフルスタックモデルへ進化、政府機関もAIエージェント活用へ",
+        "summary": "AWSはAI事業を計算資源貸与からチップ・モデル・アプリ販売のフルスタックモデルへ進化させ、政府機関や銀行などがAIエージェントを活用する事例も増加している。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/ea4adc3812254166",
+        "relevance": "PMO/PjMO担当者は、クラウドサービスにおけるAI活用戦略の進化として、AWSの提供するフルスタックモデルやAIエージェント導入の動向をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-15",
         "date_ja": "2026年12月15日（火）",
         "title": "アシスト、「AWS Cloud Operations コンピテンシー」認定を取得、クラウドガバナンス領域を評価",
@@ -15888,6 +16024,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "BenchProofer: 自動推論による形式的検証済みのコーディングベンチマークをオンデマンドで構築",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/benchproofer-formally-verified-coding-benchmarks-on-demand/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "Verus による認可判断の形式的検証",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/formally-verifying-authorization-decisions-with-verus/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "Amazon Aurora のデータ分散プロトコルの堅牢性を自動推論と Lean 4 で証明",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "ライフサイエンス向け AWS Quick: 研究チームに特化した AI",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-quick-for-life-sciences-specialized-ai-for-research-teams/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "AI エージェントで Amazon Redshift を診断する「Redshift APEX Skills」を公開しました",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/introducing-redshift-apex-skills/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
@@ -21660,6 +21841,42 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "「Jagu'e'r 年次技術交流会（Jagu'e'r Camp '27）」参加登録を開始 ＆「Jagu'e'r Award 2026」最終選考会ファイナリストを発表",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/partners/jaguer-camp-27-registration-and-jaguars-award-2026-finalists/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "機密エージェントが継続的なコンプライアンスの実現に役立つ理由",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "GKE のお客様が Managed Lustre を活用して AI トレーニングや推論でアクセラレータをフル稼働させる方法",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "December 16, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_16_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
         "title": "Nano Banana 3 のご紹介: エンタープライズ規模で、あらゆる画像を高精度かつ自在に制御",
@@ -25974,6 +26191,51 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "[メンテナンス] さくらのクラウド コントロールパネル/APIの一部 (エンハンスドロードバランサ)",
+        "summary": "",
+        "source": "さくらインターネット メンテナンス情報",
+        "url": "http://support.sakura.ad.jp/mainte/mainteentry.php?id=40292",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "【さくらのSSL】SSL / TLS証明書の有効期間短縮(200日→100日)に伴う弊社対応について",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/16/1968226518/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "「次世代のエンジニアへ さくらのクラウド検定対策ウェビナー」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/16/1968226554/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "「一歩先のエンジニアへ さくらのAI検定で広がるキャリアの地図」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/16/1968226558/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "「30分でわかる！自社パッケージのクラウド対応入門 ~提供基盤を考える5つのチェックポイント~」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/16/1968226564/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
         "title": "「さくらウェブ」「バーチャルドメイン」「さくらポスト」サービス提供終了のお知らせ",
@@ -27596,6 +27858,16 @@
     ],
     "AIガバナンス": [
       {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "AIガバナンスの必要性と実践方法に関する議論が活発化、官民で体制構築が進む",
+        "summary": "AIガバナンスの必要性が高まる中、企業や政府機関でAI活用ルール作成やリスク管理、経営戦略との連携に関する議論が進んでいる。AIガバナンス協会も活動を推進。",
+        "source": "dcross.impress.co.jp",
+        "url": "https://dcross.impress.co.jp/docs/news/005002.html",
+        "relevance": "PMO/PjMO担当者は、AI活用におけるガバナンス体制構築の重要性について、最新の動向や各団体の取り組みをご参照の上、組織内での推進方法をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-14",
         "date_ja": "2026年12月14日（月）",
         "title": "AIガバナンスとリスク管理の重要性が高まる",
@@ -29010,6 +29282,25 @@
     ],
     "財務省": [
       {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
+        "summary": "財政投融資分科会（11月17日開催）議事要旨公表\n\n▶ 各府省PMO/PjMOは、財政投融資に関する議論の概要を確認してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-17",
+        "date_ja": "2026年12月17日（木）",
+        "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
+        "summary": "片山財務大臣閣議後記者会見の概要公表\n\n▶ 各府省PMO/PjMOは、大臣会見内容を確認し、関係する政策動向を把握してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
         "title": "貿易統計(令和8年11月分速報)【税関ホームページ】",
@@ -29477,26 +29768,26 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 216,
+    "セキュリティ": 222,
     "その他": 198,
     "行政AI": 44,
-    "行政DX": 63,
-    "AI活用": 634,
-    "クラウド/インフラ": 179,
+    "行政DX": 65,
+    "AI活用": 639,
+    "クラウド/インフラ": 180,
     "制度/ガイドライン": 141,
     "自治体DX事例": 125,
-    "AWS最新情報": 641,
-    "Google Cloud最新情報": 420,
+    "AWS最新情報": 646,
+    "Google Cloud最新情報": 424,
     "働き方/業務改革": 53,
-    "さくらのクラウド最新情報": 180,
-    "AIガバナンス": 54,
+    "さくらのクラウド最新情報": 185,
+    "AIガバナンス": 55,
     "ガバメントクラウド": 10,
     "調達・契約": 30,
     "デジタル庁": 3,
     "調達/契約": 14,
     "プロジェクト管理": 28,
     "行政DX事例": 1,
-    "財務省": 49
+    "財務省": 51
   },
-  "updated_at": "2026-12-16T07:15:41.234Z"
+  "updated_at": "2026-12-16T22:28:44.510Z"
 }

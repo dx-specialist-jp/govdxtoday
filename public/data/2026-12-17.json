@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-17",
+  "date_ja": "2026年12月17日（木）",
+  "news_summary": [
+    "JPCERT/CCがAI悪用攻撃インフラの追跡と長期的対処課題を公開し、対策検討を促す",
+    "JPCERT/CCは攻撃者によるAIリソース悪用事例を公開、AIリソース調達・利用のセキュリティ強化を指示",
+    "JPCERT/CCは攻撃グループKimsukyの2026年攻撃活動を公開、標的型攻撃等への対策強化を指示",
+    "米司法省の緊急警報システムにAIハッカーが侵入、政府機関等50超組織が標的となる可能性",
+    "個人情報保護委員会がパーク24等を行政指導、脆弱性把握後もタイムズカー情報漏えい対策不備",
+    "総務省事業でASEAN地域のサイバーセキュリティ体制強化に協力、重要インフラ事業者が標的に",
+    "Googleはサイバー防御特化AIモデル「Gemini Titanium」発表、政府機関等への提供を計画",
+    "ロシア軍がClaude・ChatGPTを悪用し偽求人活動、フィリピン・インドネシア等複数国が標的に",
+    "シフトプラスが自治体向け生成AIシステムに画像生成モデル「Gemini Nano Banana 3」を追加提供",
+    "ICFはAnthropic Claudeパートナーネットワークに参加、規制厳格な環境でのAI活用支援を強化"
+  ],
+  "security_alerts": [
+    {
+      "title": "Weekly Report: Sambaに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: MongoDBに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Unboundに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のFortinet製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Google Chromeに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のIvanti製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のSAP製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のアドビ製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Hinemosにおける認証不備の脆弱性",
+      "url": "https://jvn.jp/jp/JVN11272932/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性",
+      "url": "https://jvn.jp/jp/JVN57289356/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）",
+      "url": "https://jvn.jp/vu/JVNVU92029921/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU91150771/",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": {
+    "section_name": "セキュリティ速報",
+    "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+    "summary": "JPCERT/CCがAI悪用攻撃インフラの追跡と対処課題を公開\n\n▶ 各府省PMO/PjMOは、JPCERT/CC公開資料「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を確認し、AI悪用攻撃への対策を検討してください。",
+    "source_name": "JPCERT/CC 注意喚起",
+    "source_url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
+    "pub_date": "2026-12-16"
+  },
+  "sub_articles": [
+    {
+      "section_name": "セキュリティ速報",
+      "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+      "summary": "JPCERT/CCが攻撃者によるAIリソース悪用事例を公開\n\n▶ 各府省PMO/PjMOは、JPCERT/CC公開資料「攻撃者によるAIリソースの悪用」を確認し、AIリソースの調達・利用におけるセキュリティ対策を強化してください。",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "section_name": "セキュリティ速報",
+      "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+      "summary": "JPCERT/CCが攻撃グループKimsukyの攻撃活動を公開\n\n▶ 各府省PMO/PjMOは、JPCERT/CC公開資料「2026年に観測した攻撃グループKimsukyによる攻撃活動」を確認し、関連する攻撃手法（標的型攻撃メール、VBS/BAT/PowerShell/AnyDesk利用等）への対策を強化してください。",
+      "source_name": "JPCERT/CC 注意喚起",
+      "source_url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "section_name": "行政DXトピックス",
+      "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
+      "summary": "財政投融資分科会（11月17日開催）議事要旨公表\n\n▶ 各府省PMO/PjMOは、財政投融資に関する議論の概要を確認してください。",
+      "source_name": "財務省 新着情報",
+      "source_url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html",
+      "pub_date": "2026-12-16"
+    }
+  ],
+  "news_topics": [
+    {
+      "title": "米司法省の緊急警報システムに侵入、AIハッカーが大規模悪用か、政府機関等50超組織が標的に",
+      "summary": "米司法省の緊急警報システムがAIハッカーに侵入され、世界56カ国・532台のサーバーが被害を受けた可能性がある。政府機関や半導体企業など50超の組織が標的に。",
+      "relevance": "PMO/PjMO担当者は、AIを活用したサイバー攻撃の高度化・大規模化の脅威について、政府機関におけるインシデント事例を踏まえ、セキュリティ対策の強化をご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/85afda7a-1eb8-481c-aeb9-1caf747e034d"
+        },
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/zscaler-cairn-ai-power-bi-report-server-zero-day-202612/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "タイムズカー情報漏えい、脆弱性把握も対処せず、個人情報保護委員会が行政指導",
+      "summary": "個人情報保護委員会は、カーシェア「タイムズカー」の情報漏えい等に関し、パーク24とタイムズモビリティを行政指導した。脆弱性は4年前に把握されていた。",
+      "relevance": "PMO/PjMO担当者は、情報漏えいインシデントにおける脆弱性管理と対応の遅延が招く影響について、事例を踏まえ、自組織のシステム管理体制の点検をご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189346"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "総務省事業を通じASEAN地域のサイバーセキュリティ体制強化に協力、重要インフラ事業者も標的に",
+      "summary": "総務省の事業を通じてASEAN地域のサイバーセキュリティ体制強化に協力しており、政府機関や重要インフラ事業者を狙うサイバー攻撃は世界的に増加している。",
+      "relevance": "PMO/PjMO担当者は、国際協力によるサイバーセキュリティ体制強化の動向として、ASEAN地域との連携や重要インフラ保護の観点から、自組織の対策をご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "cscloud.co.jp",
+          "url": "https://www.cscloud.co.jp/news/info/20261216/"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
+      "summary": "片山財務大臣閣議後記者会見の概要公表\n\n▶ 各府省PMO/PjMOは、大臣会見内容を確認し、関係する政策動向を把握してください。",
+      "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+      "category": "行政DX",
+      "sources": [
+        {
+          "name": "財務省 新着情報",
+          "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "title": "Google、サイバー防御に特化したAIモデル「Gemini Titanium」を発表、政府機関等への提供を計画",
+      "summary": "Googleはサイバー攻撃対抗AIモデル「Gemini Titanium」を発表した。このモデルは、審査を通過した重要インフラ事業者や政府機関などに限定して提供される。",
+      "relevance": "PMO/PjMO担当者は、政府機関でのAI活用やセキュリティ強化における最新動向として、Gemini Titaniumのようなサイバー防御AIの導入可能性についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "japan.cnet.com",
+          "url": "https://japan.cnet.com/article/35256485/"
+        },
+        {
+          "name": "helentech.jp",
+          "url": "https://helentech.jp/news-google-announces-gemini-titanium-cyber-defense-94873/"
+        },
+        {
+          "name": "jetstream.blog",
+          "url": "https://jetstream.blog/2026/12/17/gemini-titanium-cyber-defense/"
+        },
+        {
+          "name": "mediadogs.jp",
+          "url": "https://mediadogs.jp/2026/12/17/google-gemini-titanium-cyber-defense/"
+        }
+      ],
+      "score": 10
+    },
+    {
+      "title": "ロシア軍、ClaudeやChatGPTを悪用し偽求人活動を展開、複数国が標的に",
+      "summary": "ロシア軍がAnthropicのClaudeやOpenAIのChatGPTを悪用し、フィリピンやインドネシアなどで偽の海外求人情報を作成・拡散していることが確認された。",
+      "relevance": "PMO/PjMO担当者は、生成AIの悪用事例として、偽情報拡散や勧誘活動への利用リスクについて、関係部署と情報共有や対策検討をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/anthropic-openai-russia-deceptive-recruitment-oneclickvisa-2026/"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/russia-military-claude-chatgpt-fake-job-recruitment/"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/topics/detail/33076757/"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300619900"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "自治体向け生成AIシステム「自治体AI zevo」、画像生成可能な「Gemini Nano Banana 3」を追加",
+      "summary": "シフトプラスは、自治体向け生成AIシステム「自治体AI zevo」に、画像生成モデル「Gemini Nano Banana 3」を追加し、全利用自治体への提供を開始した。",
+      "relevance": "PMO/PjMO担当者は、自治体におけるAI活用事例として、最新の画像生成AIモデルの導入状況について、先進事例の横展開の可能性をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1712079/"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000243.000056138.html"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "ICF、AnthropicのClaudeパートナーネットワークに参加、組織でのAI活用支援を強化",
+      "summary": "ICFはAnthropicのClaudeパートナーネットワークにセレクトパートナーとして参加し、規制が厳しくリスクの高い環境における政府・民間クライアント向けのClaude基盤ソリューション提供を強化する。",
+      "relevance": "PMO/PjMO担当者は、生成AI（Claude）の組織内活用におけるパートナーシップの動向として、既存業務環境との連携や研修提供についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/company-news/article-93CH-1792260"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/article/detail/33074629/"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/mycom/business/mycom_3256690"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "政府AI「源内」や国産LLM選定など、企業のAI選択肢を形作る国内動向",
+      "summary": "日本の「骨太の方針2026」、デジタル庁の政府AI「源内」、国産LLM7社の選定、公的支援などが、企業のAI選択肢や主権AIのあり方を形作っている。",
+      "relevance": "PMO/PjMO担当者は、国産AI技術の発展や政府の支援策について、自組織におけるAI活用方針策定の参考として、最新動向をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "rbbtoday.com",
+          "url": "https://www.rbbtoday.com/release/prtimes2-today/20261216/1427499.html"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "AWS、AI事業をフルスタックモデルへ進化、政府機関もAIエージェント活用へ",
+      "summary": "AWSはAI事業を計算資源貸与からチップ・モデル・アプリ販売のフルスタックモデルへ進化させ、政府機関や銀行などがAIエージェントを活用する事例も増加している。",
+      "relevance": "PMO/PjMO担当者は、クラウドサービスにおけるAI活用戦略の進化として、AWSの提供するフルスタックモデルやAIエージェント導入の動向をご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/ea4adc3812254166"
+        },
+        {
+          "name": "pando.life",
+          "url": "https://pando.life/article/4911462"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/7924d4fbba2791e6138d18408b27967d1dadde17?page=3"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AIガバナンスの必要性と実践方法に関する議論が活発化、官民で体制構築が進む",
+      "summary": "AIガバナンスの必要性が高まる中、企業や政府機関でAI活用ルール作成やリスク管理、経営戦略との連携に関する議論が進んでいる。AIガバナンス協会も活動を推進。",
+      "relevance": "PMO/PjMO担当者は、AI活用におけるガバナンス体制構築の重要性について、最新の動向や各団体の取り組みをご参照の上、組織内での推進方法をご検討ください。",
+      "category": "AIガバナンス",
+      "sources": [
+        {
+          "name": "dcross.impress.co.jp",
+          "url": "https://dcross.impress.co.jp/docs/news/005002.html"
+        },
+        {
+          "name": "business.nikkei.com",
+          "url": "https://business.nikkei.com/atcl/gen/19/00700/121600006/"
+        },
+        {
+          "name": "koubo.jp",
+          "url": "https://koubo.jp/article/151077"
+        },
+        {
+          "name": "news.mynavi.jp",
+          "url": "https://news.mynavi.jp/techplus/article/20261216-5555759/"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/pr_topics/detail/33075000/"
+        },
+        {
+          "name": "mainichi.jp",
+          "url": "https://mainichi.jp/articles/20261216/pr1/00m/020/282000c"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/0617f5405e24f0b8263112b25be4f58bc4ec852b"
+        },
+        {
+          "name": "jp.indeed.com",
+          "url": "https://jp.indeed.com/viewjob?jk=44391ac812faf0de"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000005288.000003670.html"
+        },
+        {
+          "name": "prtimes.jp",
+          "url": "https://prtimes.jp/main/html/rd/p/000000261.000001332.html"
+        },
+        {
+          "name": "mainichi.jp",
+          "url": "https://mainichi.jp/articles/20261216/pr2/00m/020/980000c"
+        }
+      ],
+      "score": 9
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "AI エージェントで Amazon Redshift を診断する「Redshift APEX Skills」を公開しました",
+          "url": "https://aws.amazon.com/jp/blogs/news/introducing-redshift-apex-skills/",
+          "pub_date": "2026-12-16T03:04:11.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "ライフサイエンス向け AWS Quick: 研究チームに特化した AI",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-quick-for-life-sciences-specialized-ai-for-research-teams/",
+          "pub_date": "2026-12-16T00:57:38.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "Amazon Aurora のデータ分散プロトコルの堅牢性を自動推論と Lean 4 で証明",
+          "url": "https://aws.amazon.com/jp/blogs/news/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4/",
+          "pub_date": "2026-12-15T23:46:07.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "Verus による認可判断の形式的検証",
+          "url": "https://aws.amazon.com/jp/blogs/news/formally-verifying-authorization-decisions-with-verus/",
+          "pub_date": "2026-12-15T23:44:33.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "BenchProofer: 自動推論による形式的検証済みのコーディングベンチマークをオンデマンドで構築",
+          "url": "https://aws.amazon.com/jp/blogs/news/benchproofer-formally-verified-coding-benchmarks-on-demand/",
+          "pub_date": "2026-12-15T23:42:46.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "December 16, 2026",
+          "url": "https://docs.cloud.google.com/release-notes#December_16_2026",
+          "pub_date": "2026-12-16T08:00:00.000Z",
+          "source": "Google Cloud リリースノート"
+        },
+        {
+          "title": "GKE のお客様が Managed Lustre を活用して AI トレーニングや推論でアクセラレータをフル稼働させる方法",
+          "url": "https://cloud.google.com/blog/ja/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+          "pub_date": "2026-12-16T00:20:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "機密エージェントが継続的なコンプライアンスの実現に役立つ理由",
+          "url": "https://cloud.google.com/blog/ja/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/",
+          "pub_date": "2026-12-16T00:10:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "「Jagu'e'r 年次技術交流会（Jagu'e'r Camp '27）」参加登録を開始 ＆「Jagu'e'r Award 2026」最終選考会ファイナリストを発表",
+          "url": "https://cloud.google.com/blog/ja/topics/partners/jaguer-camp-27-registration-and-jaguars-award-2026-finalists/",
+          "pub_date": "2026-12-16T00:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "さくらのクラウド",
+      "items": [
+        {
+          "title": "「30分でわかる！自社パッケージのクラウド対応入門 ~提供基盤を考える5つのチェックポイント~」を開催いたします",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/16/1968226564/",
+          "pub_date": "2026-12-16T08:00:09.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「一歩先のエンジニアへ さくらのAI検定で広がるキャリアの地図」を開催いたします",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/16/1968226558/",
+          "pub_date": "2026-12-16T05:00:56.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「次世代のエンジニアへ さくらのクラウド検定対策ウェビナー」を開催いたします",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/16/1968226554/",
+          "pub_date": "2026-12-16T04:00:14.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "【さくらのSSL】SSL / TLS証明書の有効期間短縮(200日→100日)に伴う弊社対応について",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/16/1968226518/",
+          "pub_date": "2026-12-16T02:00:29.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "[メンテナンス] さくらのクラウド コントロールパネル/APIの一部 (エンハンスドロードバランサ)",
+          "url": "http://support.sakura.ad.jp/mainte/mainteentry.php?id=40292",
+          "pub_date": "2026-12-15T23:08:42.000Z",
+          "source": "さくらインターネット メンテナンス情報"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-16T22:28:44.495Z"
+}
