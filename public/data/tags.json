@@ -2,6 +2,35 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "JVN: CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
+        "summary": "CRYSTALS-Kyber/Dilithiumの秘密鍵漏えい脆弱性（Rowhammer攻撃）\n\n▶ 各府省PMOは、量子コンピュータ耐性暗号技術の導入状況を確認し、関連するセキュリティアドバイザリの動向を注視すること。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://jvn.jp/vu/JVNVU97767394/",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "AIによる暗号解読の可能性とサイバー攻撃への影響に関する考察",
+        "summary": "AIの進化がサイバー攻撃や暗号解読にも及び、企業への被害や安全な暗号が突破されるといった報道があるが、事実関係を冷静に分析する必要がある。",
+        "source": "newspicks.com",
+        "url": "https://newspicks.com/news/18133247/?ref=picked-news_20729&tabKey=U%3A20729",
+        "relevance": "AIによる暗号解読リスクが現実のものとなる可能性を考慮し、政府システムで利用する暗号技術の選定や更新計画についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "AIサイバー攻撃による米国政府機関への被害とAWS GovCloud上のサービスへの影響",
+        "summary": "AIサイバー攻撃が米司法省やNASAなど数十の政府機関に被害を及ぼし、AWS GovCloud上でホストされていた緊急警報システムも影響を受けた。",
+        "source": "nextmoney.jp",
+        "url": "https://nextmoney.jp/?p=91710",
+        "relevance": "AIを活用したサイバー攻撃のリスクと、AWS GovCloudを含む政府クラウド環境のセキュリティ対策についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
         "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
@@ -5166,6 +5195,46 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "GitHub Copilot code reviewの新機能一般提供開始",
+        "summary": "GitHubは、Copilot code reviewの「Adaptive」「Max」レビューエフォート、Secret Protection AI Scan、依存関係の脆弱性スキャンなどの新機能を一般提供開始した。",
+        "source": "codezine.jp",
+        "url": "https://codezine.jp/news/detail/30713",
+        "relevance": "開発プロセスにおけるAIツールの活用状況を踏まえ、政府システム開発におけるコードレビューやセキュリティチェックへの適用可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "Google CloudとSalesforceが戦略的パートナーシップを拡大し「Geminiforce」を発表",
+        "summary": "Google CloudとSalesforceは、Salesforce、Slack、Tableauを連携させる「Geminiforce」を発表し、戦略的パートナーシップを拡大した。",
+        "source": "salesforce.com",
+        "url": "https://www.salesforce.com/jp/news/stories/geminiforce-announcement/",
+        "relevance": "行政機関における業務効率化のため、CRMやSFAツールとAI、クラウドサービスとの連携可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "生成AI「Claude」「Gemini」等の進化と行政・サイバー防御分野での活用・提供",
+        "summary": "Anthropicの「Claude」は生物学の発見候補を公開し、Googleはサイバー防御特化型AI「Gemini Titanium」を提供開始した。これら生成AIの行政システムやセキュリティ分野での活用が進んでいる。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189393",
+        "relevance": "行政システムへのAI導入における、倫理的側面、セキュリティリスク、および外部API連携の可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "デジタル庁、政府システム開発におけるAI活用指針「AI駆動開発実践ガイドブック」を公表",
+        "summary": "デジタル庁は、政府情報システム開発にAIを活用するための指針「AI駆動開発実践ガイドブック」を公表した。AIに開発作業の多くを任せ、判断と責任は人間が負う考え方を基本としている。",
+        "source": "techno-edge.net",
+        "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
+        "relevance": "AI駆動開発の導入にあたり、ガイドラインや具体的なプロンプト例、ツールの活用方法についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
@@ -11559,6 +11628,36 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "AWS、AI向け光通信半導体やチップ販売・モデル販売などAI事業を拡大",
+        "summary": "AWSは、AI向け光通信半導体の技術基盤構築や、AI事業を計算資源の貸し出しからチップ・モデル・アプリ販売のフルスタックモデルへと拡大している。",
+        "source": "jp.investing.com",
+        "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1793350",
+        "relevance": "AWSのAI関連サービス拡充動向を踏まえ、政府システムへのAI活用におけるAWSの役割や調達戦略についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "Microsoft Azureで発生したストレージ障害の原因公表",
+        "summary": "Microsoft Azureで発生したストレージ障害の原因は、社内の許可済みスキャンが潜在欠陥を誘発したことが公表された。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189392",
+        "relevance": "クラウドサービス障害発生時の対応計画や、リスク軽減策としての可用性・冗長性確保についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "浦安市、ガバメントクラウドとして国産クラウドサービス「さくらのクラウド」を全国初採用",
+        "summary": "浦安市は、ガバメントクラウドとして「さくらのクラウド」をシステム基盤に採用した。2026年度のガバメントクラウド対象サービスには、AWS、Google Cloud、Microsoft Azure、Oracle Cloud、さくらのクラウドが挙げられている。",
+        "source": "news.mynavi.jp",
+        "url": "https://news.mynavi.jp/techplus/article/20261217-5558932/",
+        "relevance": "ガバメントクラウドにおける国産クラウドサービスの導入事例について、そのメリット・デメリットを考慮した調達戦略をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
         "title": "AWS、AI事業をフルスタックモデルへ進化、政府機関もAIエージェント活用へ",
@@ -16024,6 +16123,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "AWS IAM アウトバウンド ID フェデレーションによるクロスパーティションアクセスの簡素化",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/simplify-cross-partition-access-with-aws-iam-outbound-identity-federation/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "AWS CloudHSM から AWS KMS への移行で運用負荷を削減",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "Splunk SecOps on AWS のご紹介: AWS 向けに構築されたエージェント型セキュリティ運用",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "AWS はポスト量子暗号 (PQC) への移行を加速させています",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/accelerating-pqc-migration-on-aws/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "AWS Ops Agent for FinOps (プレビュー): AWS Organizations 内の組織全体のコストを分析し、AWS Ops Agent にコストに関する質問をする",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
@@ -21841,6 +21985,15 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "Neo4j エージェントを使用して Gemini にナレッジとコンテキストのレイヤを追加",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
         "title": "「Jagu'e'r 年次技術交流会（Jagu'e'r Camp '27）」参加登録を開始 ＆「Jagu'e'r Award 2026」最終選考会ファイナリストを発表",
@@ -26191,6 +26344,24 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "日立システムズとさくらインターネット、 浦安市の後期高齢者システム標準化を国産クラウドで支援",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/12/17/1968226567/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "【さくらのVPS】標準OS「CentOS Stream 10」提供開始のお知らせ",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/17/1968226546/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
         "title": "[メンテナンス] さくらのクラウド コントロールパネル/APIの一部 (エンハンスドロードバランサ)",
@@ -27857,6 +28028,16 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-18",
+        "date_ja": "2026年12月18日（金）",
+        "title": "AIガバナンス、AI人材不足、AIネイティブ基盤整備に関する動向",
+        "summary": "AIガバナンスのルール整備や体制構築、AI人材不足、AIネイティブなデータ基盤整備が喫緊の課題となっている。AIエージェントの責任問題やAI Liabilityについても議論が進んでいる。",
+        "source": "straightpress.jp",
+        "url": "http://straightpress.jp/company_news/detail?pr=000000139.000115680",
+        "relevance": "AIガバナンス体制の構築、AI人材育成計画、およびAI活用を見据えたデータ基盤整備についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
@@ -29768,19 +29949,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 222,
+    "セキュリティ": 225,
     "その他": 198,
     "行政AI": 44,
     "行政DX": 65,
-    "AI活用": 639,
-    "クラウド/インフラ": 180,
+    "AI活用": 643,
+    "クラウド/インフラ": 183,
     "制度/ガイドライン": 141,
     "自治体DX事例": 125,
-    "AWS最新情報": 646,
-    "Google Cloud最新情報": 424,
+    "AWS最新情報": 651,
+    "Google Cloud最新情報": 425,
     "働き方/業務改革": 53,
-    "さくらのクラウド最新情報": 185,
-    "AIガバナンス": 55,
+    "さくらのクラウド最新情報": 187,
+    "AIガバナンス": 56,
     "ガバメントクラウド": 10,
     "調達・契約": 30,
     "デジタル庁": 3,
@@ -29789,5 +29970,5 @@
     "行政DX事例": 1,
     "財務省": 51
   },
-  "updated_at": "2026-12-16T22:28:44.510Z"
+  "updated_at": "2026-12-17T19:29:46.398Z"
 }
