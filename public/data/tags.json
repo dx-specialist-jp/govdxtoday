@@ -2,6 +2,36 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "Gemini Titaniumサイバーセキュリティ専用AI発表―日本企業のSOC戦略への示唆",
+        "summary": "Googleはサイバーセキュリティ専用AI「Gemini Titanium」を発表しました。これは、SOC・CSIRT機能を自前で整備できない企業にとって、構造的制約を克服する示唆を与えます。",
+        "source": "crystal-method.com",
+        "url": "https://crystal-method.com/ja/news/gemini-titanium-cybersecurity-model-palo-alto-rival/",
+        "relevance": "AIを活用したサイバーセキュリティ対策の最新動向について、PMO/PjMOの皆様はご留意ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "ZscalerとAWS、ゼロトラストとAIガバナンスで包括的なセキュリティソリューションを提供",
+        "summary": "ZscalerとAWSは、ゼロトラストセキュリティとAIガバナンスを統合したソリューションを提供し、政府機関や医療・教育機関における生成AIの安全な利用を支援します。これにより、企業の安全なDXと生成AI活用を支援します。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news003.html",
+        "relevance": "AIガバナンスとゼロトラストセキュリティの連携について、PMO/PjMOの皆様はご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "Google、サイバー防御AI「Gemini Titanium」を発表 - 脆弱性発見能力を強化",
+        "summary": "Googleは、サイバー防御に特化したAIモデル「Gemini Titanium」を発表しました。このAIは、脆弱性の発見と保護に貢献し、Chromiumで140件の未知の脆弱性を発見した実績もあります。重要インフラ事業者や政府機関などが対象となります。",
+        "source": "rocket-boys.co.jp",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/aws-media-resource-manager-cve-2026-152803-auth-bypass-2026/",
+        "relevance": "AIを活用したサイバーセキュリティ対策の最新動向について、PMO/PjMOの皆様はご留意ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-18",
         "date_ja": "2026年12月18日（金）",
         "title": "JVN: CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
@@ -4584,6 +4614,33 @@
     ],
     "行政DX": [
       {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "第１回 航空小口貨物ワーキンググループ（令和８年12月18日） 配付資料",
+        "summary": "第1回 航空小口貨物ワーキンググループ（令和8年12月18日）配付資料。\n\n▶ 航空小口貨物ワーキンググループ（第1回）の配付資料を確認し、航空貨物分野のDXや関連する政策動向を把握してください。\n▶ 業務効率化やデジタル化に関する議論の有無を確認してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokukoguchiwg/kokukoguchiwg_index1.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "第１回 首都圏空港物流ワーキンググループ（令和８年12月18日） 配付資料",
+        "summary": "第1回 首都圏空港物流ワーキンググループ（令和8年12月18日）配付資料。\n\n▶ 首都圏空港物流ワーキンググループ（第1回）の配付資料を確認し、物流DXや関連する政策動向を把握してください。\n▶ 今後の政策方針やガイドライン改定の兆候がないか、資料内容を注視してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
+        "summary": "片山財務大臣兼内閣府特命担当大臣記者会見の概要が公開されました。\n\n▶ 担当大臣の記者会見概要（令和8年12月17日）を確認し、行政DXやAI活用、ガバメントクラウド等に関連する発言・方針の有無を把握してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/public_relations/conference/my20261217.html",
+        "type": "government"
+      },
+      {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
         "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
@@ -5195,6 +5252,36 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "AWS、開発AI「Kiro」でClaude Fable 5.2を利用可能に",
+        "summary": "アマゾン・ウェブ・サービス（AWS）は、開発システム「Kiro」でアンソロピックのAIモデル「Claude Fable 5.2」が利用可能になったことを発表しました。数日間の自律作業を想定しています。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189403",
+        "relevance": "AIモデルの利用可能性や、開発支援ツールにおける最新動向について、PMO/PjMOの皆様はご関心をお寄せください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "デジタル庁が「AI駆動開発実践ガイドブック」を公表 - AI開発の政府指針",
+        "summary": "デジタル庁は、AIを活用した政府の情報システム開発のための指針「AI駆動開発実践ガイドブック」を公表しました。Claude Code、Gemini CLI、Codex CLIなどの活用方法や、AI開発における12の確認観点などが示されています。",
+        "source": "mbp-japan.com",
+        "url": "https://mbp-japan.com/tokyo/officetrueone/column/5249181/",
+        "relevance": "AI駆動開発における政府のガイドラインや、開発ツールの利用方法について、PMO/PjMOの皆様はご参照ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "IBMとAWS、AIエージェントと耐量子暗号で協業 - 2027年から日本展開",
+        "summary": "IBMとAWSは、企業向けAIエージェントの全社展開と耐量子暗号（PQC）対応を共同で支援する協業を開始します。政府、医療、エネルギー・公益事業、製造業などの規制産業を対象に、監査証跡や規制上の統制が求められる業務プロセスへのAIエージェント適用や、基幹システム刷新、PQC対応を支援します。",
+        "source": "arabnews.jp",
+        "url": "https://www.arabnews.jp/business/aws%E3%81%8C%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E6%8A%95%E8%B3%87%E3%82%92%E6%8B%A1%E5%A4%A7%E3%82%B5%E3%82%A6%E3%82%B8%E3%82%A2%E3%83%A9%E3%83%93%E3%82%A2%E3%81%AFai%E3%81%AE%E6%9C%AC%E6%A0%BC%E5%B0%8E%E5%85%A5%E3%81%B8%E7%A7%BB%E8%A1%8C%E3%81%A8%E5%B9%B9%E9%83%A8%E3%81%8C%E8%AA%8D%E3%82%81%E3%82%8B-3001969",
+        "relevance": "AIエージェント導入における監査証跡や規制対応の要件について、PMO/PjMOの皆様はご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-18",
         "date_ja": "2026年12月18日（金）",
@@ -11628,6 +11715,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "AWS、クラウド投資を拡大、サウジアラビアはAI導入を本格化",
+        "summary": "AWSはクラウド投資を拡大しており、サウジアラビアはAIの本格導入へ移行しています。サウジアラビアは民間AI投資で世界トップ10に入り、AI人材の魅力や政府データの統合における進展が強調されています。",
+        "source": "news.infoseek.co.jp",
+        "url": "https://news.infoseek.co.jp/article/prtimes_000000416_000053429/",
+        "relevance": "クラウドインフラへの投資動向や、海外におけるAI導入の進捗について、PMO/PjMOの皆様はご参考にしてください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-18",
         "date_ja": "2026年12月18日（金）",
         "title": "AWS、AI向け光通信半導体やチップ販売・モデル販売などAI事業を拡大",
@@ -13460,6 +13557,16 @@
     ],
     "制度/ガイドライン": [
       {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "政府、データセンター立地と地域共生の行動計画を決定 - 2027年半ばに新指針",
+        "summary": "政府は、データセンターの立地と地域共生に関する行動計画を決定し、2027年半ばに新たな指針を公表する予定です。環境省は、騒音規制法と大気汚染防止法に基づく自治体への対応を示しました。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/japan-data-center-guidelines/",
+        "relevance": "データセンターの立地や環境規制に関する政府の計画について、PMO/PjMOの皆様はご認識ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-14",
         "date_ja": "2026年12月14日（月）",
         "title": "政府、非核三原則の「例外明記」を見送りへ",
@@ -14872,6 +14979,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "香川県中讃広域圏で生成AI活用合宿を実施 - 自治体間の地域課題解決へ",
+        "summary": "香川県中讃広域圏では、行政向け生成AI「QommonsAI」を活用した3日間の生成AI活用合宿が実施されました。自治体の垣根を越え、地域課題の解決を目指す取り組みです。",
+        "source": "news.nicovideo.jp",
+        "url": "https://news.nicovideo.jp/watch/nw20147595",
+        "relevance": "自治体における生成AIの活用事例や、地域課題解決への応用について、PMO/PjMOの皆様はご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
         "title": "DXスキルを「見える化」できている自治体はわずか0.5%、DX推進協議会が調査報告",
@@ -16123,6 +16240,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "Claude Fable 5.2 が Kiro で利用可能に",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/fable-5-2/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "Kiro の validation agent のご紹介",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/validation-agent/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "伊藤忠商事と体験したSAP ABAPのAI駆動開発 ― コーディング工数9割減の体感と宿題",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/itochu-sap-abap-ai-dlc-workshop/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "顧客起点のサービスデザインからプロトタイピングまでを、短期間で実践できる形に ― CUUSOO SYSTEMの学生インターン採用でのWorking Backwards × Kiro活用",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/ai-case-study-cuusoo-system/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-18",
         "date_ja": "2026年12月18日（金）",
@@ -21985,6 +22147,42 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "AI エージェントに適したアーキテクチャの選び方",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "Cortex Framework の新機能: ERP、CRM、エッジデータを使用して Gemini エージェントをより迅速に構築",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "Gemini を活用する企業向けの最新のプロダクト アップデートとユースケース",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "December 18, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_18_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-18",
         "date_ja": "2026年12月18日（金）",
         "title": "Neo4j エージェントを使用して Gemini にナレッジとコンテキストのレイヤを追加",
@@ -25812,6 +26010,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "大和総研、AI社員で構成される「Quality-AI課」を創設 - システム開発の品質管理を高度化",
+        "summary": "大和総研は、AI社員で構成される「Quality-AI課」を創設し、システム開発の品質管理を高度化する新たな業務運営モデルを実現します。複数のAIエージェントが「AI社員」として業務を担います。",
+        "source": "dir.co.jp",
+        "url": "https://www.dir.co.jp/release/2026/2026121801.html",
+        "relevance": "AIエージェントを活用した組織体制の構築や、品質管理業務への応用について、PMO/PjMOの皆様はご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-13",
         "date_ja": "2026年12月13日（日）",
         "title": "生成AIが変える「求められるスキル」とフリーランスの正社員回帰",
@@ -26343,6 +26551,24 @@
       }
     ],
     "さくらのクラウド最新情報": [
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "「公共システムのクラウド基盤・運用を学ぶウェビナー 〜マルチクラウド時代に求められる運用設計と、さくらのクラウドの活用ポイント〜」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/18/1968226598/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "[メンテナンス] さくらの専用サーバ PHY ファイアウォールメンテナンス",
+        "summary": "",
+        "source": "さくらインターネット メンテナンス情報",
+        "url": "http://support.sakura.ad.jp/mainte/mainteentry.php?id=40347",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-18",
         "date_ja": "2026年12月18日（金）",
@@ -29463,6 +29689,33 @@
     ],
     "財務省": [
       {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "第１回 航空小口貨物ワーキンググループ（令和８年12月18日） 配付資料",
+        "summary": "第1回 航空小口貨物ワーキンググループ（令和8年12月18日）配付資料。\n\n▶ 航空小口貨物ワーキンググループ（第1回）の配付資料を確認し、航空貨物分野のDXや関連する政策動向を把握してください。\n▶ 業務効率化やデジタル化に関する議論の有無を確認してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokukoguchiwg/kokukoguchiwg_index1.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "第１回 首都圏空港物流ワーキンググループ（令和８年12月18日） 配付資料",
+        "summary": "第1回 首都圏空港物流ワーキンググループ（令和8年12月18日）配付資料。\n\n▶ 首都圏空港物流ワーキンググループ（第1回）の配付資料を確認し、物流DXや関連する政策動向を把握してください。\n▶ 今後の政策方針やガイドライン改定の兆候がないか、資料内容を注視してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-19",
+        "date_ja": "2026年12月19日（土）",
+        "title": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
+        "summary": "片山財務大臣兼内閣府特命担当大臣記者会見の概要が公開されました。\n\n▶ 担当大臣の記者会見概要（令和8年12月17日）を確認し、行政DXやAI活用、ガバメントクラウド等に関連する発言・方針の有無を把握してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/public_relations/conference/my20261217.html",
+        "type": "government"
+      },
+      {
         "date": "2026-12-17",
         "date_ja": "2026年12月17日（木）",
         "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
@@ -29949,18 +30202,18 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 225,
+    "セキュリティ": 228,
     "その他": 198,
     "行政AI": 44,
-    "行政DX": 65,
-    "AI活用": 643,
-    "クラウド/インフラ": 183,
-    "制度/ガイドライン": 141,
-    "自治体DX事例": 125,
-    "AWS最新情報": 651,
-    "Google Cloud最新情報": 425,
-    "働き方/業務改革": 53,
-    "さくらのクラウド最新情報": 187,
+    "行政DX": 68,
+    "AI活用": 646,
+    "クラウド/インフラ": 184,
+    "制度/ガイドライン": 142,
+    "自治体DX事例": 126,
+    "AWS最新情報": 656,
+    "Google Cloud最新情報": 429,
+    "働き方/業務改革": 54,
+    "さくらのクラウド最新情報": 189,
     "AIガバナンス": 56,
     "ガバメントクラウド": 10,
     "調達・契約": 30,
@@ -29968,7 +30221,7 @@
     "調達/契約": 14,
     "プロジェクト管理": 28,
     "行政DX事例": 1,
-    "財務省": 51
+    "財務省": 54
   },
-  "updated_at": "2026-12-17T19:29:46.398Z"
+  "updated_at": "2026-12-18T19:28:34.726Z"
 }
