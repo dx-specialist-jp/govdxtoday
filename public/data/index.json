@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-20",
+      "summary_short": "AWS BedrockでのZ.ai「GLM 5.4」提供…など10件",
+      "article_count": 10,
+      "has_security_alert": false
+    },
+    {
       "date": "2026-12-19",
       "summary_short": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12…など3件",
       "article_count": 13,
@@ -533,12 +539,6 @@
       "summary_short": "中性原子量子プロセッサのAIデータセンターインフラへの統…など7件",
       "article_count": 7,
       "has_security_alert": false
-    },
-    {
-      "date": "2026-09-20",
-      "summary_short": "グーグルの生成AI「Gemini」がサイバーセキュリティ…など10件",
-      "article_count": 10,
-      "has_security_alert": true
     }
   ]
 }
