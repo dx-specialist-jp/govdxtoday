@@ -5253,6 +5253,56 @@
     ],
     "AI活用": [
       {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "Anthropic、AIによる生物学分野の発見候補集「Claude Conjectures」を公開",
+        "summary": "Anthropicは、AIモデル「Claude」が公開されている科学データから発見した生物学分野の発見候補をまとめた「Claude Conjectures」を公開しました。これにより、AIが科学的発見の担い手となる可能性が示唆されています。",
+        "source": "codezine.jp",
+        "url": "https://codezine.jp/news/detail/30746",
+        "relevance": "AIを活用した科学研究支援の可能性について、行政分野での応用展開をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "ChatGPT Macアプリ、Intel Macでのサポート終了へ - Googleは新AIモデル「Gemini Helium」を発表",
+        "summary": "OpenAIは、Intelプロセッサ搭載MacにおけるChatGPTデスクトップアプリのサポートを2027年1月15日に終了します。一方、Googleは処理を高速化した新AIモデル「Gemini Helium」を発表しました。",
+        "source": "mediadogs.jp",
+        "url": "https://mediadogs.jp/2026/12/20/chatgpt-intel-mac-support-end/",
+        "relevance": "AIツールの利用環境や機能更新について、将来的なシステム要件への影響をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "韓国、国産AIエージェントを全国民に無料開放 - アプリ不要で利用可能",
+        "summary": "韓国政府は、国産AIエージェントを電話やSMS、テレビなどから無料で利用できる「AI for All」を開始しました。これにより、スマートフォン操作に不慣れな層へのAI普及を目指しています。",
+        "source": "weekly.ascii.jp",
+        "url": "https://weekly.ascii.jp/elem/000/004/462/4462555/",
+        "relevance": "国民へのAIサービス提供におけるアクセス性向上策について、参考となる点をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "AIガバナンス整備の遅れと人材不足が課題、NIST改定案や海外動向も注視",
+        "summary": "Gartner調査によると、AIガバナンスを整備している企業は4割にとどまり、専門人材の不足が最大の障壁となっています。一方、米NISTはAIリスク管理指針の改定案を発表し、AIガバナンスの重要性が増しています。",
+        "source": "imagazine.co.jp",
+        "url": "https://www.imagazine.co.jp/part6-of-code-for-ibm-i-2-%E3%80%80/",
+        "relevance": "AIガバナンス体制の整備状況と、関連する人材育成・確保についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "Anthropic、AI開発における安全対策として次世代モデルの研究支援を制限 - 競争阻害との批判も",
+        "summary": "Anthropicは、次世代AIモデル「Claude Opus」において、大規模言語モデル（LLM）の事前学習に関する研究支援を制限すると発表しました。これは安全対策を理由としていますが、一部からは競争阻害との批判も上がっています。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/articles/e7829d9cc619d24c9fd70f032e9aa511fd8c896f",
+        "relevance": "AI開発における安全対策と競争促進のバランスについて、今後の政府のAI政策との整合性をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-20",
         "date_ja": "2026年12月20日（日）",
         "title": "GitHub Copilotの個人向けカスタマイズとCopilot契約者数の伸び",
@@ -11785,6 +11835,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "ガバメントクラウド活用、地方自治体での導入事例や標準化の動きが進む",
+        "summary": "地方自治体において、ガバメントクラウドの活用事例が増加しており、AWS必須適用テンプレートの一括更新や、住民記録・税・福祉などの業務システム標準化に向けた取り組みが進んでいます。",
+        "source": "oita-press.co.jp",
+        "url": "https://www.oita-press.co.jp/1010000000/2026/12/21/JDC2026120901343",
+        "relevance": "ガバメントクラウドの導入・活用状況と、各省庁・自治体との連携についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-20",
         "date_ja": "2026年12月20日（日）",
         "title": "AWSのシンガポールデータセンター増強と宮崎県のガバメントクラウドファンディング",
@@ -16340,6 +16400,33 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "【開催報告】Girls Meet STEM in AWS で実践女子学園中学校の皆さんをお迎えしました",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/girls-meet-stem-jissen-jhs-2026/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-21",
+        "date_ja": "2026年12月21日（月）",
+        "title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-20",
         "date_ja": "2026年12月20日（日）",
@@ -30333,11 +30420,11 @@
     "その他": 198,
     "行政AI": 44,
     "行政DX": 68,
-    "AI活用": 653,
-    "クラウド/インフラ": 185,
+    "AI活用": 658,
+    "クラウド/インフラ": 186,
     "制度/ガイドライン": 143,
     "自治体DX事例": 127,
-    "AWS最新情報": 659,
+    "AWS最新情報": 662,
     "Google Cloud最新情報": 429,
     "働き方/業務改革": 54,
     "さくらのクラウド最新情報": 189,
@@ -30350,5 +30437,5 @@
     "行政DX事例": 1,
     "財務省": 54
   },
-  "updated_at": "2026-12-19T19:00:19.243Z"
+  "updated_at": "2026-12-20T18:59:50.615Z"
 }
