@@ -2,6 +2,36 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "お知らせ：JPCERT/CC Eyes「SEI CERT Secure Coding Standards日本語版のGitHub移行」",
+        "summary": "SEI CERT Secure Coding Standards日本語版がGitHubに移行。\n\n▶ 各府省PMOは、セキュリティコーディング基準の最新版を確認、プロジェクトへの適用を検討。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://blogs.jpcert.or.jp/ja/2026/12/sei-cert-secure-coding-standards-ja-github.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "AIエージェントによる不正侵入、公開状態のアクセスキーが原因の半数近く、AWSが防御策を公開",
+        "summary": "AWSは、AIエージェントが公開状態のアクセスキーなどを悪用した不正侵入攻撃の実態と防御策を公開した。攻撃は人間より速く進行する。",
+        "source": "article.auone.jp",
+        "url": "https://article.auone.jp/b57f8830-294e-46b3-8a0d-35b339f275d2",
+        "relevance": "AIエージェントによる不正アクセスリスクと、アクセスキー管理の重要性についてご留意ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "AWS、AIエージェント型攻撃への防御策を公表、GPT-Adaの限定提供も開始",
+        "summary": "AWSは、AIエージェントによる不正侵入攻撃への防御策を公開し、GPT-AdaをBedrockで利用可能にした。AIエージェント活用による業務プロセス再設計での協業も発表されている。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189531",
+        "relevance": "AIエージェント型攻撃への防御策の有効性や、AWSにおけるAIモデル利用の最新動向についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-19",
         "date_ja": "2026年12月19日（土）",
         "title": "Gemini Titaniumサイバーセキュリティ専用AI発表―日本企業のSOC戦略への示唆",
@@ -5252,6 +5282,36 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "Anthropic、次期Claude OpusでLLM事前学習研究を制限、AIの倫理的議論も",
+        "summary": "Anthropicは、次期Claude Opusで大規模言語モデルの事前学習研究への支援を制限すると発表した。また、Claudeの権利や福祉に関する議論も社内で行われている。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/471466bb-33d3-4d09-b525-b80eb2986b40",
+        "relevance": "AIモデルの学習制限や、AIの倫理的側面に関する議論の動向についてご留意ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "Google、AIツールの子供への提供や研修費抑制策を発表、自治体導入拡大も",
+        "summary": "Googleは、Geminiを子供に提供する際の親の同意に関するFTCの指摘や、Gemini Notebookを活用した研修費抑制策を発表した。また、自治体へのAI導入拡大も目指す。",
+        "source": "ascii.jp",
+        "url": "https://ascii.jp/elem/000/004/462/4462890/",
+        "relevance": "子供へのAIツールの提供における留意点や、研修費抑制のためのAI活用についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "国会答弁作成支援AI、2027年1月から政府職員約18万人向けに本格提供、自治体への展開も",
+        "summary": "政府職員の国会答弁案作成をAIが支援するシステムが、2027年1月から本格提供される。デジタル庁の生成AI基盤「源内」を通じて約18万人が利用可能となり、地方自治体への応用も検討されている。",
+        "source": "article.auone.jp",
+        "url": "https://article.auone.jp/542e131f-fcc5-4f16-b49f-0c612b9d87f0",
+        "relevance": "国会答弁作成支援AIの展開状況や、自治体への応用可能性についてご留意ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-21",
         "date_ja": "2026年12月21日（月）",
@@ -11835,6 +11895,26 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "AWS、サウジアラビアに103億ドル超を投資、AIエコシステム形成へ",
+        "summary": "AWSはサウジアラビアに103億ドル超を投資し、AIエコシステム形成を目指す。政府系ファンドとも提携し、AIインフラを構築する。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/9882f431-05c7-40a6-97dc-71a87b42eccd",
+        "relevance": "海外における大規模AIインフラ投資の動向についてご留意ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "SoftwareOne、Google Cloudとの提携強化でAI導入を促進",
+        "summary": "SoftwareOneは、Google Cloudとの提携を強化し、より多くのチャネルパートナーがGoogle Cloud AIサービスを顧客に提供できるようにした。",
+        "source": "chofu.keizai.biz",
+        "url": "https://chofu.keizai.biz/release/706403/",
+        "relevance": "クラウドベンダーとの連携によるAIサービス提供の動向についてご留意ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-21",
         "date_ja": "2026年12月21日（月）",
         "title": "ガバメントクラウド活用、地方自治体での導入事例や標準化の動きが進む",
@@ -13697,6 +13777,16 @@
     ],
     "制度/ガイドライン": [
       {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "デジタル庁、政府情報システム向け「AI駆動開発実践ガイドブック」を公表",
+        "summary": "デジタル庁は、AIに開発作業を担わせ、判断と責任は人間が負うという考え方に基づいた「AI駆動開発実践ガイドブック」を公表した。",
+        "source": "enterprisezine.jp",
+        "url": "https://enterprisezine.jp/news/detail/25813",
+        "relevance": "AI駆動開発におけるガイドラインの遵守状況についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-20",
         "date_ja": "2026年12月20日（日）",
         "title": "米国によるAI関連企業への輸出管理規制",
@@ -15129,6 +15219,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "自治体システム標準化、東京都の7割が「職員の負担増」を回答",
+        "summary": "東京都内の区市町村の約7割が、自治体システム標準化後に職員の負担が増加したと回答したことが、デジタル庁の検討会で明らかになった。",
+        "source": "xtech.nikkei.com",
+        "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03860/121700002/",
+        "relevance": "自治体システム標準化における業務効率化の課題についてご留意ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-20",
         "date_ja": "2026年12月20日（日）",
         "title": "自治体のAI活用と行政改革に関する政策要望",
@@ -16400,6 +16500,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "【開催報告】データコラボレーションワークショップ in 福岡：官民・異業種のデータ連携で描く、新たな価値創出",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "【開催報告】食品卸向け「AI エージェントと働く時代のビジネスへの活用」〜基礎から業務への組み込み、ガバナンスまで〜",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/nsk-food-wholesale-ai-agent-seminar-2026-report/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "社員が自ら発信し、学び合う社内クラウドコミュニティへ – 荏原製作所様「第 2 回 Ebara Cloud Day」開催レポート",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/2026-ebara-cloud-day2/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "週刊生成AI with AWS – 2026年12月14日週",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261214/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "週刊AWS – 2026/12/14週",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261214/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-21",
         "date_ja": "2026年12月21日（月）",
@@ -22361,6 +22506,51 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "Nano Banana 3 デベロッパー ガイド",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "より優れたループの設計: マルチエージェント コーディングのための信頼性の高いガードレールを構築する方法",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "GKE Granular NAT: プロキシ フリートなしで予測可能な外向き IP を Namespace レベルで利用可能に",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/networking/gke-granular-nat/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "Nano Banana 3 のプロンプト究極ガイド",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "December 21, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_21_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-19",
         "date_ja": "2026年12月19日（土）",
         "title": "AI エージェントに適したアーキテクチャの選び方",
@@ -26766,6 +26956,15 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "「さくらのレンタルサーバ取次店制度を知る！制度のしくみから最新の取り組みまで ～新たな取次店コミュニティの活用へ～」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/21/1968226624/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-19",
         "date_ja": "2026年12月19日（土）",
         "title": "「公共システムのクラウド基盤・運用を学ぶウェビナー 〜マルチクラウド時代に求められる運用設計と、さくらのクラウドの活用ポイント〜」を開催いたします",
@@ -28468,6 +28667,16 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-22",
+        "date_ja": "2026年12月22日（火）",
+        "title": "AI導入におけるガバナンスの重要性、精度とリスク管理の課題が噴出",
+        "summary": "AI導入において、データの分断、ガバナンスの欠如、精度不足、リスク管理などが課題として噴出しており、企業ITにおけるガバナンス体制の構築が急務となっている。",
+        "source": "business.nikkei.com",
+        "url": "https://business.nikkei.com/atcl/gen/19/00798/121600030/",
+        "relevance": "AI導入におけるガバナンス体制の構築と、リスク管理についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-18",
         "date_ja": "2026年12月18日（金）",
@@ -30416,19 +30625,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 228,
+    "セキュリティ": 231,
     "その他": 198,
     "行政AI": 44,
     "行政DX": 68,
-    "AI活用": 658,
-    "クラウド/インフラ": 186,
-    "制度/ガイドライン": 143,
-    "自治体DX事例": 127,
-    "AWS最新情報": 662,
-    "Google Cloud最新情報": 429,
+    "AI活用": 661,
+    "クラウド/インフラ": 188,
+    "制度/ガイドライン": 144,
+    "自治体DX事例": 128,
+    "AWS最新情報": 667,
+    "Google Cloud最新情報": 434,
     "働き方/業務改革": 54,
-    "さくらのクラウド最新情報": 189,
-    "AIガバナンス": 56,
+    "さくらのクラウド最新情報": 190,
+    "AIガバナンス": 57,
     "ガバメントクラウド": 10,
     "調達・契約": 30,
     "デジタル庁": 3,
@@ -30437,5 +30646,5 @@
     "行政DX事例": 1,
     "財務省": 54
   },
-  "updated_at": "2026-12-20T18:59:50.615Z"
+  "updated_at": "2026-12-21T22:20:20.040Z"
 }
