@@ -2,6 +2,36 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "米司法省にサイバー攻撃、廃止予定の旧システムを悪用か",
+        "summary": "米司法省（DOJ）がサイバー攻撃を受け、廃止予定だった旧システムが停止しました。攻撃にはNemesIISの悪用が疑われています。",
+        "source": "rocket-boys.co.jp",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/doj-legacy-system-nemesiis-ai-cyberattack-20261216/",
+        "relevance": "政府機関におけるサイバー攻撃事例と、旧システムの管理・廃止プロセスについてPMO/PjMOの皆様はリスク管理の観点から確認をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "Marvell、耐量子暗号アルゴリズムでNIST認証取得。AnthropicはAIで発見した暗号技術の弱点を段階開示する枠組み策定中",
+        "summary": "Marvellは耐量子暗号アルゴリズムでNIST認証を取得し、AnthropicはAIで発見した暗号技術の弱点を段階開示する枠組みを策定中です。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/9da1e868-74b8-4640-8aa0-f975fba60ac5",
+        "relevance": "将来的な暗号技術の動向と、AIによるセキュリティリスク発見・対応の枠組みについて、PMO/PjMOの皆様は情報収集をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "マイナポータルに不正アクセス、一部申請・照会機能が停止",
+        "summary": "デジタル庁が運営するマイナポータルで不正アクセスが検知され、一部の申請・照会機能が予防的に停止されました。",
+        "source": "article.auone.jp",
+        "url": "https://article.auone.jp/76bbd543-0e1c-484f-8e43-d3067c3fe7f6",
+        "relevance": "マイナンバー制度関連システムにおけるセキュリティインシデント発生時の対応計画や、再発防止策についてPMO/PjMOの皆様は確認をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-22",
         "date_ja": "2026年12月22日（火）",
         "title": "お知らせ：JPCERT/CC Eyes「SEI CERT Secure Coding Standards日本語版のGitHub移行」",
@@ -5282,6 +5312,56 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "JCBとGoogle Cloud、AIエージェント決済での協業検討を発表",
+        "summary": "JCBとGoogle Cloudは、AIエージェントが商品の探索から決済までを行う決済サービスでの協業検討に関する基本合意書を締結しました。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=000001527.000011361&g=prt",
+        "relevance": "民間 sector におけるAIエージェントを活用した決済サービス開発動向について、PMO/PjMOの皆様は将来的な行政サービスへの応用可能性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "自治体向けAIサービス「zevo」にGemini Helium追加、全利用自治体に無償提供",
+        "summary": "自治体向けAIサービス「zevo」にGemini Heliumが追加され、全利用自治体に追加費用なしで提供されます。",
+        "source": "news.dellows.jp",
+        "url": "https://news.dellows.jp/1802522/",
+        "relevance": "自治体におけるAIサービス導入事例について、PMO/PjMOの皆様は庁内での活用可能性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "Geminiを活用した学習支援アプリや個別学習ドリルの開発事例、生成AIによる専門家・行政を上回る相談結果",
+        "summary": "Geminiを活用した学習支援アプリや個別学習ドリルの開発事例が紹介され、生成AIが専門家や行政を上回る相談結果を示しました。",
+        "source": "straightpress.jp",
+        "url": "https://straightpress.jp/company_news/detail?pr=000000494.000013298",
+        "relevance": "教育分野でのAI活用事例について、PMO/PjMOの皆様は行政業務への応用可能性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "Anthropic、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表、機能向上と価格据え置き",
+        "summary": "AnthropicはAIモデルClaude Opus 5.6とSonnet 5.6を発表し、コーディングや分析、設計能力の向上を図りつつ、API単価は据え置かれました。一部利用枠はキャンペーン対象外です。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/anthropic-launches-new-claude/",
+        "relevance": "主要なAIモデルの進化と提供状況について、PMO/PjMOの皆様は庁内での活用可能性や導入効果をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "AWS、AIエージェントによる侵入事例とセキュリティ対策を発表、シスコはAIエージェントが脅威調査を担うソリューションを公開",
+        "summary": "AWSはAIエージェントによるクラウド環境への侵入事例と防御策を公表し、シスコはAIエージェントが脅威調査を担うセキュリティ運用ソリューションを発表しました。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/aws-exposed-keys-incidents/",
+        "relevance": "AIエージェントの利用拡大に伴うセキュリティリスクと対策について、PMO/PjMOの皆様は情報収集とリスク評価をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-22",
         "date_ja": "2026年12月22日（火）",
@@ -11895,6 +11975,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "国産クラウド「さくらのクラウド」がガバメントクラウドに採択、MRIはクラウド主権性を評価するフレームワークを構築",
+        "summary": "ガバメントクラウドに採択された国産クラウドサービス「さくらのクラウド」と、クラウド主権性を評価するMRIの独自フレームワークが紹介されています。",
+        "source": "news.dellows.jp",
+        "url": "https://news.dellows.jp/1795888/",
+        "relevance": "ガバメントクラウドの動向と、クラウドサービス選定における主権性評価の重要性についてPMO/PjMOの皆様は情報収集をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-22",
         "date_ja": "2026年12月22日（火）",
         "title": "AWS、サウジアラビアに103億ドル超を投資、AIエコシステム形成へ",
@@ -16500,6 +16590,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "AWS WAF コンソールの新しいルール管理エクスペリエンス: ルールの確認・編集・並べ替えを効率化",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "Amazon Bedrock Managed Knowledge Base と従来の Amazon Bedrock Knowledge Bases の日本語検索精度比較",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/managed-kb-vs-customer-managed-kb-ja-corpus/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "CloudWatch Database Insights で Amazon RDS for Db2 をモニタリングする",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/monitor-amazon-rds-for-db2-with-cloudwatch-database-insights/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "日立、AI-DLC を本番のデリバリーへ：組織と制度の両輪で、「AI 駆動開発」現場展開を後押し",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/ai-dlc-hitachi-delivery-champion-202612/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "1 回のサインインで Kiro から複数の MCP サーバーにアクセスする",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/one-sign-in-mcp-servers/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-22",
         "date_ja": "2026年12月22日（火）",
@@ -22506,6 +22641,51 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "RAND (Retroactive Automated kNowledge and Data): SOAP と Delivery で生まれた発見から、知識とデータを自動で「育てる」",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/rand-retroactive-automated-knowledge-and-data-soap-delivery/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "Antigravity を使用した Looker の構築とクエリ実行",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "Pyl.Tech が Gemini エージェントでプロジェクトの遂行管理を自動化した方法",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "「高速な誤答」が自律型 AI を破綻させる理由と、その解決への正しいアプローチ",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "December 22, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_22_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-22",
         "date_ja": "2026年12月22日（火）",
         "title": "Nano Banana 3 デベロッパー ガイド",
@@ -26956,6 +27136,51 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "【ImageFlux】サービス提供開始10周年のお知らせ",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/22/1968226452/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "「デッカイギ2027（行政デジタル改革共創会議）」にてブース出展いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/22/1968226656/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "「VPN運用はいつまで続ける？ ゼロトラストとクラウド活用の第一歩」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/22/1968226659/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "「【東京開催】さくらの聖夜 2026」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/22/1968226662/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "「【大阪開催】さくらの聖夜 2026」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/22/1968226665/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-22",
         "date_ja": "2026年12月22日（火）",
         "title": "「さくらのレンタルサーバ取次店制度を知る！制度のしくみから最新の取り組みまで ～新たな取次店コミュニティの活用へ～」を開催いたします",
@@ -28667,6 +28892,16 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-23",
+        "date_ja": "2026年12月23日（水）",
+        "title": "AIエージェントの管理ツール導入率とAIガバナンスの重要性、政府プロジェクトにおけるAIガバナンス担当",
+        "summary": "AIエージェントを本番環境で運用している組織の管理ツール導入率は低く、AIガバナンスの重要性が指摘されています。国のプロジェクトではAIガバナンス・政策・導入担当も置かれています。",
+        "source": "atmarkit.itmedia.co.jp",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news019.html",
+        "relevance": "AIエージェントのガバナンス体制構築と、AIガバナンス担当者の役割についてPMO/PjMOの皆様は確認をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-22",
         "date_ja": "2026年12月22日（火）",
@@ -30625,19 +30860,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 231,
+    "セキュリティ": 234,
     "その他": 198,
     "行政AI": 44,
     "行政DX": 68,
-    "AI活用": 661,
-    "クラウド/インフラ": 188,
+    "AI活用": 666,
+    "クラウド/インフラ": 189,
     "制度/ガイドライン": 144,
     "自治体DX事例": 128,
-    "AWS最新情報": 667,
-    "Google Cloud最新情報": 434,
+    "AWS最新情報": 672,
+    "Google Cloud最新情報": 439,
     "働き方/業務改革": 54,
-    "さくらのクラウド最新情報": 190,
-    "AIガバナンス": 57,
+    "さくらのクラウド最新情報": 195,
+    "AIガバナンス": 58,
     "ガバメントクラウド": 10,
     "調達・契約": 30,
     "デジタル庁": 3,
@@ -30646,5 +30881,5 @@
     "行政DX事例": 1,
     "財務省": 54
   },
-  "updated_at": "2026-12-21T22:20:20.040Z"
+  "updated_at": "2026-12-22T20:39:08.253Z"
 }

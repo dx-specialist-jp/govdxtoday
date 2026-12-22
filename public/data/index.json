@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-23",
+      "summary_short": "マイナポータルに不正アクセス、一部申請・照会機能が停止…など10件",
+      "article_count": 10,
+      "has_security_alert": true
+    },
+    {
       "date": "2026-12-22",
       "summary_short": "AWS、AIエージェント型攻撃への防御策を公表、GPT-…など11件",
       "article_count": 11,
@@ -531,12 +537,6 @@
     {
       "date": "2026-09-24",
       "summary_short": "AIガバナンスの重要性と課題、および関連する技術・サービ…など10件",
-      "article_count": 10,
-      "has_security_alert": false
-    },
-    {
-      "date": "2026-09-23",
-      "summary_short": "総務省、自治体業務へのAI導入推進に向けた調査研究に7.…など10件",
       "article_count": 10,
       "has_security_alert": false
     }
