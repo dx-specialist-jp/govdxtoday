@@ -2,6 +2,25 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "Weekly Report: JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ",
+        "summary": "JPRS、サーバー証明書の失効・入れ替え完了\n\n▶ 2026年11月5日以前に発行されたJPRSサーバー証明書利用者に対し、影響がないか確認してください。",
+        "source": "JPCERT/CC 注意喚起",
+        "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#19",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "AI活用によるサイバー防御強化と超知能による政府機関のサイバー防御強化",
+        "summary": "IPAはAI活用のサイバー防御人材拠点「WISH」を発足させ、模擬攻撃を通じてサイバー攻撃への対応能力向上を目指します。一方、米政府では、超知能（SI）を活用して連邦政府のサイバー防御を強化する大統領覚書が発出されました。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/japan-launches-ai-cyber-hub/",
+        "relevance": "AIを活用したサイバー防御の動向は、行政システムのセキュリティ強化に直結するため、PMO/PjMO担当者による最新技術動向の把握と、組織のセキュリティ戦略への反映をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-23",
         "date_ja": "2026年12月23日（水）",
         "title": "米司法省にサイバー攻撃、廃止予定の旧システムを悪用か",
@@ -4674,6 +4693,15 @@
     ],
     "行政DX": [
       {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+        "summary": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」更新\n\n▶ 財務省のリスト更新内容を確認し、関連プロジェクトへの影響を検討してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html",
+        "type": "government"
+      },
+      {
         "date": "2026-12-19",
         "date_ja": "2026年12月19日（土）",
         "title": "第１回 航空小口貨物ワーキンググループ（令和８年12月18日） 配付資料",
@@ -5312,6 +5340,46 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "Gemini Enterpriseのプラン変更とAIモデルの提供開始",
+        "summary": "Gemini Enterpriseのプランが変更され、2026年12月22日には「Gemini Helium」が提供開始されます。これにより、利用可能なAIモデル数がさらに増加します。",
+        "source": "cloud-ace.jp",
+        "url": "https://cloud-ace.jp/column/detail578/",
+        "relevance": "AIプラットフォームにおけるモデル拡充の動向は、将来的なシステム拡張性や機能性の観点から重要であるため、PMO/PjMO担当者による技術ロードマップへの反映をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "LLMO調査サービスによるAIモデルの言及・根拠Webページ把握",
+        "summary": "株式会社Orchestraは、LLMO調査サービスにClaudeとPerplexityを追加し、ChatGPT、Geminiと比較して、自社・競合の言及や回答根拠となるWebページを把握できる機能を提供しています。",
+        "source": "news.toremaga.com",
+        "url": "https://news.toremaga.com/computer/ai/4424985.html",
+        "relevance": "複数のAIモデルの比較分析は、行政でのAI選定における客観的な評価指標の参考となるため、PMO/PjMO担当者による同様の調査手法の検討と、AI選定プロセスの改善への活用をご提案いたします。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "AI導入によるコスト削減と活用事例",
+        "summary": "不動産テック企業はAI（DGX Spark）活用により、AWSと比較して電力コストを大幅に削減し、自動テスト時間を短縮しました。サイバーエージェントでは、社内グループウェアでGeminiを利用可能な状況です。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/4265d672-0c51-40de-b80a-3533634da929",
+        "relevance": "AI導入によるコスト削減効果は、プロジェクトの費用対効果分析に重要であるため、PMO/PjMO担当者による事例収集と、自組織のプロジェクトにおける費用対効果の試算への活用をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "Anthropic、AIモデル「Claude」の機能強化と利用・開発動向",
+        "summary": "Anthropicは、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表し、コーディングや視覚・空間認識能力を強化しました。AIエージェントとの協働に関する節が「Claudeの憲法」に新設され、暗号研究ノートも公開されています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/e85387330e145884",
+        "relevance": "AIモデルの機能強化や開発動向は、行政システムへの応用可能性やセキュリティリスクの観点から、PMO/PjMO担当者による技術動向の把握と、導入検討時の評価指標設定のご検討をお願いいたします。",
+        "type": "news"
+      },
       {
         "date": "2026-12-23",
         "date_ja": "2026年12月23日（水）",
@@ -11975,6 +12043,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "AWSのサービス拡大・連携と脆弱性対応、およびクラウド学習リソース",
+        "summary": "AWSはSTマイクロエレクトロニクスとの協力を拡大し、AWS Network Firewallはエージェンティック攻撃フレームワークの検出に対応しました。一方で、一部サービスの廃止予定も発表されています。また、AWSとGoogle Cloudを学ぶ入門書も発売されました。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=000001588.000001337&g=prt",
+        "relevance": "AWSのサービス展開やセキュリティ機能の更新は、政府システムで利用されるインフラに影響を与える可能性があるため、PMO/PjMO担当者による最新情報の把握と、システム構成への影響評価をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-23",
         "date_ja": "2026年12月23日（水）",
         "title": "国産クラウド「さくらのクラウド」がガバメントクラウドに採択、MRIはクラウド主権性を評価するフレームワークを構築",
@@ -15309,6 +15387,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "自治体向けAI活用プラットフォームにおける複数AIモデルの提供拡充",
+        "summary": "自治体向けAIプラットフォーム「自治体AI zevo」において、Gemini Enterpriseに加えて「Gemini Helium」の提供が開始され、ChatGPT、Claude、Geminiの複数生成AIシリーズが利用可能になりました。また、東京都と中小企業振興公社は「緊急強化BCP実践促進助成金」の募集を開始し、AI企業との連携による自治体AXについて議論されています。",
+        "source": "iza.ne.jp",
+        "url": "https://www.iza.ne.jp/pressrelease/prtimes/XNSX2UUSTFIUNG6VBZV4XDIPGE/",
+        "relevance": "自治体でのAI活用事例は、他省庁や関連組織での横展開の参考となるため、PMO/PjMO担当者による先進事例の収集と、自組織でのAI活用可能性の検討をご提案いたします。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-22",
         "date_ja": "2026年12月22日（火）",
         "title": "自治体システム標準化、東京都の7割が「職員の負担増」を回答",
@@ -16590,6 +16678,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "NHI と AWS Ops Agent の Networking specialist でネットワークフォレンジックを自動化する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/automate-network-forensics-with-nhi-and-aws-ops-agent-networking-specialist/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "ミライト・ワンの AI 駆動開発人材育成プロジェクト「AI トップガン」、100 名が Kiro で 5 か月間チーム開発に取り組んだ記録",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/mirait-one-kiro-case-study/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "re:Invent 2026 に向けた AWS Transform continuous modernization の新機能",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "株式会社フーディソン様の AI BPR 事例：生鮮流通の属人業務を現場から変え、全社の業務改善に広げる",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-foodison/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "グローブライド株式会社：Working Backwards と Kiro で 2 日間で形にした釣り人向けアプリ「魚pay」",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/globeride-uopay-uo-tech-devcraft-working-backwards-kiro/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-23",
         "date_ja": "2026年12月23日（水）",
@@ -22641,6 +22774,51 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "Snap が 同じ GPU 構成の GKE 上で強化学習を 2.7 倍高速化した方法",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "キリンホールディングス: BigQuery と Looker で営業現場のデータ活用を変革。商談中の疑問に「その場で答える」分析環境を実現",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/kirin-transforms-data-utilization-in-sales-with-bigquery-and-looker/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "国内 12 の大学・研究機関の事例を公開！ 教育・研究・校務での AI・データ活用",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/public-sector/case-studies-from-12-university-research-institutions-in-japan/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "NINE、Google Maps Platform を活用して Blueline Taxis の平均迎車時間を最大 50% 短縮",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/products/maps-platform/nine-helps-blueline-taxis-cut-average-pickup-times-by-up-to-50-percent-with-google-maps-platform/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "December 23, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_23_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-23",
         "date_ja": "2026年12月23日（水）",
         "title": "RAND (Retroactive Automated kNowledge and Data): SOAP と Delivery で生まれた発見から、知識とデータを自動で「育てる」",
@@ -26594,6 +26772,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "会議のリアルタイム解析による業務改善提案",
+        "summary": "レブコムは、対面・Web会議をAIでリアルタイム解析し、顧客の声（VoC）の抽出や営業活動の改善提案を行うサービスを提供開始しました。",
+        "source": "dempa-times.co.jp",
+        "url": "https://www.dempa-times.co.jp/telecommunications/63838/",
+        "relevance": "AIによる会議解析は、職員の働き方改革や業務効率化に資する可能性があるため、PMO/PjMO担当者による自組織での適用可能性の検討と、関連ツールの調査をご提案いたします。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-19",
         "date_ja": "2026年12月19日（土）",
         "title": "大和総研、AI社員で構成される「Quality-AI課」を創設 - システム開発の品質管理を高度化",
@@ -27135,6 +27323,15 @@
       }
     ],
     "さくらのクラウド最新情報": [
+      {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "さくらインターネットは創業30周年を迎えました",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/12/23/1968226628/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-23",
         "date_ja": "2026年12月23日（水）",
@@ -28893,6 +29090,16 @@
     ],
     "AIガバナンス": [
       {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "AIガバナンスの重要性と課題、およびAIエージェント導入における検討事項",
+        "summary": "AIガバナンスは、AIの安全な活用と高度化するサイバー脅威への対応に不可欠であり、AIエージェントの誤動作検出の困難さや、プロンプト依存の統制の限界が指摘されています。AI倫理、AIガバナンス、AIエージェントの誤動作検出、ルール回避、ソブリンAIなどが論点となっています。",
+        "source": "business.nikkei.com",
+        "url": "https://business.nikkei.com/atcl/NBD/19/00108/00412/",
+        "relevance": "AIガバナンスは、AI導入・運用におけるリスク管理の要となるため、PMO/PjMO担当者による現行のガバナンス体制の評価と、AI導入計画におけるガバナンス設計のご検討をお願いいたします。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-23",
         "date_ja": "2026年12月23日（水）",
         "title": "AIエージェントの管理ツール導入率とAIガバナンスの重要性、政府プロジェクトにおけるAIガバナンス担当",
@@ -30347,6 +30554,15 @@
     ],
     "財務省": [
       {
+        "date": "2026-12-24",
+        "date_ja": "2026年12月24日（木）",
+        "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+        "summary": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」更新\n\n▶ 財務省のリスト更新内容を確認し、関連プロジェクトへの影響を検討してください。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html",
+        "type": "government"
+      },
+      {
         "date": "2026-12-19",
         "date_ja": "2026年12月19日（土）",
         "title": "第１回 航空小口貨物ワーキンググループ（令和８年12月18日） 配付資料",
@@ -30860,26 +31076,26 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 234,
+    "セキュリティ": 236,
     "その他": 198,
     "行政AI": 44,
-    "行政DX": 68,
-    "AI活用": 666,
-    "クラウド/インフラ": 189,
+    "行政DX": 69,
+    "AI活用": 670,
+    "クラウド/インフラ": 190,
     "制度/ガイドライン": 144,
-    "自治体DX事例": 128,
-    "AWS最新情報": 672,
-    "Google Cloud最新情報": 439,
-    "働き方/業務改革": 54,
-    "さくらのクラウド最新情報": 195,
-    "AIガバナンス": 58,
+    "自治体DX事例": 129,
+    "AWS最新情報": 677,
+    "Google Cloud最新情報": 444,
+    "働き方/業務改革": 55,
+    "さくらのクラウド最新情報": 196,
+    "AIガバナンス": 59,
     "ガバメントクラウド": 10,
     "調達・契約": 30,
     "デジタル庁": 3,
     "調達/契約": 14,
     "プロジェクト管理": 28,
     "行政DX事例": 1,
-    "財務省": 54
+    "財務省": 55
   },
-  "updated_at": "2026-12-22T20:39:08.253Z"
+  "updated_at": "2026-12-23T20:23:42.837Z"
 }

@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-24",
+  "date_ja": "2026年12月24日（木）",
+  "news_summary": [
+    "JPRSサーバー証明書（2026年11月5日以前発行分）の失効・入れ替え確認を呼びかけ",
+    "本邦上場会社の対内直接投資等事前届出該当性リストが更新、財務省確認が必要",
+    "IPAがAI活用サイバー防御人材育成拠点「WISH」を発足、米政府も超知能でサイバー防御強化",
+    "AIモデルClaude Opus 5.6/Sonnet 5.6、コーディング・視覚・空間認識能力を強化",
+    "Gemini Enterpriseプラン変更、2026年12月22日には「Gemini Helium」提供開始",
+    "自治体AIプラットフォーム「自治体AI zevo」でGemini Helium提供開始、複数AIモデル利用可能"
+  ],
+  "security_alerts": [
+    {
+      "title": "Weekly Report: Google Chromeに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のSonicWall製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: ServiceNow AI Platformに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#3",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#4",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#5",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: GroupSessionに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#6",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Hinemosに認証不備の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#7",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#8",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Drupal coreに不適切な権限チェックの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#9",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#10",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#11",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: MozillaのFirefoxにメモリ解放用関数の正しくない使用の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#12",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のOracle製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#13",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: GitLabにEvalインジェクションの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#14",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 複数のApple製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#15",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: サイボウズ リモートサービスに重要な機能に対する認証の欠如の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#16",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: 決済ナビEC-CUBE決済モジュールに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#17",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#18",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#20",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: PHPにおける複数の脆弱性（CVE-2026-151113など）について",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#21",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#22",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#23",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: GROWIにおける情報漏えいの脆弱性",
+      "url": "https://jvn.jp/jp/JVN29322985/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU92853521/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
+      "url": "https://jvn.jp/jp/JVN03446866/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: WordPress用プラグインNinja Formsにおける複数の脆弱性",
+      "url": "https://jvn.jp/jp/JVN15964389/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
+      "url": "https://jvn.jp/vu/JVNVU99579794/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Movable Typeにおける複数の脆弱性",
+      "url": "https://jvn.jp/jp/JVN87281170/",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": {
+    "section_name": "セキュリティ速報",
+    "title": "Weekly Report: JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ",
+    "summary": "JPRS、サーバー証明書の失効・入れ替え完了\n\n▶ 2026年11月5日以前に発行されたJPRSサーバー証明書利用者に対し、影響がないか確認してください。",
+    "source_name": "JPCERT/CC 注意喚起",
+    "source_url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#19",
+    "pub_date": "2026-12-23"
+  },
+  "sub_articles": [
+    {
+      "section_name": "行政DXトピックス",
+      "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+      "summary": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」更新\n\n▶ 財務省のリスト更新内容を確認し、関連プロジェクトへの影響を検討してください。",
+      "source_name": "財務省 新着情報",
+      "source_url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html",
+      "pub_date": "2026-12-23"
+    }
+  ],
+  "news_topics": [
+    {
+      "title": "AI活用によるサイバー防御強化と超知能による政府機関のサイバー防御強化",
+      "summary": "IPAはAI活用のサイバー防御人材拠点「WISH」を発足させ、模擬攻撃を通じてサイバー攻撃への対応能力向上を目指します。一方、米政府では、超知能（SI）を活用して連邦政府のサイバー防御を強化する大統領覚書が発出されました。",
+      "relevance": "AIを活用したサイバー防御の動向は、行政システムのセキュリティ強化に直結するため、PMO/PjMO担当者による最新技術動向の把握と、組織のセキュリティ戦略への反映をご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/japan-launches-ai-cyber-hub/"
+        },
+        {
+          "name": "plus-web3.com",
+          "url": "https://plus-web3.com/media/latestnews_1000_11826/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Anthropic、AIモデル「Claude」の機能強化と利用・開発動向",
+      "summary": "Anthropicは、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表し、コーディングや視覚・空間認識能力を強化しました。AIエージェントとの協働に関する節が「Claudeの憲法」に新設され、暗号研究ノートも公開されています。",
+      "relevance": "AIモデルの機能強化や開発動向は、行政システムへの応用可能性やセキュリティリスクの観点から、PMO/PjMO担当者による技術動向の把握と、導入検討時の評価指標設定のご検討をお願いいたします。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/e85387330e145884"
+        },
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/anthropic-ai-singularity/"
+        },
+        {
+          "name": "ai.watch.impress.co.jp",
+          "url": "https://ai.watch.impress.co.jp/docs/news/2167297.html"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189607"
+        },
+        {
+          "name": "zaikei.co.jp",
+          "url": "https://www.zaikei.co.jp/article/20261223/884003.html"
+        },
+        {
+          "name": "dxmagazine.jp",
+          "url": "https://dxmagazine.jp/news/2669ko206/"
+        },
+        {
+          "name": "gigazine.net",
+          "url": "https://gigazine.net/news/20261223-claude-opus-block-research/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "AI導入によるコスト削減と活用事例",
+      "summary": "不動産テック企業はAI（DGX Spark）活用により、AWSと比較して電力コストを大幅に削減し、自動テスト時間を短縮しました。サイバーエージェントでは、社内グループウェアでGeminiを利用可能な状況です。",
+      "relevance": "AI導入によるコスト削減効果は、プロジェクトの費用対効果分析に重要であるため、PMO/PjMO担当者による事例収集と、自組織のプロジェクトにおける費用対効果の試算への活用をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/4265d672-0c51-40de-b80a-3533634da929"
+        },
+        {
+          "name": "active.nikkeibp.co.jp",
+          "url": "https://active.nikkeibp.co.jp/atcl/act/19/00826/110600003/?P=2"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "LLMO調査サービスによるAIモデルの言及・根拠Webページ把握",
+      "summary": "株式会社Orchestraは、LLMO調査サービスにClaudeとPerplexityを追加し、ChatGPT、Geminiと比較して、自社・競合の言及や回答根拠となるWebページを把握できる機能を提供しています。",
+      "relevance": "複数のAIモデルの比較分析は、行政でのAI選定における客観的な評価指標の参考となるため、PMO/PjMO担当者による同様の調査手法の検討と、AI選定プロセスの改善への活用をご提案いたします。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.toremaga.com",
+          "url": "https://news.toremaga.com/computer/ai/4424985.html"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "Gemini Enterpriseのプラン変更とAIモデルの提供開始",
+      "summary": "Gemini Enterpriseのプランが変更され、2026年12月22日には「Gemini Helium」が提供開始されます。これにより、利用可能なAIモデル数がさらに増加します。",
+      "relevance": "AIプラットフォームにおけるモデル拡充の動向は、将来的なシステム拡張性や機能性の観点から重要であるため、PMO/PjMO担当者による技術ロードマップへの反映をご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "cloud-ace.jp",
+          "url": "https://cloud-ace.jp/column/detail578/"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "AWSのサービス拡大・連携と脆弱性対応、およびクラウド学習リソース",
+      "summary": "AWSはSTマイクロエレクトロニクスとの協力を拡大し、AWS Network Firewallはエージェンティック攻撃フレームワークの検出に対応しました。一方で、一部サービスの廃止予定も発表されています。また、AWSとGoogle Cloudを学ぶ入門書も発売されました。",
+      "relevance": "AWSのサービス展開やセキュリティ機能の更新は、政府システムで利用されるインフラに影響を与える可能性があるため、PMO/PjMO担当者による最新情報の把握と、システム構成への影響評価をご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=000001588.000001337&g=prt"
+        },
+        {
+          "name": "codezine.jp",
+          "url": "https://codezine.jp/news/detail/30774"
+        },
+        {
+          "name": "codezine.jp",
+          "url": "https://codezine.jp/news/detail/30776"
+        },
+        {
+          "name": "news.mynavi.jp",
+          "url": "https://news.mynavi.jp/techplus/article/20261222-5584989/"
+        },
+        {
+          "name": "codezine.jp",
+          "url": "https://codezine.jp/news/detail/30553"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "自治体向けAI活用プラットフォームにおける複数AIモデルの提供拡充",
+      "summary": "自治体向けAIプラットフォーム「自治体AI zevo」において、Gemini Enterpriseに加えて「Gemini Helium」の提供が開始され、ChatGPT、Claude、Geminiの複数生成AIシリーズが利用可能になりました。また、東京都と中小企業振興公社は「緊急強化BCP実践促進助成金」の募集を開始し、AI企業との連携による自治体AXについて議論されています。",
+      "relevance": "自治体でのAI活用事例は、他省庁や関連組織での横展開の参考となるため、PMO/PjMO担当者による先進事例の収集と、自組織でのAI活用可能性の検討をご提案いたします。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "iza.ne.jp",
+          "url": "https://www.iza.ne.jp/pressrelease/prtimes/XNSX2UUSTFIUNG6VBZV4XDIPGE/"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-23-158873-32/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20165062?news_ref=watch_60_nw20139231"
+        },
+        {
+          "name": "internet.watch.impress.co.jp",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2166850.html"
+        },
+        {
+          "name": "miyazaki.keizai.biz",
+          "url": "https://miyazaki.keizai.biz/release/708051/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "会議のリアルタイム解析による業務改善提案",
+      "summary": "レブコムは、対面・Web会議をAIでリアルタイム解析し、顧客の声（VoC）の抽出や営業活動の改善提案を行うサービスを提供開始しました。",
+      "relevance": "AIによる会議解析は、職員の働き方改革や業務効率化に資する可能性があるため、PMO/PjMO担当者による自組織での適用可能性の検討と、関連ツールの調査をご提案いたします。",
+      "category": "働き方/業務改革",
+      "sources": [
+        {
+          "name": "dempa-times.co.jp",
+          "url": "https://www.dempa-times.co.jp/telecommunications/63838/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AIガバナンスの重要性と課題、およびAIエージェント導入における検討事項",
+      "summary": "AIガバナンスは、AIの安全な活用と高度化するサイバー脅威への対応に不可欠であり、AIエージェントの誤動作検出の困難さや、プロンプト依存の統制の限界が指摘されています。AI倫理、AIガバナンス、AIエージェントの誤動作検出、ルール回避、ソブリンAIなどが論点となっています。",
+      "relevance": "AIガバナンスは、AI導入・運用におけるリスク管理の要となるため、PMO/PjMO担当者による現行のガバナンス体制の評価と、AI導入計画におけるガバナンス設計のご検討をお願いいたします。",
+      "category": "AIガバナンス",
+      "sources": [
+        {
+          "name": "business.nikkei.com",
+          "url": "https://business.nikkei.com/atcl/NBD/19/00108/00412/"
+        },
+        {
+          "name": "dot.asahi.com",
+          "url": "https://dot.asahi.com/articles/-/300947?page=1"
+        },
+        {
+          "name": "plus-web3.com",
+          "url": "https://plus-web3.com/media/latestnews_1000_11828/"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/anthropic-ai-agent-misbehavior-hard-to-detect/"
+        },
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/analyst-ratings/article-93CH-1798045"
+        },
+        {
+          "name": "edu.watch.impress.co.jp",
+          "url": "https://edu.watch.impress.co.jp/docs/knowledge/kodomoit-booklab/2167227.html"
+        },
+        {
+          "name": "news.mynavi.jp",
+          "url": "https://news.mynavi.jp/techplus/article/20261223-5590112/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/67fd0e14-0e53-41d3-b96c-4892f7261cce"
+        },
+        {
+          "name": "business.nikkei.com",
+          "url": "https://business.nikkei.com/atcl/gen/19/00087/122100598/"
+        },
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html"
+        },
+        {
+          "name": "okinawatimes.co.jp",
+          "url": "https://www.okinawatimes.co.jp/articles/-/1994920"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18171509/?block=categories&ref=index&tabKey=U%3A9985"
+        },
+        {
+          "name": "atled.jp",
+          "url": "https://www.atled.jp/wfl/detail/w335/"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/aaf7a82c357cbb5e19265aaee346b91f563337b5"
+        },
+        {
+          "name": "mainichi.jp",
+          "url": "https://mainichi.jp/articles/20261223/pr2/00m/020/736000c"
+        },
+        {
+          "name": "keieihoyukai.jp",
+          "url": "https://www.keieihoyukai.jp/eyesight/details/75"
+        }
+      ],
+      "score": 8
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "グローブライド株式会社：Working Backwards と Kiro で 2 日間で形にした釣り人向けアプリ「魚pay」",
+          "url": "https://aws.amazon.com/jp/blogs/news/globeride-uopay-uo-tech-devcraft-working-backwards-kiro/",
+          "pub_date": "2026-12-23T11:32:03.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "株式会社フーディソン様の AI BPR 事例：生鮮流通の属人業務を現場から変え、全社の業務改善に広げる",
+          "url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-foodison/",
+          "pub_date": "2026-12-23T08:24:46.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "re:Invent 2026 に向けた AWS Transform continuous modernization の新機能",
+          "url": "https://aws.amazon.com/jp/blogs/news/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/",
+          "pub_date": "2026-12-23T07:13:34.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "ミライト・ワンの AI 駆動開発人材育成プロジェクト「AI トップガン」、100 名が Kiro で 5 か月間チーム開発に取り組んだ記録",
+          "url": "https://aws.amazon.com/jp/blogs/news/mirait-one-kiro-case-study/",
+          "pub_date": "2026-12-23T06:02:37.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "NHI と AWS Ops Agent の Networking specialist でネットワークフォレンジックを自動化する",
+          "url": "https://aws.amazon.com/jp/blogs/news/automate-network-forensics-with-nhi-and-aws-ops-agent-networking-specialist/",
+          "pub_date": "2026-12-23T04:54:28.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "December 23, 2026",
+          "url": "https://docs.cloud.google.com/release-notes#December_23_2026",
+          "pub_date": "2026-12-23T08:00:00.000Z",
+          "source": "Google Cloud リリースノート"
+        },
+        {
+          "title": "NINE、Google Maps Platform を活用して Blueline Taxis の平均迎車時間を最大 50% 短縮",
+          "url": "https://cloud.google.com/blog/ja/products/maps-platform/nine-helps-blueline-taxis-cut-average-pickup-times-by-up-to-50-percent-with-google-maps-platform/",
+          "pub_date": "2026-12-23T01:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "国内 12 の大学・研究機関の事例を公開！ 教育・研究・校務での AI・データ活用",
+          "url": "https://cloud.google.com/blog/ja/topics/public-sector/case-studies-from-12-university-research-institutions-in-japan/",
+          "pub_date": "2026-12-23T00:10:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "キリンホールディングス: BigQuery と Looker で営業現場のデータ活用を変革。商談中の疑問に「その場で答える」分析環境を実現",
+          "url": "https://cloud.google.com/blog/ja/topics/customers/kirin-transforms-data-utilization-in-sales-with-bigquery-and-looker/",
+          "pub_date": "2026-12-23T00:00:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "Snap が 同じ GPU 構成の GKE 上で強化学習を 2.7 倍高速化した方法",
+          "url": "https://cloud.google.com/blog/ja/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+          "pub_date": "2026-12-22T16:30:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "さくらのクラウド",
+      "items": [
+        {
+          "title": "さくらインターネットは創業30周年を迎えました",
+          "url": "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/12/23/1968226628/",
+          "pub_date": "2026-12-23T02:00:39.000Z",
+          "source": "さくらインターネット ニュース"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-23T20:23:42.826Z"
+}
