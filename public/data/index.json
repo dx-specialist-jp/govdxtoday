@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-25",
+      "summary_short": "ガバメントクラウドとガバメントAI 源内で、AIの外側に引く…など2件",
+      "article_count": 13,
+      "has_security_alert": true
+    },
+    {
       "date": "2026-12-24",
       "summary_short": "Weekly Report: JPRSがサーバー証明書の失効…など2件",
       "article_count": 11,
@@ -531,12 +537,6 @@
     {
       "date": "2026-09-26",
       "summary_short": "AIの政府サイトへの不正アクセス事案とAIガバナンス・安…など10件",
-      "article_count": 10,
-      "has_security_alert": true
-    },
-    {
-      "date": "2026-09-25",
-      "summary_short": "各省庁におけるAI活用実証とAI人材育成・組織体制構築…など10件",
       "article_count": 10,
       "has_security_alert": true
     }

@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-25",
+  "date_ja": "2026年12月25日（金）",
+  "news_summary": [
+    "ガバメントクラウド・ガバメントAIの論理的境界6つが発表され、AI導入時のセキュリティ等確認が推奨されました。",
+    "マイナンバーカード属性証明がブラウザで利用可能となり、DC API対応実装・活用事例・申請手順の把握が重要です。",
+    "サイバー攻撃依頼が3000%増加、AI攻撃対応の新WAF発表など、セキュリティ対策の高度化が求められています。",
+    "政府は2027年1月より国会答弁作成支援にAIを本格提供、更問提案や過去答弁との矛盾チェック機能も搭載します。",
+    "日本政府は「GENNAI（源内）」を展開し、2026年度中に約18万人の政府職員が生成AIを利用する見込みです。",
+    "OpenAI CEOがAIの人間超えに言及し、連邦政府の注意と規制の必要性を提言し、AIの超知能化の可能性を示唆しました。"
+  ],
+  "security_alerts": [
+    {
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Movable Typeにおける複数の脆弱性",
+      "url": "https://jvn.jp/jp/JVN87281170/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性",
+      "url": "https://jvn.jp/jp/JVN57662308/",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": {
+    "section_name": "行政AI最前線",
+    "title": "ガバメントクラウドとガバメントAI 源内で、AIの外側に引く6つの論理的境界",
+    "summary": "ガバメントクラウドとガバメントAI 源内でAIの外側に引く6つの論理的境界について発表されました。\n\n▶ デジタル庁noteの該当記事（「ガバメントクラウドとガバメントAI 源内で、AIの外側に引く6つの論理的境界」）の概要を把握してください。\n▶ AI導入・活用プロジェクトにおいては、本発表内容を参考に、セキュリティ境界やガバメントAIの原則との整合性を確認してください。\n▶ 関連する技術選定や設計方針について、必要に応じて関係部署（例：情報システム部門、セキュリティ担当部署）と協議してください。",
+    "source_name": "デジタル庁 note",
+    "source_url": "https://digital-gov.note.jp/n/nc3308cbf2d28",
+    "pub_date": "2026-12-24"
+  },
+  "sub_articles": [
+    {
+      "section_name": "行政AI最前線",
+      "title": "マイナンバーカードの属性証明がブラウザで使える：DC API対応の実装・活用事例・申請手順",
+      "summary": "マイナンバーカードの属性証明がブラウザで使えるようになり、DC API対応が進んでいます。\n\n▶ デジタル庁noteの該当記事（「マイナンバーカードの属性証明がブラウザで使える：DC API対応の実装・活用事例・申請手順」）を確認してください。\n▶ 属性証明機能の利用を検討するプロジェクトでは、API仕様や申請手順、活用事例を把握し、導入可能性を評価してください。\n▶ 関係部署（例：マイナンバー制度担当部署、情報システム部門）と連携し、技術的な実現性や運用体制について確認・検討してください。",
+      "source_name": "デジタル庁 note",
+      "source_url": "https://digital-gov.note.jp/n/nb7a1cd236c58",
+      "pub_date": "2026-12-24"
+    }
+  ],
+  "news_topics": [
+    {
+      "title": "Cloudflare、サイバー攻撃対応依頼が3000%増、AI攻撃に備える新WAFも発表",
+      "summary": "Cloudflareは、サイバー攻撃対応依頼が3000%増加したと報告。AI攻撃に備える新たなWebアプリケーションファイアウォール（WAF）を発表した。",
+      "relevance": "サイバー攻撃の高度化・増加傾向を踏まえ、PMO/PjMOの皆様は、組織のセキュリティ対策強化やインシデント対応体制の整備についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/cloudflare-ai-incident-surge/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "AIが雇用・社会に与える影響（「ファイナンス寄稿」）",
+      "summary": "AIが雇用・社会に与える影響に関する寄稿が示されました。\n\n▶ 財務省の発表内容を確認し、AIの社会・経済への影響に関する動向として留意してください。\n▶ （関連プロジェクトがない場合）PMO/PjMO業務への直接的な影響はないため、参考情報としてください。",
+      "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+      "category": "行政DX",
+      "sources": [
+        {
+          "name": "財務省 新着情報",
+          "url": "https://www.mof.go.jp/insideLink/20261223154513.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "title": "OpenAI CEO、AIが人間より賢くなる可能性に言及し規制の必要性を提言",
+      "summary": "OpenAIのサム・アルトマンCEOは、AIモデルが一部で人間を超える知能を持つようになり、連邦政府の注意が必要だと主張。超知能が現実となる可能性に言及した。",
+      "relevance": "AIの進化速度とそれに伴う潜在的なリスクについて、PMO/PjMOの皆様は動向を注視し、組織内でのAI活用方針策定にご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "article.auone.jp",
+          "url": "https://article.auone.jp/62f51c77-60b7-4a29-a2e4-123c8532c6fc"
+        },
+        {
+          "name": "hashout.jp",
+          "url": "https://hashout.jp/ai/16835/"
+        }
+      ],
+      "score": 10
+    },
+    {
+      "title": "政府職員の国会答弁作成支援にAI活用、2027年1月から本格提供へ",
+      "summary": "政府は2027年1月より、国会答弁作成をAIで支援するシステムを本格提供。更問提案や過去答弁との矛盾チェック機能も備える。",
+      "relevance": "AIによる行政事務効率化の具体例として、PMO/PjMOの皆様は、自組織でのAI活用可能性や導入効果についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "plus-web3.com",
+          "url": "https://plus-web3.com/media/latestnews_1000_11940/"
+        }
+      ],
+      "score": 10
+    },
+    {
+      "title": "韓国で公共機関の地方移転計画に反発、韓国銀行職員らが抗議デモ",
+      "summary": "韓国では、政府の公共機関地方移転計画に対し、韓国銀行職員らが抗議デモを実施。業務効率化を図るガバメントAI「源内」ワークショップ開催との関連は不明。",
+      "relevance": "行政DX推進における組織再編やそれに伴う職員の反応について、PMO/PjMOの皆様は、他国の事例としてご参考にご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/f4662234adbeb85a144f2ea437c45552ac1f0560"
+        },
+        {
+          "name": "news.ntv.co.jp",
+          "url": "https://news.ntv.co.jp/category/international/5b1ce11d31214e18ab6407134f5bfec5"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "日本のソブリンAIインフラ市場、国内AI計算基盤・データ主権に注目",
+      "summary": "政府は「GENNAI（源内）」を展開し、2026年度中に約18万人の政府職員が生成AIを利用する見込み。政府向けAIエコシステムの構築を進めている。",
+      "relevance": "政府によるAIインフラ整備の動向と、それに伴う職員のAI利用拡大について、PMO/PjMOの皆様は、自組織のAI活用計画策定の参考にご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/release/31235929/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "AWS Redshift、メタデータ自動発行機能を発表、AIエージェントがテーブルを検索・クエリ可能に",
+      "summary": "AWSは、データウェアハウス「Amazon Redshift」のメタデータ自動検出機能を発表。AIエージェントがテーブルを検索し、クエリを実行できるようになる。",
+      "relevance": "AIを活用したデータ管理・分析機能の進化について、PMO/PjMOの皆様は、データ活用基盤の高度化や業務効率化の可能性についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189631"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "人事評価相談で「生成AI」に言及する企業が約6社に1社、Claude利用企業は4社に1社",
+      "summary": "人事評価に関する相談で、約6社に1社が生成AIに言及。AIに触れた企業のうち4社に1社は「Claude」を名指ししていた。",
+      "relevance": "企業における人事評価へのAI活用動向について、PMO/PjMOの皆様は、行政分野での人事評価業務への応用可能性についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "jiji.com",
+          "url": "https://www.jiji.com/jc/article?k=000000149.000080381&g=prt"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Microsoft Azureで大規模障害、自社セキュリティスキャンが原因で26サービスに影響",
+      "summary": "Microsoft Azureで大規模障害が発生し、26サービスに影響が出た。原因は自社のセキュリティスキャンによるものと発表されている。",
+      "relevance": "クラウドサービスの障害事例から、PMO/PjMOの皆様は、代替システムやBCP（事業継続計画）の策定・見直しについてご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/microsoft-azure-security-scan-storage-outage-20261214/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "「5億円かけた政府AI」は期待外れ、行政DXを阻む“あいまいすぎる法律”",
+      "summary": "5億円をかけた政府AIが期待外れに終わった背景には、法制度のデジタル化がもたらす可能性を示しながらも、あいまいな法律が行政DXを阻んでいる。",
+      "relevance": "行政DX推進における法制度の課題とAI活用の可能性について、PMO/PjMOの皆様は、法改正やガイドライン策定の重要性についてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/24/news004_5.html"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "生成AIのリスク評価・AIガバナンス体制構築支援サービスの提供開始",
+      "summary": "生成AIの安全な導入・定着を支援するサービスが提供開始。AIガバナンス体制づくりから業務活用までをサポートする。",
+      "relevance": "PMO/PjMOの皆様は、組織における生成AIの安全かつ効果的な活用に向け、AIガバナンス体制構築の必要性についてご検討ください。",
+      "category": "AIガバナンス",
+      "sources": [
+        {
+          "name": "hipro-job.jp",
+          "url": "https://hipro-job.jp/pro/service/direct/issue/detail/23905/"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-24-172359-7/"
+        },
+        {
+          "name": "remogu.jp",
+          "url": "https://remogu.jp/job/1835266825664/"
+        }
+      ],
+      "score": 10
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "【寄稿】展示会まで約 2 か月、PM が頼ったのは「伴走」だった：AWS の実案件の経験が浅い 2 名と Kiro で PoC を仕上げるまで",
+          "url": "https://aws.amazon.com/jp/blogs/news/ntt-technocross-kiro-poc-in-two-months/",
+          "pub_date": "2026-12-24T03:27:43.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
+          "url": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+          "pub_date": "2026-12-24T02:22:25.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "CloudHSM から AWS KMS へ非対称キーを移行する方法",
+          "url": "https://aws.amazon.com/jp/blogs/news/how-to-migrate-asymmetric-keys-from-cloudhsm-to-aws-kms/",
+          "pub_date": "2026-12-23T23:21:03.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AI が生成する数学の証明を自動推論で検証してハルシネーションを防止",
+          "url": "https://aws.amazon.com/jp/blogs/news/mathematical-proof-powered-by-ai-and-no-hallucinations/",
+          "pub_date": "2026-12-23T23:02:04.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "【開催終了】AWS セキュリティハンズオン連続開催のご案内",
+          "url": "https://aws.amazon.com/jp/blogs/news/aws-security-handson-series/",
+          "pub_date": "2026-12-23T22:00:47.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "VirusTotal と Wiz でエージェント サプライ チェーンを保護",
+          "url": "https://cloud.google.com/blog/ja/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/",
+          "pub_date": "2026-12-24T00:30:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "Bigtable トラフィックを深掘り: レイテンシのトラブルシューティングとクエリの最適化",
+          "url": "https://cloud.google.com/blog/ja/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
+          "pub_date": "2026-12-24T00:10:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        },
+        {
+          "title": "メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的な組織と業務の AI-Native 化を加速",
+          "url": "https://cloud.google.com/blog/ja/topics/customers/mercari-utilizes-google-clouds-ai-development-and-operations-platform-and-tpus/",
+          "pub_date": "2026-12-23T15:30:00.000Z",
+          "source": "Google Cloud 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "さくらのクラウド",
+      "items": [
+        {
+          "title": "[障害] さくらのクラウドニュース、さくマガ、導入事例",
+          "url": "http://support.sakura.ad.jp/mainte/mainteentry.php?id=40286",
+          "pub_date": "2026-12-24T11:52:26.000Z",
+          "source": "さくらインターネット メンテナンス情報"
+        },
+        {
+          "title": "【さくらのレンタルサーバ】クイックインストール機能における「EC-CUBE」および「Concrete CMS」提供終了のお知らせ",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/24/1968226582/",
+          "pub_date": "2026-12-24T06:00:23.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "【さくらのレンタルサーバ】「ウェブメール」機能 旧バージョン提供終了のお知らせ",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/24/1968226590/",
+          "pub_date": "2026-12-24T05:00:46.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「道新BIZ データセンター選定の新基準～ワット・ビット連携で実現する北海道データセンター活用～」にて弊社代表 田中が登壇します",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/24/1968226671/",
+          "pub_date": "2026-12-24T02:30:04.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「福証IPOセミナー in 沖縄」にて弊社代表 田中が登壇します",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/24/1968226668/",
+          "pub_date": "2026-12-24T01:00:53.000Z",
+          "source": "さくらインターネット ニュース"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-24T20:26:14.621Z"
+}
