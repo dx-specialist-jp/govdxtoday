@@ -2,6 +2,36 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "積水化学工業、約80のAWSアカウントでリスク是正のため国産CNAPP「Cloudbase」を導入",
+        "summary": "積水化学工業が、約80のAWSアカウントにおけるリスク是正のため、国産クラウドセキュリティプラットフォーム（CNAPP）「Cloudbase」を導入した。",
+        "source": "enterprisezine.jp",
+        "url": "https://enterprisezine.jp/news/detail/25875",
+        "relevance": "AWSアカウント管理におけるセキュリティプラットフォーム導入事例を踏まえ、政府システムにおけるクラウドセキュリティ対策とリスク管理についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "法人向け集計サービス「アタボー5 on Azure」でIIS脆弱性を突いた不正アクセス発生",
+        "summary": "日本ラッドの法人向けクラウド集計サービス「アタボー5 on Azure」において、IISの脆弱性を突いた不正アクセスとランサムウェア侵入が発生した。",
+        "source": "s.netsecurity.ne.jp",
+        "url": "https://s.netsecurity.ne.jp/article/2026/12/25/57169.html",
+        "relevance": "Azure環境におけるIISの脆弱性を突いた不正アクセス事例を踏まえ、政府システムにおけるセキュリティ対策と脆弱性管理についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "政府の緊急対策で「コード脆弱性」が経営課題に、AI攻撃の偵察と対策も",
+        "summary": "政府はサイバーセキュリティ緊急対策パッケージを決定し、コード脆弱性が経営課題として浮上。AI攻撃の偵察と対策の必要性が指摘されている。",
+        "source": "innovatopia.jp",
+        "url": "https://innovatopia.jp/ai/ai-news/124026/",
+        "relevance": "コード脆弱性への対応とAIを活用したサイバー攻撃の動向を踏まえ、プロジェクトにおけるセキュリティリスク管理体制の強化についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
         "title": "Cloudflare、サイバー攻撃対応依頼が3000%増、AI攻撃に備える新WAFも発表",
@@ -4721,6 +4751,33 @@
     ],
     "行政DX": [
       {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "令和8年度財務省所管一般会計補正予算（第2号）概算が決まりました",
+        "summary": "令和8年度補正予算（第2号）概算決定\n\n▶ 予算執行計画への影響を考慮し、概算内容を確認",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2026/hosei2_20261225.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "令和９年度財務省所管予算概算が決まりました",
+        "summary": "令和9年度財務省所管予算概算決定\n\n▶ 予算執行計画への影響を考慮し、概算内容を確認",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "財務局 LANにおける不審なアクセスに関する調査の実施について",
+        "summary": "財務局LANで不審なアクセス、調査実施\n\n▶ 財務局のネットワークセキュリティインシデント調査状況を確認",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/insideLink/20261225.html",
+        "type": "government"
+      },
+      {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
         "title": "AIが雇用・社会に与える影響（「ファイナンス寄稿」）",
@@ -5378,6 +5435,36 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "消費者庁、AI・アバター等7種の悪質手口を「早期警戒情報」で初公表",
+        "summary": "消費者庁が、AIやアバターなどを悪用した7種の悪質手口について、初の「早期警戒情報」として公表した。",
+        "source": "tsuhannews.jp",
+        "url": "https://www.tsuhannews.jp/news/detail/76233",
+        "relevance": "AI技術の悪用事例を踏まえ、消費者保護や情報リテラシー向上に関するプロジェクトにおけるリスク評価についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "生成AIプラットフォーム「Lightblue」が法人向けにClaude最新モデルを提供開始",
+        "summary": "生成AIプラットフォーム「Lightblue」が、法人・自治体向けにAnthropicの最新モデル「Claude Opus」および「Claude Sonnet」の提供を開始した。",
+        "source": "ai.watch.impress.co.jp",
+        "url": "https://ai.watch.impress.co.jp/docs/news/2168004.html",
+        "relevance": "企業・自治体での生成AI活用支援の動向を踏まえ、最新AIモデルの導入とそれに関わるプロジェクト管理についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "政府職員向けAIエージェント利用、対話型チャットを初めて上回る",
+        "summary": "デジタル庁が政府職員向け生成AI環境「ガバメントAI 源内」でのAIエージェント機能の利用状況を公表。AIエージェントの実行回数が対話型チャットを初めて上回った。",
+        "source": "techno-edge.net",
+        "url": "https://www.techno-edge.net/article/2026/12/25/6169.html",
+        "relevance": "AIエージェントの活用状況を踏まえ、政府内でのAI活用推進の方向性や、それに伴うガバナンス体制の整備についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
@@ -12141,6 +12228,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "Google Cloud、エアギャップ環境向けソリューションとAWS re:InventでのAI基盤再設計",
+        "summary": "富士通とGoogle Cloudはエアギャップ環境向けソリューションを提供。AWS re:Inventでは、エージェント時代のAI基盤再設計が議論された。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=000000656.000093942&g=prt",
+        "relevance": "クラウドベンダーの動向とAI基盤の再設計に関する議論を踏まえ、政府システムにおけるクラウド利用戦略とAI基盤の構築についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
         "title": "Microsoft Azureで大規模障害、自社セキュリティスキャンが原因で26サービスに影響",
@@ -15505,6 +15602,16 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "デジタル庁、27年度予算案で自治体システム標準化後の運用最適化支援に420億円",
+        "summary": "デジタル庁は2027年度予算案に、自治体システム標準化後の運用最適化を支援する事業費として420億円を計上した。",
+        "source": "active.nikkeibp.co.jp",
+        "url": "https://active.nikkeibp.co.jp/atcl/act/19/00012/122501804/?i_cid=nbpnxta_sied_newarticles",
+        "relevance": "自治体システムの標準化と運用最適化支援に関する予算措置を踏まえ、中央省庁におけるシステム共通化や効率化の推進についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-24",
         "date_ja": "2026年12月24日（木）",
         "title": "自治体向けAI活用プラットフォームにおける複数AIモデルの提供拡充",
@@ -16796,6 +16903,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "Strands Box の紹介: Dogwood を活用した AI エージェント向けサンドボックス",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "Kiro と Amazon Bedrock AgentCore で Amazon Aurora DSQL へのデータベース移行を加速する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/accelerate-database-migration-to-amazon-aurora-dsql-with-kiro-and-amazon-bedrock-agentcore/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "【開催報告】Neuron Community – 2026 Vol.2",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/neuron-community-2026-vol-2/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "すべての人の AI 活用を推進する「AI for Everyone ワークショップ」を開催しました",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/ai-for-everyone-workshop-2026-09/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "【LEAP by AWS ジャパン】2026年12月24日時点「AWS 地域創生サポーター」認定企業の一覧",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/leap-supporters/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
@@ -22928,6 +23080,33 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "AI の試験運用が初期段階で停滞する理由と、スムーズに推進するためのポイント",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "コロプラ: 全社 AI エージェント基盤を Google Cloud で構築し、A2A でつなぐハブ エージェント「William」で部署間の横断活用を実現",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/colopl-builds-company-wide-ai-agent-platform-on-google-cloud/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "ダイニー: BigQuery と Gemini を駆使した独自アーキテクチャで、「ダイニーAI」の精度と利便性を向上",
+        "summary": "",
+        "source": "Google Cloud 公式ブログ",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/dinii-enhances-the-accuracy-and-usability-of-diny-ai-with-bigquery-and-gemini/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
         "title": "メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的な組織と業務の AI-Native 化を加速",
@@ -27505,6 +27684,15 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "創業30周年記念グッズ販売開始およびECストア開設のお知らせ",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/25/1968226680/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
         "title": "「福証IPOセミナー in 沖縄」にて弊社代表 田中が登壇します",
@@ -29316,6 +29504,16 @@
     ],
     "AIガバナンス": [
       {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "AIガバナンスの形骸化を防ぎ、活用推進と両立させるための取り組み",
+        "summary": "AIガバナンスの形骸化を防ぎ、組織への定着と活用推進を両立させるための原因分析と具体的なアプローチが議論されている。",
+        "source": "japan.zdnet.com",
+        "url": "https://japan.zdnet.com/event_info/30015345/",
+        "relevance": "AIガバナンスの推進と実効性確保に向けた課題を踏まえ、プロジェクトにおけるAI活用ポリシーの策定と運用についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
         "title": "生成AIのリスク評価・AIガバナンス体制構築支援サービスの提供開始",
@@ -30354,6 +30552,16 @@
     ],
     "調達/契約": [
       {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "AWS Marketplaceを活用したソリューション提供と、パートナーによる技術支援",
+        "summary": "富士ソフトとSTCLabはAWS Marketplaceを活用した販売代理店契約を締結。クラスメソッドは、突発的なアクセス集中からWebサービスを支援する。",
+        "source": "news.infoseek.co.jp",
+        "url": "https://news.infoseek.co.jp/article/prtimes_000000265_000061382/",
+        "relevance": "AWS Marketplaceの活用事例と、パートナーによる技術支援の動向を踏まえ、政府調達におけるクラウドサービス利用と契約形態についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-11-16",
         "date_ja": "2026年11月16日（月）",
         "title": "中国財務省、カナダで人民元建てグリーン国債を発行",
@@ -30789,6 +30997,33 @@
       }
     ],
     "財務省": [
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "令和8年度財務省所管一般会計補正予算（第2号）概算が決まりました",
+        "summary": "令和8年度補正予算（第2号）概算決定\n\n▶ 予算執行計画への影響を考慮し、概算内容を確認",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2026/hosei2_20261225.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "令和９年度財務省所管予算概算が決まりました",
+        "summary": "令和9年度財務省所管予算概算決定\n\n▶ 予算執行計画への影響を考慮し、概算内容を確認",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html",
+        "type": "government"
+      },
+      {
+        "date": "2026-12-26",
+        "date_ja": "2026年12月26日（土）",
+        "title": "財務局 LANにおける不審なアクセスに関する調査の実施について",
+        "summary": "財務局LANで不審なアクセス、調査実施\n\n▶ 財務局のネットワークセキュリティインシデント調査状況を確認",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/insideLink/20261225.html",
+        "type": "government"
+      },
       {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
@@ -31322,26 +31557,26 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 237,
+    "セキュリティ": 240,
     "その他": 198,
     "行政AI": 46,
-    "行政DX": 70,
-    "AI活用": 676,
-    "クラウド/インフラ": 191,
+    "行政DX": 73,
+    "AI活用": 679,
+    "クラウド/インフラ": 192,
     "制度/ガイドライン": 145,
-    "自治体DX事例": 129,
-    "AWS最新情報": 681,
-    "Google Cloud最新情報": 447,
+    "自治体DX事例": 130,
+    "AWS最新情報": 686,
+    "Google Cloud最新情報": 450,
     "働き方/業務改革": 55,
-    "さくらのクラウド最新情報": 201,
-    "AIガバナンス": 60,
+    "さくらのクラウド最新情報": 202,
+    "AIガバナンス": 61,
     "ガバメントクラウド": 10,
     "調達・契約": 30,
     "デジタル庁": 3,
-    "調達/契約": 14,
+    "調達/契約": 15,
     "プロジェクト管理": 28,
     "行政DX事例": 1,
-    "財務省": 56
+    "財務省": 59
   },
-  "updated_at": "2026-12-24T20:26:14.635Z"
+  "updated_at": "2026-12-25T20:22:15.105Z"
 }
