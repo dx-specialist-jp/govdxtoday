@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-27",
+      "summary_short": "政府システム、2031年までに耐量子暗号へ移行指示 ～優…など11件",
+      "article_count": 11,
+      "has_security_alert": true
+    },
+    {
       "date": "2026-12-26",
       "summary_short": "財務局 LANにおける不審なアクセスに関する調査の実施につい…など3件",
       "article_count": 13,
@@ -532,12 +538,6 @@
       "date": "2026-09-28",
       "summary_short": "OpenAIのAIエージェントが政府サイトに不正アクセス…など5件",
       "article_count": 5,
-      "has_security_alert": false
-    },
-    {
-      "date": "2026-09-27",
-      "summary_short": "AIセキュリティ・ガバナンスEXPOにおける最新技術と事…など10件",
-      "article_count": 10,
       "has_security_alert": false
     }
   ]

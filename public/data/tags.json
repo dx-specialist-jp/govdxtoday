@@ -2,6 +2,36 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "政府システムへの相次ぐ不正アクセス、首相が法改正検討を指示",
+        "summary": "デジタル庁や国土交通省のシステムへの不正アクセスが相次ぐ中、首相はサイバーセキュリティ戦略本部で関係大臣に法改正の検討を指示しました。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189719",
+        "relevance": "PMO/PjMO担当者は、政府システムにおける不正アクセス対策の強化と、関連法規の動向についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "北朝鮮ハッカー、生成AI活用で約640億円相当の暗号資産窃取 ～米当局、AIによるテロ計画立案テストも実施～",
+        "summary": "北朝鮮ハッカー組織がChatGPT等の生成AIを利用し、約640億円相当の暗号資産を窃取したと報じられています。一方、米当局はAIによるテロ計画立案の可能性についてテストを行いました。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/f488597f-ade2-4e8e-b191-869f18deb8e9",
+        "relevance": "PMO/PjMO担当者は、生成AI利用におけるセキュリティリスクと、AIの悪用防止策についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "政府システム、2031年までに耐量子暗号へ移行指示 ～優先度高いシステムから工程表策定へ～",
+        "summary": "首相は、政府情報システムにおける暗号方式を、量子コンピューターでも破られにくい方式へ切り替えるよう指示しました。2031年までの移行を目指し、優先度が高いシステムから年度内に工程表を策定します。",
+        "source": "innovatopia.jp",
+        "url": "https://innovatopia.jp/cyber-security/cyber-security-news/124146/",
+        "relevance": "PMO/PjMO担当者は、政府システムの暗号移行計画と、それに伴うシステム改修や調達への影響についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
         "title": "積水化学工業、約80のAWSアカウントでリスク是正のため国産CNAPP「Cloudbase」を導入",
@@ -4751,6 +4781,16 @@
     ],
     "行政DX": [
       {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "財務省ホームページのメンテナンスによる通信断について",
+        "summary": "財務省ホームページ、メンテナンスで一時通信断。\n\n▶ 各府省は、システムメンテナンスや障害発生時の情報発信計画を再確認し、国民・事業者への影響を最小限にするための広報体制を整備すること。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/public_relations/ohter/2026122617.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
         "title": "令和8年度財務省所管一般会計補正予算（第2号）概算が決まりました",
@@ -5435,6 +5475,46 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "AIガバナンスの重要性増す ～国際的な議論や企業・自治体の取り組み進む～",
+        "summary": "AIの進化に伴い、国際的なAIガバナンスに関する議論が活発化しています。企業や自治体においても、AIリスク管理や倫理的利用を確保するための体制構築が進められています。",
+        "source": "singaporeshimbun.com",
+        "url": "https://singaporeshimbun.com/archives/41906",
+        "relevance": "PMO/PjMO担当者は、AIガバナンス体制の構築と、AI活用におけるリスク管理についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "デジタル庁、「AI駆動開発実践ガイドブック」を公開 ～民間活用可能な指示文例も紹介～",
+        "summary": "デジタル庁が公開した「AI駆動開発実践ガイドブック」は、行政職員と受託事業者を対象としています。民間でも活用できるAI指示文例や、AI活用推進のための5つのステップが紹介されています。",
+        "source": "innovatopia.jp",
+        "url": "https://innovatopia.jp/ai/ai-news/124144/",
+        "relevance": "PMO/PjMO担当者は、AI駆動開発に関するガイドブックの内容と、自組織でのAI活用推進への応用についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "AIモデル「Claude」、性能向上と倫理的指針改訂 ～科学データ信頼性やAIエージェント連携も焦点～",
+        "summary": "AnthropicはAIモデル「Claude」の性能向上や倫理的指針「憲法」の改訂を発表しました。科学研究データへの対応や、AIエージェントとの協働指針などが焦点となっています。",
+        "source": "codezine.jp",
+        "url": "https://codezine.jp/news/detail/30803",
+        "relevance": "PMO/PjMO担当者は、AIモデルの進化と、その活用における倫理的・技術的課題についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "政府職員のAI利用、エージェント実行が対話型チャットを初上回る ～デジタル庁、Google Cloudと連携～",
+        "summary": "デジタル庁によると、政府職員のAI利用において、エージェントの実行回数が1日4万6720回に達し、対話型チャットを初めて上回りました。Google Cloudとも連携し、ネットから切り離した環境での提供を目指しています。",
+        "source": "techno-edge.net",
+        "url": "https://www.techno-edge.net/article/2026/12/25/6169.html",
+        "relevance": "PMO/PjMO担当者は、職員のAI利用状況の把握と、AIエージェント活用におけるガバナンス体制の整備についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
@@ -12228,6 +12308,26 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "Google Cloud、IoTデータ分析基盤の構築ハンズオン紹介 ～クラウド活用による段階的拡張を提案～",
+        "summary": "Google Cloudは、IoTデータ分析基盤を段階的に拡張できる4つの構成についてハンズオン形式で紹介しています。Google Workspace/Google Cloud環境利用者を対象としています。",
+        "source": "news.infoseek.co.jp",
+        "url": "https://news.infoseek.co.jp/article/prtimes_000000016_000162961/",
+        "relevance": "PMO/PjMO担当者は、データ分析基盤の構築・拡張におけるクラウド活用方法についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "富士通、Google Cloudと提携し次世代CPU搭載サーバを提供 ～国産CPU「FUJITSU-MONAKA」活用～",
+        "summary": "富士通とGoogle Cloudは、国産CPU「FUJITSU-MONAKA」を搭載したサーバを提供します。これにより、エアギャップ環境などでのAI活用やデータ分析基盤の構築を支援します。",
+        "source": "jiji.com",
+        "url": "https://www.jiji.com/jc/article?k=000000656.000093942&g=prt",
+        "relevance": "PMO/PjMO担当者は、最新のサーバ技術とクラウド連携によるインフラ基盤の強化についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
         "title": "Google Cloud、エアギャップ環境向けソリューションとAWS re:InventでのAI基盤再設計",
@@ -16903,6 +17003,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "Amazon EC2 G7 インスタンスが AWS GovCloud (米国西部) リージョンで利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "Amazon EC2 G7 インスタンスが追加のリージョンで利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "Amazon Aurora DSQL が PostgreSQL トリガーのサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "Amazon Aurora DSQL が 3 つのアクティブリージョンによるマルチリージョンクラスターピアリングのサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "AWS Control Tower AFT 1.25.0 に AWS European Sovereign Cloud のサポートとセキュリティ制御を追加",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
@@ -30704,6 +30849,16 @@
     ],
     "プロジェクト管理": [
       {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "AWS、マネジメントコンソールにクイック検索機能を追加 ～AIによる音声操作機能もプレビュー～",
+        "summary": "AWSは、Amazon ECSリソースの検索を容易にする「クイック検索」機能を提供開始しました。また、AIを活用した音声での操作機能もプレビュー公開されました。",
+        "source": "codezine.jp",
+        "url": "https://codezine.jp/news/detail/30781",
+        "relevance": "PMO/PjMO担当者は、AWSの最新機能がプロジェクト管理や運用効率に与える影響についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-05",
         "date_ja": "2026年12月5日（土）",
         "title": "政府、基金のガバナンス強化に向けた方向性を決定",
@@ -30997,6 +31152,16 @@
       }
     ],
     "財務省": [
+      {
+        "date": "2026-12-27",
+        "date_ja": "2026年12月27日（日）",
+        "title": "財務省ホームページのメンテナンスによる通信断について",
+        "summary": "財務省ホームページ、メンテナンスで一時通信断。\n\n▶ 各府省は、システムメンテナンスや障害発生時の情報発信計画を再確認し、国民・事業者への影響を最小限にするための広報体制を整備すること。",
+        "source": "財務省 新着情報",
+        "url": "https://www.mof.go.jp/public_relations/ohter/2026122617.html",
+        "relevance": "元記事の内容をご確認のうえ、所管業務への影響・対応要否のご検討をお願いします。",
+        "type": "news"
+      },
       {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
@@ -31557,15 +31722,15 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 240,
+    "セキュリティ": 243,
     "その他": 198,
     "行政AI": 46,
-    "行政DX": 73,
-    "AI活用": 679,
-    "クラウド/インフラ": 192,
+    "行政DX": 74,
+    "AI活用": 683,
+    "クラウド/インフラ": 194,
     "制度/ガイドライン": 145,
     "自治体DX事例": 130,
-    "AWS最新情報": 686,
+    "AWS最新情報": 691,
     "Google Cloud最新情報": 450,
     "働き方/業務改革": 55,
     "さくらのクラウド最新情報": 202,
@@ -31574,9 +31739,9 @@
     "調達・契約": 30,
     "デジタル庁": 3,
     "調達/契約": 15,
-    "プロジェクト管理": 28,
+    "プロジェクト管理": 29,
     "行政DX事例": 1,
-    "財務省": 59
+    "財務省": 60
   },
-  "updated_at": "2026-12-25T20:22:15.105Z"
+  "updated_at": "2026-12-26T19:15:13.383Z"
 }
