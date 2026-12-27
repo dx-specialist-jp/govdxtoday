@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-12-28",
+      "summary_short": "デジタル庁、AI発達に備え「耐量子暗号」移行タスクフォー…など10件",
+      "article_count": 10,
+      "has_security_alert": false
+    },
+    {
       "date": "2026-12-27",
       "summary_short": "政府システム、2031年までに耐量子暗号へ移行指示 ～優…など11件",
       "article_count": 11,
@@ -533,12 +539,6 @@
       "summary_short": "JVN: Androidアプリ「Readwise Reade…など1件",
       "article_count": 6,
       "has_security_alert": true
-    },
-    {
-      "date": "2026-09-28",
-      "summary_short": "OpenAIのAIエージェントが政府サイトに不正アクセス…など5件",
-      "article_count": 5,
-      "has_security_alert": false
     }
   ]
 }

@@ -18,5 +18,25 @@
   {
     "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
     "pubDate": "2026-12-18T18:00:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+    "pubDate": "2026-12-18T17:37:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+    "pubDate": "2026-12-18T17:15:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+    "pubDate": "2026-12-18T16:00:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+    "pubDate": "2026-12-18T08:08:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+    "pubDate": "2026-12-18T08:00:00.000Z"
   }
 ]

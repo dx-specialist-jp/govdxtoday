@@ -2,6 +2,26 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "北朝鮮ハッカー集団、ChatGPT・Geminiを武器化 - AI悪用攻撃への防衛策",
+        "summary": "北朝鮮政府傘下のハッカー集団が、生成AIを組織的に武器化していた実態が明らかになり、AI悪用攻撃からの防衛策が求められています。",
+        "source": "crystal-method.com",
+        "url": "https://crystal-method.com/ja/news/north-korea-hackers-chatgpt-gemini-abuse-japan-enterprise-defense/",
+        "relevance": "AIの悪用によるサイバー攻撃の脅威について、PMO/PjMOの皆様は、AI利用におけるセキュリティリスクと対策の必要性をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "デジタル庁、AI発達に備え「耐量子暗号」移行タスクフォース設置とAIプロバイダーの暗号攻撃制限強化",
+        "summary": "デジタル庁はAI発達に備え、政府情報システムやマイナンバーカードを対象に「耐量子暗号」移行タスクフォースを設置しました。一方、Google DeepMindはGeminiに暗号解読防止ガードレールを導入し、米政府機関の声明を起点に主要AIプロバイダーが段階的に対策を進めています。",
+        "source": "dempa-digital.com",
+        "url": "https://dempa-digital.com/article/735144",
+        "relevance": "耐量子暗号への移行計画とAIプロバイダーによるセキュリティ対策強化の動向について、PMO/PjMOの皆様は、担当プロジェクトにおける暗号化方式の将来的な影響をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-27",
         "date_ja": "2026年12月27日（日）",
         "title": "政府システムへの相次ぐ不正アクセス、首相が法改正検討を指示",
@@ -5475,6 +5495,66 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "日立、フィジカルAIの展望と「AIディフェンス&ガバナンス」レポート",
+        "summary": "日立はフィジカルAIの市場規模が20兆円になると見込み、AIエージェントや「AIディフェンス&ガバナンス」レポートについて言及しています。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+        "relevance": "フィジカルAIの市場展望とAIガバナンスの重要性について、PMO/PjMOの皆様は、将来的なAI導入におけるリスク管理とガバナンス体制構築の参考としてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "中国の大学、教員・学生へのAI計算能力無料提供を加速 - デジタル時代における大学の重要性",
+        "summary": "中国の大学では、清華大学などが教員・学生へのAI計算能力無料提供を加速させており、計算能力プラットフォームがデジタル時代における大学の重要な要素となっています。",
+        "source": "36kr.jp",
+        "url": "https://36kr.jp/505777/",
+        "relevance": "海外の大学におけるAI計算能力提供の動向について、PMO/PjMOの皆様は、将来的な研究開発支援やインフラ整備の参考としてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "デジタル庁、AI活用に関する無料ガイドブックを公開 - Claude Code設定例も収録",
+        "summary": "デジタル庁は、AI（人工知能）に政府のシステム開発を手伝わせるための無料ガイドブック（全96ページ）を公開しました。このガイドブックには、Claude Codeの設定例なども収録されています。",
+        "source": "hashout.jp",
+        "url": "https://hashout.jp/ai/16936/",
+        "relevance": "デジタル庁によるAI活用ガイドブックの公開について、PMO/PjMOの皆様は、政府システム開発におけるAI活用の具体的手法や参考情報としてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "Anthropic、AI行動原則「憲法」を改正し、AIの自己判断による行動の掟を厳格化",
+        "summary": "Claudeを開発するAnthropic社は、AIの行動原則を定めた「憲法」を改正し、AIの能力向上と自己判断による行動の増加に対応するため、掟をさらに厳しくしました。",
+        "source": "karapaia.com",
+        "url": "https://karapaia.com/archives/645046.html",
+        "relevance": "AI開発企業によるAIの行動原則・倫理規定の更新について、PMO/PjMOの皆様は、AI導入・開発における倫理的配慮やガバナンス体制のあり方をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "AIガバナンスと情報漏洩対策の強化 - 企業・政府機関における取り組み",
+        "summary": "企業ではAIによる社内問い合わせ窓口の一本化や、AIアプリ別のスキル・プラグイン可視化によるガバナンス強化が進んでいます。また、不正アクセスや情報漏洩対策として、次世代DLPやAIガバナンス製品群の提供も拡充されています。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+        "relevance": "AIガバナンスの整備と情報漏洩対策の進展について、PMO/PjMOの皆様は、プロジェクトにおけるAI利用時のセキュリティリスク管理体制をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "政府AI「源内」、エージェントチャット利用が対話型を上回る - ガバメントAI導入状況と横展開の可能性",
+        "summary": "政府職員向け生成AI「ガバメントAI 源内」のエージェントチャット利用が対話型を初めて上回り、職員の約半数が利用しました。機密性2情報も入力可能で、国や自治体が情報システムに使うガバメントクラウド上に構築されており、企業や自治体が参考にできる事例となっています。",
+        "source": "dxmagazine.jp",
+        "url": "https://dxmagazine.jp/news/2669ko76315-2/",
+        "relevance": "政府AI「源内」の利用状況とガバメントクラウド上での展開事例について、PMO/PjMOの皆様は、自組織におけるAI活用推進の参考としてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-27",
         "date_ja": "2026年12月27日（日）",
@@ -14250,6 +14330,26 @@
     ],
     "制度/ガイドライン": [
       {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "経済産業省、創薬投資への補助制度と「創薬・先端医療」分野への国策投資",
+        "summary": "経済産業省は、革新的な医薬品の研究開発や製造拠点への投資を最大5割補助する新制度を設けます。2026年7月閣議決定の「日本成長戦略」では「創薬・先端医療」が戦略分野に位置付けられ、官民で巨額の投資が想定されています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/27cd6093-8dab-4400-825a-c75b28de9fa0",
+        "relevance": "経済産業省による創薬分野への投資支援強化について、PMO/PjMOの皆様は、AIや半導体分野以外の政策動向と、将来的な関連プロジェクトへの影響をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "米AI規制の動向とMicrosoftによるAI安全法要望 - 政府テストの導入とオープンモデルへの影響",
+        "summary": "米国のAI規制は今後3ヶ月で決定される見込みで、オープンモデルの利用は政府と協力する公認クラウドに限定される可能性が指摘されています。MicrosoftはAI安全法を要望し、公開前の政府テストを柱とする超党派の法律成立を目指しています。",
+        "source": "exawizards.com",
+        "url": "https://exawizards.com/column/ai-trend/news-12-27-2026/",
+        "relevance": "米国のAI規制動向とAI安全法要望について、PMO/PjMOの皆様は、将来的なAI開発・利用における規制要件の可能性をご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-25",
         "date_ja": "2026年12月25日（金）",
         "title": "「5億円かけた政府AI」は期待外れ、行政DXを阻む“あいまいすぎる法律”",
@@ -17003,6 +17103,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "SageMaker AI の推論レコメンデーションでパフォーマンス目標を数値で設定可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "Amazon RDS for Db2 が Db2 12.1 へのメジャーバージョンアップグレードのサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "Amazon Connect Customer Global Resiliency が、リージョンの切り替え時にカスタマーファーストコールバックをリンク先の AWS リージョンに移行する機能を追加",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "AWS Clean Rooms が PySpark 用に最大 32 個の vCPU を備えた、より大規模なワーカータイプをサポート",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-28",
+        "date_ja": "2026年12月28日（月）",
+        "title": "AWS Lambda 永続関数が実行の一括停止に対応",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-27",
         "date_ja": "2026年12月27日（日）",
@@ -31722,15 +31867,15 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 243,
+    "セキュリティ": 245,
     "その他": 198,
     "行政AI": 46,
     "行政DX": 74,
-    "AI活用": 683,
+    "AI活用": 689,
     "クラウド/インフラ": 194,
-    "制度/ガイドライン": 145,
+    "制度/ガイドライン": 147,
     "自治体DX事例": 130,
-    "AWS最新情報": 691,
+    "AWS最新情報": 696,
     "Google Cloud最新情報": 450,
     "働き方/業務改革": 55,
     "さくらのクラウド最新情報": 202,
@@ -31743,5 +31888,5 @@
     "行政DX事例": 1,
     "財務省": 60
   },
-  "updated_at": "2026-12-26T19:15:13.383Z"
+  "updated_at": "2026-12-27T19:22:46.450Z"
 }
