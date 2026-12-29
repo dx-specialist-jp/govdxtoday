@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-29",
+  "date_ja": "2026年12月29日（火）",
+  "news_summary": [
+    "政府共通業務用IT環境で個人情報6.1万件漏えいの可能性、ファイル共有サービスへの不正アクセスが原因",
+    "政府職員向け国会答弁作成支援AIアプリ開発実証事業を2026年4月から16省庁参加で実施",
+    "デジタル庁が国産基盤モデル使用権を公募する生成AI利用環境「ガバメントAI」の申込期限は2027年1月27日",
+    "Googleは生成AI「Gemini」の暗号解読への利用制限、米政府とも協議し安全対策を導入",
+    "AWSがOpenAIモデルで稼働するAIエージェント管理基盤「Amazon Bedrock Managed Agents」をプレビュー公開",
+    "米Anthropic、米政府指令でAIモデル提供一時停止、AIサービス提供停止リスクが顕在化",
+    "富士通とGoogle Cloudが提携し2026年12月24日より日本の主権クラウド基盤構築、AI診断サービスも展開",
+    "中国、AI包括法案を初審議、階層管理と安全リスク対策を柱とするガバナンス体系を導入"
+  ],
+  "security_alerts": [
+    {
+      "title": "JVN: GROWIにおける権限チェックの欠如の脆弱性",
+      "url": "https://jvn.jp/vu/JVNVU91629745/",
+      "source": "JPCERT/CC 注意喚起"
+    },
+    {
+      "title": "JVN: Tera Termおよび同梱のプラグインにおける複数の脆弱性",
+      "url": "https://jvn.jp/jp/JVN95360045/",
+      "source": "JPCERT/CC 注意喚起"
+    }
+  ],
+  "hero_article": null,
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "政府共通業務用IT環境「ガバメントソリューションサービス」で個人情報6.1万件漏えいの可能性、ファイル共有サービスに不正アクセス",
+      "summary": "政府共通業務用IT環境のファイル共有サービスで、政府職員らの個人情報6.1万件が漏えいした可能性がある。不正アクセスが原因とみられる。",
+      "relevance": "ガバメントクラウドや政府共通システムのセキュリティインシデント発生時の対応計画について、最新の事象を踏まえご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "dempa-digital.com",
+          "url": "https://dempa-digital.com/article/735205"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/pr_article/detail/33172432/image/58571854/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "政府職員向け国会答弁作成支援AIアプリの開発実証事業が2026年4月から実施、16省庁が参加",
+      "summary": "デジタル庁は2026年4月から、政府職員が利用する国会答弁作成支援AIアプリの開発実証事業を開始した。16省庁から公募した政府職員が開発を支援する。",
+      "relevance": "生成AIを活用した業務効率化ツールの導入・活用にあたり、職員への説明・研修、利用ガイドライン策定の必要性についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "atmarkit.itmedia.co.jp",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "デジタル庁、政府職員向け生成AI利用環境「ガバメントAI」で国産基盤モデルの使用権を公募、申込期限は2027年1月27日",
+      "summary": "デジタル庁は、政府職員向けの生成AI利用環境「ガバメントAI」で利用する国産基盤モデルの使用権を公募している。申込期限は2027年1月27日。",
+      "relevance": "国産AI基盤モデルの選定・導入プロセスにおける要件定義や評価基準の検討について、ご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/c95adf81a0178d354f466c7808bb5e307fcfd10a"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "Google、生成AI「Gemini」の暗号解読への利用を制限、米政府とも協議",
+      "summary": "Googleは、セキュリティ防御の専門家や米政府と協議し、生成AI「Gemini」の暗号解読への悪用を防ぐための安全対策を最新モデルに導入した。",
+      "relevance": "AIモデルの利用における潜在的なリスク（暗号解読等）を考慮した、利用ガイドラインや禁止事項の設定についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "coinotaku.com",
+          "url": "https://coinotaku.com/news/articles/259192"
+        },
+        {
+          "name": "newsweekjapan.jp",
+          "url": "https://www.newsweekjapan.jp/articles/-/344626"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/itmedia_news/trend/itmedia_news-20261228_2000004449"
+        },
+        {
+          "name": "watch.impress.co.jp",
+          "url": "https://www.watch.impress.co.jp/docs/news/2168507.html"
+        },
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/gemini-cryptography-safeguards/"
+        },
+        {
+          "name": "gigazine.net",
+          "url": "https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/"
+        },
+        {
+          "name": "crypto-times.jp",
+          "url": "https://crypto-times.jp/news-google-gemini-cryptanalysis-limit-1228/"
+        },
+        {
+          "name": "news.livedoor.com",
+          "url": "https://news.livedoor.com/article/detail/33172656/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AWS、OpenAIモデルで動くAIエージェントの管理基盤をプレビュー公開",
+      "summary": "AWSは、OpenAIのモデルで長時間稼働するAIエージェントを運用できる「Amazon Bedrock Managed Agents for OpenAI」をプレビュー公開した。",
+      "relevance": "AIエージェントの導入・運用管理におけるAWSの最新動向を把握し、将来的な活用可能性についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189767"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "AIサービス提供停止リスク、Anthropicのモデル提供一時停止事象も",
+      "summary": "米Anthropicが米政府の指令によりAIモデル「Claude Fable 5」などの提供を一時停止した事案が発生した。AIサービスが国の判断で停止するリスクが現実のものとなった。",
+      "relevance": "外部AIサービス依存のリスクを考慮した事業継続計画や、代替手段の確保についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/itmedia_aiplus_202612292000004430/"
+        },
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "富士通とGoogle Cloudが提携、日本の主権クラウド基盤へ。AI診断サービスも展開",
+      "summary": "富士通はGoogle Cloudと提携し、2026年12月24日より日本の主権クラウド基盤構築を進める。また、KDDIアイレットはAI診断で脆弱性対策を短縮する新サービスを発表。",
+      "relevance": "クラウドサービスの選定・利用にあたり、ベンダーとの提携動向や、AIを活用したセキュリティ診断サービスの情報収集についてご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "plus-web3.com",
+          "url": "https://plus-web3.com/media/latestnews_1000_11993/"
+        },
+        {
+          "name": "plus-web3.com",
+          "url": "https://plus-web3.com/media/latestnews_1000_11979/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "中国、AI包括法案を初審議、階層管理と安全リスク対策を柱に",
+      "summary": "中国は、AIの発展、ガバナンス、国際協力を定める包括的なAI法案の草案を初審議した。階層・分類型のガバナンス体系を設ける。",
+      "relevance": "諸外国のAI規制動向、特に階層管理や安全リスク対策に関する法制度について、今後の日本への影響を考慮し情報収集を進めることをご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/101a9005-a6b5-4202-b36d-1f20581acd02"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189763"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/721abad6c711b82b27ada973674c18dde77ef930"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "BIPROGY、Microsoft Unifiedと共にAI時代のサービス企画を推進、Microsoft 365 Copilotを全社導入",
+      "summary": "BIPROGYは、Microsoft 365 Copilotを全社導入し、AIによる業務変革を推進。Microsoft Unifiedの支援のもと、サービス企画業務での活用を検証した。",
+      "relevance": "生成AIツールの全社導入におけるMicrosoft 365 Copilotの活用事例を参考に、自組織における導入可能性や業務改革の推進についてご検討ください。",
+      "category": "働き方/業務改革",
+      "sources": [
+        {
+          "name": "microsoft.com",
+          "url": "https://www.microsoft.com/ja-jp/customers/story/27844-biprogy-microsoft-copilot"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "AIガバナンス構築に向けた取り組みが進む、リスク管理や認証制度も登場",
+      "summary": "AIガバナンス構築に向け、AIの可視化・ガバナンス・セキュリティを提供するプラットフォームや、AIガバナンス認証制度「C認証」などが登場している。",
+      "relevance": "AIガバナンス構築・運用におけるリスク管理態勢や認証制度の最新動向について、情報収集や導入検討を進めることをご検討ください。",
+      "category": "AIガバナンス",
+      "sources": [
+        {
+          "name": "president.jp",
+          "url": "https://president.jp/articles/-/125035"
+        },
+        {
+          "name": "businessinsider.jp",
+          "url": "https://www.businessinsider.jp/article/2612-former-tech-workers-build-ai-startups-products-seek-customers/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/9e1c81a2-1764-4de7-9323-62ad95672bb7"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/podcast/1314ebb249ed7eff"
+        },
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/article/35257018/"
+        },
+        {
+          "name": "directscout.recruit.co.jp",
+          "url": "https://directscout.recruit.co.jp/job_descriptions/12675348"
+        },
+        {
+          "name": "circu.co.jp",
+          "url": "https://circu.co.jp/pm-pmo/project/detail/0a280370-d2a5-4f55-8fa4-eb0327ed4a03"
+        }
+      ],
+      "score": 6
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "AWS Quick for industries でエネルギー運用の意思決定をレビューする",
+          "url": "https://aws.amazon.com/jp/blogs/news/reviewing-energy-operation-decisions-with-aws-quick-for-industries/",
+          "pub_date": "2026-12-28T02:06:00.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AWS Quick for Industries で金融サービスのワークフローを加速する",
+          "url": "https://aws.amazon.com/jp/blogs/news/accelerating-financial-services-workflows-with-aws-quick-for-industries/",
+          "pub_date": "2026-12-28T02:05:00.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AWS Quick の Automotive Customer Intelligence で、メディア投資の精度を高める",
+          "url": "https://aws.amazon.com/jp/blogs/news/make-smarter-media-investments-with-automotive-customer-intelligence-in-aws-quick/",
+          "pub_date": "2026-12-28T02:04:00.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "EchoStar が AWS Quick で全従業員の AI 活用を実現した方法",
+          "url": "https://aws.amazon.com/jp/blogs/news/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/",
+          "pub_date": "2026-12-28T02:03:00.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "Q&A の回答だけでは足りなくなったら: AWS Quick でチャットエージェントに移行する",
+          "url": "https://aws.amazon.com/jp/blogs/news/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+          "pub_date": "2026-12-28T02:03:00.000Z",
+          "source": "AWS 公式ブログ"
+        }
+      ]
+    },
+    {
+      "provider": "Google Cloud",
+      "items": [
+        {
+          "title": "December 28, 2026",
+          "url": "https://docs.cloud.google.com/release-notes#December_28_2026",
+          "pub_date": "2026-12-28T08:00:00.000Z",
+          "source": "Google Cloud リリースノート"
+        }
+      ]
+    },
+    {
+      "provider": "さくらのクラウド",
+      "items": [
+        {
+          "title": "「さくらのクラウド検定アドバンスド攻略ウェビナー ～ワンランク上のインフラエンジニアへ～」を開催いたします",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/28/1968226714/",
+          "pub_date": "2026-12-28T03:00:27.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「CiliumCon EU 2026」にてさくらインターネット研究所 早坂が登壇します",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/28/1968226711/",
+          "pub_date": "2026-12-28T02:00:43.000Z",
+          "source": "さくらインターネット ニュース"
+        },
+        {
+          "title": "「JANOG59 in Fukui」にて弊社メンバーが登壇します",
+          "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/28/1968226708/",
+          "pub_date": "2026-12-28T01:00:33.000Z",
+          "source": "さくらインターネット ニュース"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-29T00:01:53.262Z"
+}

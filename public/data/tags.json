@@ -2,6 +2,16 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "政府共通業務用IT環境「ガバメントソリューションサービス」で個人情報6.1万件漏えいの可能性、ファイル共有サービスに不正アクセス",
+        "summary": "政府共通業務用IT環境のファイル共有サービスで、政府職員らの個人情報6.1万件が漏えいした可能性がある。不正アクセスが原因とみられる。",
+        "source": "dempa-digital.com",
+        "url": "https://dempa-digital.com/article/735205",
+        "relevance": "ガバメントクラウドや政府共通システムのセキュリティインシデント発生時の対応計画について、最新の事象を踏まえご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-28",
         "date_ja": "2026年12月28日（月）",
         "title": "北朝鮮ハッカー集団、ChatGPT・Geminiを武器化 - AI悪用攻撃への防衛策",
@@ -5495,6 +5505,56 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "AIサービス提供停止リスク、Anthropicのモデル提供一時停止事象も",
+        "summary": "米Anthropicが米政府の指令によりAIモデル「Claude Fable 5」などの提供を一時停止した事案が発生した。AIサービスが国の判断で停止するリスクが現実のものとなった。",
+        "source": "news.infoseek.co.jp",
+        "url": "https://news.infoseek.co.jp/article/itmedia_aiplus_202612292000004430/",
+        "relevance": "外部AIサービス依存のリスクを考慮した事業継続計画や、代替手段の確保についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "AWS、OpenAIモデルで動くAIエージェントの管理基盤をプレビュー公開",
+        "summary": "AWSは、OpenAIのモデルで長時間稼働するAIエージェントを運用できる「Amazon Bedrock Managed Agents for OpenAI」をプレビュー公開した。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189767",
+        "relevance": "AIエージェントの導入・運用管理におけるAWSの最新動向を把握し、将来的な活用可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "Google、生成AI「Gemini」の暗号解読への利用を制限、米政府とも協議",
+        "summary": "Googleは、セキュリティ防御の専門家や米政府と協議し、生成AI「Gemini」の暗号解読への悪用を防ぐための安全対策を最新モデルに導入した。",
+        "source": "coinotaku.com",
+        "url": "https://coinotaku.com/news/articles/259192",
+        "relevance": "AIモデルの利用における潜在的なリスク（暗号解読等）を考慮した、利用ガイドラインや禁止事項の設定についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "デジタル庁、政府職員向け生成AI利用環境「ガバメントAI」で国産基盤モデルの使用権を公募、申込期限は2027年1月27日",
+        "summary": "デジタル庁は、政府職員向けの生成AI利用環境「ガバメントAI」で利用する国産基盤モデルの使用権を公募している。申込期限は2027年1月27日。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/articles/c95adf81a0178d354f466c7808bb5e307fcfd10a",
+        "relevance": "国産AI基盤モデルの選定・導入プロセスにおける要件定義や評価基準の検討について、ご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "政府職員向け国会答弁作成支援AIアプリの開発実証事業が2026年4月から実施、16省庁が参加",
+        "summary": "デジタル庁は2026年4月から、政府職員が利用する国会答弁作成支援AIアプリの開発実証事業を開始した。16省庁から公募した政府職員が開発を支援する。",
+        "source": "atmarkit.itmedia.co.jp",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+        "relevance": "生成AIを活用した業務効率化ツールの導入・活用にあたり、職員への説明・研修、利用ガイドライン策定の必要性についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-28",
         "date_ja": "2026年12月28日（月）",
@@ -12388,6 +12448,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "富士通とGoogle Cloudが提携、日本の主権クラウド基盤へ。AI診断サービスも展開",
+        "summary": "富士通はGoogle Cloudと提携し、2026年12月24日より日本の主権クラウド基盤構築を進める。また、KDDIアイレットはAI診断で脆弱性対策を短縮する新サービスを発表。",
+        "source": "plus-web3.com",
+        "url": "https://plus-web3.com/media/latestnews_1000_11993/",
+        "relevance": "クラウドサービスの選定・利用にあたり、ベンダーとの提携動向や、AIを活用したセキュリティ診断サービスの情報収集についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-27",
         "date_ja": "2026年12月27日（日）",
         "title": "Google Cloud、IoTデータ分析基盤の構築ハンズオン紹介 ～クラウド活用による段階的拡張を提案～",
@@ -14329,6 +14399,16 @@
       }
     ],
     "制度/ガイドライン": [
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "中国、AI包括法案を初審議、階層管理と安全リスク対策を柱に",
+        "summary": "中国は、AIの発展、ガバナンス、国際協力を定める包括的なAI法案の草案を初審議した。階層・分類型のガバナンス体系を設ける。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/101a9005-a6b5-4202-b36d-1f20581acd02",
+        "relevance": "諸外国のAI規制動向、特に階層管理や安全リスク対策に関する法制度について、今後の日本への影響を考慮し情報収集を進めることをご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-28",
         "date_ja": "2026年12月28日（月）",
@@ -17103,6 +17183,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "Q&A の回答だけでは足りなくなったら: AWS Quick でチャットエージェントに移行する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "EchoStar が AWS Quick で全従業員の AI 活用を実現した方法",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "AWS Quick の Automotive Customer Intelligence で、メディア投資の精度を高める",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/make-smarter-media-investments-with-automotive-customer-intelligence-in-aws-quick/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "AWS Quick for Industries で金融サービスのワークフローを加速する",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/accelerating-financial-services-workflows-with-aws-quick-for-industries/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "AWS Quick for industries でエネルギー運用の意思決定をレビューする",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/reviewing-energy-operation-decisions-with-aws-quick-for-industries/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-28",
         "date_ja": "2026年12月28日（月）",
@@ -23370,6 +23495,15 @@
     ],
     "Google Cloud最新情報": [
       {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "December 28, 2026",
+        "summary": "",
+        "source": "Google Cloud リリースノート",
+        "url": "https://docs.cloud.google.com/release-notes#December_28_2026",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
         "title": "AI の試験運用が初期段階で停滞する理由と、スムーズに推進するためのポイント",
@@ -27422,6 +27556,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "BIPROGY、Microsoft Unifiedと共にAI時代のサービス企画を推進、Microsoft 365 Copilotを全社導入",
+        "summary": "BIPROGYは、Microsoft 365 Copilotを全社導入し、AIによる業務変革を推進。Microsoft Unifiedの支援のもと、サービス企画業務での活用を検証した。",
+        "source": "microsoft.com",
+        "url": "https://www.microsoft.com/ja-jp/customers/story/27844-biprogy-microsoft-copilot",
+        "relevance": "生成AIツールの全社導入におけるMicrosoft 365 Copilotの活用事例を参考に、自組織における導入可能性や業務改革の推進についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-24",
         "date_ja": "2026年12月24日（木）",
         "title": "会議のリアルタイム解析による業務改善提案",
@@ -27973,6 +28117,33 @@
       }
     ],
     "さくらのクラウド最新情報": [
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "「JANOG59 in Fukui」にて弊社メンバーが登壇します",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/28/1968226708/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "「CiliumCon EU 2026」にてさくらインターネット研究所 早坂が登壇します",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/28/1968226711/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "「さくらのクラウド検定アドバンスド攻略ウェビナー ～ワンランク上のインフラエンジニアへ～」を開催いたします",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/events/2026/12/28/1968226714/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
@@ -29793,6 +29964,16 @@
       }
     ],
     "AIガバナンス": [
+      {
+        "date": "2026-12-29",
+        "date_ja": "2026年12月29日（火）",
+        "title": "AIガバナンス構築に向けた取り組みが進む、リスク管理や認証制度も登場",
+        "summary": "AIガバナンス構築に向け、AIの可視化・ガバナンス・セキュリティを提供するプラットフォームや、AIガバナンス認証制度「C認証」などが登場している。",
+        "source": "president.jp",
+        "url": "https://president.jp/articles/-/125035",
+        "relevance": "AIガバナンス構築・運用におけるリスク管理態勢や認証制度の最新動向について、情報収集や導入検討を進めることをご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
@@ -31867,19 +32048,19 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 245,
+    "セキュリティ": 246,
     "その他": 198,
     "行政AI": 46,
     "行政DX": 74,
-    "AI活用": 689,
-    "クラウド/インフラ": 194,
-    "制度/ガイドライン": 147,
+    "AI活用": 694,
+    "クラウド/インフラ": 195,
+    "制度/ガイドライン": 148,
     "自治体DX事例": 130,
-    "AWS最新情報": 696,
-    "Google Cloud最新情報": 450,
-    "働き方/業務改革": 55,
-    "さくらのクラウド最新情報": 202,
-    "AIガバナンス": 61,
+    "AWS最新情報": 701,
+    "Google Cloud最新情報": 451,
+    "働き方/業務改革": 56,
+    "さくらのクラウド最新情報": 205,
+    "AIガバナンス": 62,
     "ガバメントクラウド": 10,
     "調達・契約": 30,
     "デジタル庁": 3,
@@ -31888,5 +32069,5 @@
     "行政DX事例": 1,
     "財務省": 60
   },
-  "updated_at": "2026-12-27T19:22:46.450Z"
+  "updated_at": "2026-12-29T00:01:53.274Z"
 }
