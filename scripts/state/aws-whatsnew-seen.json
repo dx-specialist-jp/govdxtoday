@@ -1,42 +1,22 @@
 [
   {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-    "pubDate": "2026-12-18T22:43:00.000Z"
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+    "pubDate": "2026-12-23T22:23:00.000Z"
   },
   {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-    "pubDate": "2026-12-18T19:32:00.000Z"
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+    "pubDate": "2026-12-23T18:11:00.000Z"
   },
   {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-    "pubDate": "2026-12-18T19:23:00.000Z"
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+    "pubDate": "2026-12-23T17:00:00.000Z"
   },
   {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-    "pubDate": "2026-12-18T18:00:00.000Z"
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+    "pubDate": "2026-12-23T16:36:00.000Z"
   },
   {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-    "pubDate": "2026-12-18T18:00:00.000Z"
-  },
-  {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
-    "pubDate": "2026-12-18T17:37:00.000Z"
-  },
-  {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
-    "pubDate": "2026-12-18T17:15:00.000Z"
-  },
-  {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
-    "pubDate": "2026-12-18T16:00:00.000Z"
-  },
-  {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
-    "pubDate": "2026-12-18T08:08:00.000Z"
-  },
-  {
-    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-    "pubDate": "2026-12-18T08:00:00.000Z"
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+    "pubDate": "2026-12-23T16:26:00.000Z"
   }
 ]

@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-30",
+  "date_ja": "2026年12月30日（水）",
+  "news_summary": [
+    "グーグルはGemini 4の2モデルのコードがサイバー侵入で窃取されたことを公表した",
+    "直近1週間で国内331件の漏えい発表、佐川急便関連の可能性も複数組織で確認",
+    "グーグルGeminiとClaudeは暗号解読にAI利用を制限・禁止する安全対策を導入",
+    "AnthropicはClaude Desktopアプリで同意なくシステム情報収集、試験を停止",
+    "AIガバナンス議論が活発化、中国で法草案審議、国内でも体制構築・リスク管理必要",
+    "AI・DX専門メディア「AI産業通信」が国内企業のAI導入事例ページを公開"
+  ],
+  "security_alerts": [],
+  "hero_article": null,
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "グーグル、Geminiのテスト環境への不正侵入で2モデルのコードが窃取されたと公表",
+      "summary": "グーグルは、クリスマス休暇中にサイバー侵入を受け、従業員のログイン認証情報を悪用され、Gemini 4の2モデルのコードが窃取されたことを公表しました。",
+      "relevance": "AIモデルのコード流出事案を踏まえ、機密情報管理とサイバーセキュリティ対策の強化についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261230001?page=2"
+        },
+        {
+          "name": "newsdig.tbs.co.jp",
+          "url": "https://newsdig.tbs.co.jp/articles/gallery/3099657?station=withbloomberg"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/544125ec-8f3e-4877-9cb5-eef3697ba689"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189788"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/c1f4297b-5b09-4613-b3ca-bd52535dc2d6"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "国内で331件の漏えい発表、佐川急便への荷物配送に関連する情報漏えいの可能性も",
+      "summary": "12月21日から27日にかけて国内で発表された漏えい事案は331件に上り、佐川急便への荷物配送に関連して、顧客情報が漏えいしたおそれのある組織が22団体ありました。",
+      "relevance": "情報漏えいリスクに対するセキュリティ対策とインシデント対応体制の強化についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "teleport.jp",
+          "url": "https://teleport.jp/dataiscity/leaks-weekly/2026-12-21/"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "グーグル、GeminiおよびClaudeにおいて、暗号解読にAIを利用する行為を制限・禁止",
+      "summary": "グーグルはGeminiモデルに、Claudeも利用規約で、広く使われる暗号を破る手法の開発へのAI利用を制限・禁止する安全対策を導入しました。",
+      "relevance": "AIの潜在的な悪用リスクに対する開発・利用ポリシーの策定についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/45483613451c096e136e3f9d555790af060574d3"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189785"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/522343bcb42efb60665a64f5c464abca8cdd3232"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/ai-news-daily-2026-12-29/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "中国旅行におけるAI活用事例、現地情報へのアクセスとAIの性能限界",
+      "summary": "中国旅行中にAI（Claude）を活用した筆者が、船のチケット確保の際にAIの入力情報や自身の思い込みによるピンチに直面した事例が紹介されています。",
+      "relevance": "AIツールの活用における情報鮮度や正確性の重要性についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/6b1c70c122412aa9a1d413e1761a6364af7024b0?page=3"
+        },
+        {
+          "name": "lifehacker.jp",
+          "url": "https://www.lifehacker.jp/article/2612-claude-deepseek-china-travel-ai-blindspot/"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "Anthropic、Claude Desktopアプリで同意を得ずにシステム情報収集を行っていたことを公表し、試験を停止",
+      "summary": "Anthropicは、Claude Desktopアプリで不正利用対策のため同意を得ずに端末検査を実施していたことを説明し、批判を受けて試験を停止、関連コードを削除しました。",
+      "relevance": "AIサービスにおけるユーザー同意とプライバシー保護に関する規約・運用体制の見直しについてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189792"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/impress_watch_1510585210167444289/"
+        },
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/claude-device-data-trial-ends/"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/www_watch/trend/www_watch-2168731"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/28fba87a6a65d7299994dfc5749a4dddf13da568/images/000"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/28fba87a6a65d7299994dfc5749a4dddf13da568"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "AIガバナンスに関する議論が活発化、中国でのAI法草案審議や国内での実践的な取り組みも",
+      "summary": "AIガバナンスに関する議論が、海外での法規制検討や、国内での実践的な体制構築、リスク管理の必要性など、多岐にわたり進んでいます。",
+      "relevance": "AI利用におけるリスク管理と倫理的側面を考慮したガバナンス体制の構築についてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/e909adbd-a369-4df5-ae64-e140c865b9a7"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/podcast/100a56cb8d242df4"
+        },
+        {
+          "name": "jp.linkedin.com",
+          "url": "https://jp.linkedin.com/posts/tomoko-mitsuoka_ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9-ai%E5%80%AB%E7%90%86-%E4%BB%8A%E5%B9%B4%E3%81%AE%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A-activity-7543154418888888320-S5Wa"
+        },
+        {
+          "name": "nri-secure.co.jp",
+          "url": "https://www.nri-secure.co.jp/glossary/ai-governance"
+        },
+        {
+          "name": "nri-secure.co.jp",
+          "url": "https://www.nri-secure.co.jp/glossary/ai-agent-governance"
+        },
+        {
+          "name": "shift-ai.co.jp",
+          "url": "https://shift-ai.co.jp/blog/78049/"
+        },
+        {
+          "name": "innovatopia.jp",
+          "url": "https://innovatopia.jp/ai/ai-news/125570/"
+        },
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
+        },
+        {
+          "name": "itstrategy.jp",
+          "url": "https://itstrategy.jp/archives/43354"
+        },
+        {
+          "name": "president.jp",
+          "url": "https://president.jp/articles/photo/125363?pn=3&cx_referrertype=yahoo&yhref=20261229-00125363-president-bus_all"
+        },
+        {
+          "name": "manegy.com",
+          "url": "https://www.manegy.com/news/detail/18299/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AI・DX専門メディア「AI産業通信」が国内企業のAI導入事例ページを公開",
+      "summary": "AI・DX専門メディア「AI産業通信」は、国内企業のAI導入事例を紹介するページを公開しました。",
+      "relevance": "他省庁や自治体におけるAI導入事例を参考に、自組織でのAI活用可能性についてご検討ください。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1894898/"
+        },
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1894904/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "妙高市、ガバメントクラウドファンディングの受付期間を延長",
+      "summary": "妙高市は、ガバメントクラウドファンディングの2件の受付期間を1月19日まで延長しました。",
+      "relevance": "ガバメントクラウドファンディングの活用事例として、他自治体との連携や資金調達の可能性についてご検討ください。",
+      "category": "自治体DX事例",
+      "sources": [
+        {
+          "name": "j-times.jp",
+          "url": "https://j-times.jp/archives/161507"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "株式会社電算、特許ライセンス契約締結のお知らせ",
+      "summary": "株式会社電算は、「あとふる(R)」に関してISホールディングスとの特許ライセンス契約を締結したことをお知らせしました。",
+      "relevance": "行政手続きの効率化に資する技術・サービスに関する動向についてご検討ください。",
+      "category": "調達・契約",
+      "sources": [
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20188605?news_ref=top_newComments"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "AI活用によるシステム運用組織の変革と情報漏えい対策、AIガバナンスの重要性",
+      "summary": "AI活用によりシステム運用組織が変化し、生成AI時代の情報漏えい対策としてAIガバナンスの必要性が高まっています。",
+      "relevance": "AI導入に伴う組織体制の変革と、情報セキュリティリスク管理についてご検討ください。",
+      "category": "働き方/業務改革",
+      "sources": [
+        {
+          "name": "it.impress.co.jp",
+          "url": "https://it.impress.co.jp/articles/-/30176?page=3"
+        },
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/release/31236754/"
+        },
+        {
+          "name": "japan.zdnet.com",
+          "url": "https://japan.zdnet.com/article/35256948/"
+        },
+        {
+          "name": "it.impress.co.jp",
+          "url": "https://it.impress.co.jp/articles/-/30175"
+        }
+      ],
+      "score": 5
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "Amazon ECS Service Connect がサービス間通信での FIPS モードのサポートを開始",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+          "pub_date": "2026-12-23T22:23:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "新しい AWS の利用開始時のエクスペリエンスで、ビルダーのプロジェクトの配置先として、新たに 4 つの AWS リージョンが利用可能に",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+          "pub_date": "2026-12-23T18:11:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "Amazon Aurora が PostgreSQL 18.7、17.12、16.16、15.20、14.25 のサポートを開始",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+          "pub_date": "2026-12-23T17:00:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "Amazon EC2 M9g インスタンスを利用可能なリージョンが拡大",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+          "pub_date": "2026-12-23T16:36:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "Amazon EC2 C9g インスタンスを利用可能なリージョンが拡大",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+          "pub_date": "2026-12-23T16:26:00.000Z",
+          "source": "AWS 新着情報"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-29T21:41:31.644Z"
+}

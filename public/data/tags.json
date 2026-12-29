@@ -2,6 +2,26 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "国内で331件の漏えい発表、佐川急便への荷物配送に関連する情報漏えいの可能性も",
+        "summary": "12月21日から27日にかけて国内で発表された漏えい事案は331件に上り、佐川急便への荷物配送に関連して、顧客情報が漏えいしたおそれのある組織が22団体ありました。",
+        "source": "teleport.jp",
+        "url": "https://teleport.jp/dataiscity/leaks-weekly/2026-12-21/",
+        "relevance": "情報漏えいリスクに対するセキュリティ対策とインシデント対応体制の強化についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "グーグル、Geminiのテスト環境への不正侵入で2モデルのコードが窃取されたと公表",
+        "summary": "グーグルは、クリスマス休暇中にサイバー侵入を受け、従業員のログイン認証情報を悪用され、Gemini 4の2モデルのコードが窃取されたことを公表しました。",
+        "source": "topics.smt.docomo.ne.jp",
+        "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261230001?page=2",
+        "relevance": "AIモデルのコード流出事案を踏まえ、機密情報管理とサイバーセキュリティ対策の強化についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-29",
         "date_ja": "2026年12月29日（火）",
         "title": "政府共通業務用IT環境「ガバメントソリューションサービス」で個人情報6.1万件漏えいの可能性、ファイル共有サービスに不正アクセス",
@@ -5505,6 +5525,26 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "中国旅行におけるAI活用事例、現地情報へのアクセスとAIの性能限界",
+        "summary": "中国旅行中にAI（Claude）を活用した筆者が、船のチケット確保の際にAIの入力情報や自身の思い込みによるピンチに直面した事例が紹介されています。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/articles/6b1c70c122412aa9a1d413e1761a6364af7024b0?page=3",
+        "relevance": "AIツールの活用における情報鮮度や正確性の重要性についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "グーグル、GeminiおよびClaudeにおいて、暗号解読にAIを利用する行為を制限・禁止",
+        "summary": "グーグルはGeminiモデルに、Claudeも利用規約で、広く使われる暗号を破る手法の開発へのAI利用を制限・禁止する安全対策を導入しました。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/articles/45483613451c096e136e3f9d555790af060574d3",
+        "relevance": "AIの潜在的な悪用リスクに対する開発・利用ポリシーの策定についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-29",
         "date_ja": "2026年12月29日（火）",
@@ -14400,6 +14440,26 @@
     ],
     "制度/ガイドライン": [
       {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "AIガバナンスに関する議論が活発化、中国でのAI法草案審議や国内での実践的な取り組みも",
+        "summary": "AIガバナンスに関する議論が、海外での法規制検討や、国内での実践的な体制構築、リスク管理の必要性など、多岐にわたり進んでいます。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/e909adbd-a369-4df5-ae64-e140c865b9a7",
+        "relevance": "AI利用におけるリスク管理と倫理的側面を考慮したガバナンス体制の構築についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "Anthropic、Claude Desktopアプリで同意を得ずにシステム情報収集を行っていたことを公表し、試験を停止",
+        "summary": "Anthropicは、Claude Desktopアプリで不正利用対策のため同意を得ずに端末検査を実施していたことを説明し、批判を受けて試験を停止、関連コードを削除しました。",
+        "source": "sbbit.jp",
+        "url": "https://www.sbbit.jp/article/cont1/189792",
+        "relevance": "AIサービスにおけるユーザー同意とプライバシー保護に関する規約・運用体制の見直しについてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-29",
         "date_ja": "2026年12月29日（火）",
         "title": "中国、AI包括法案を初審議、階層管理と安全リスク対策を柱に",
@@ -15882,6 +15942,26 @@
     ],
     "自治体DX事例": [
       {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "妙高市、ガバメントクラウドファンディングの受付期間を延長",
+        "summary": "妙高市は、ガバメントクラウドファンディングの2件の受付期間を1月19日まで延長しました。",
+        "source": "j-times.jp",
+        "url": "https://j-times.jp/archives/161507",
+        "relevance": "ガバメントクラウドファンディングの活用事例として、他自治体との連携や資金調達の可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "AI・DX専門メディア「AI産業通信」が国内企業のAI導入事例ページを公開",
+        "summary": "AI・DX専門メディア「AI産業通信」は、国内企業のAI導入事例を紹介するページを公開しました。",
+        "source": "news.dellows.jp",
+        "url": "https://news.dellows.jp/1894898/",
+        "relevance": "他省庁や自治体におけるAI導入事例を参考に、自組織でのAI活用可能性についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-26",
         "date_ja": "2026年12月26日（土）",
         "title": "デジタル庁、27年度予算案で自治体システム標準化後の運用最適化支援に420億円",
@@ -17183,6 +17263,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "Amazon EC2 C9g インスタンスを利用可能なリージョンが拡大",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "Amazon EC2 M9g インスタンスを利用可能なリージョンが拡大",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "Amazon Aurora が PostgreSQL 18.7、17.12、16.16、15.20、14.25 のサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "新しい AWS の利用開始時のエクスペリエンスで、ビルダーのプロジェクトの配置先として、新たに 4 つの AWS リージョンが利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "Amazon ECS Service Connect がサービス間通信での FIPS モードのサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-29",
         "date_ja": "2026年12月29日（火）",
@@ -27556,6 +27681,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "AI活用によるシステム運用組織の変革と情報漏えい対策、AIガバナンスの重要性",
+        "summary": "AI活用によりシステム運用組織が変化し、生成AI時代の情報漏えい対策としてAIガバナンスの必要性が高まっています。",
+        "source": "it.impress.co.jp",
+        "url": "https://it.impress.co.jp/articles/-/30176?page=3",
+        "relevance": "AI導入に伴う組織体制の変革と、情報セキュリティリスク管理についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-29",
         "date_ja": "2026年12月29日（火）",
         "title": "BIPROGY、Microsoft Unifiedと共にAI時代のサービス企画を推進、Microsoft 365 Copilotを全社導入",
@@ -30689,6 +30824,16 @@
     ],
     "調達・契約": [
       {
+        "date": "2026-12-30",
+        "date_ja": "2026年12月30日（水）",
+        "title": "株式会社電算、特許ライセンス契約締結のお知らせ",
+        "summary": "株式会社電算は、「あとふる(R)」に関してISホールディングスとの特許ライセンス契約を締結したことをお知らせしました。",
+        "source": "news.nicovideo.jp",
+        "url": "https://news.nicovideo.jp/watch/nw20188605?news_ref=top_newComments",
+        "relevance": "行政手続きの効率化に資する技術・サービスに関する動向についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-16",
         "date_ja": "2026年12月16日（水）",
         "title": "RISC-V命令セットアーキテクチャ、ISO/IEC国際標準として承認",
@@ -32048,26 +32193,26 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 246,
+    "セキュリティ": 248,
     "その他": 198,
     "行政AI": 46,
     "行政DX": 74,
-    "AI活用": 694,
+    "AI活用": 696,
     "クラウド/インフラ": 195,
-    "制度/ガイドライン": 148,
-    "自治体DX事例": 130,
-    "AWS最新情報": 701,
+    "制度/ガイドライン": 150,
+    "自治体DX事例": 132,
+    "AWS最新情報": 706,
     "Google Cloud最新情報": 451,
-    "働き方/業務改革": 56,
+    "働き方/業務改革": 57,
     "さくらのクラウド最新情報": 205,
     "AIガバナンス": 62,
     "ガバメントクラウド": 10,
-    "調達・契約": 30,
+    "調達・契約": 31,
     "デジタル庁": 3,
     "調達/契約": 15,
     "プロジェクト管理": 29,
     "行政DX事例": 1,
     "財務省": 60
   },
-  "updated_at": "2026-12-29T00:01:53.274Z"
+  "updated_at": "2026-12-29T21:41:31.657Z"
 }
