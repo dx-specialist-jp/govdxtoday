@@ -2,6 +2,26 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "中国、AIを利用した企業決済への攻撃増加と行政の対応",
+        "summary": "中国ではAIを利用した企業決済への攻撃が相次いでおり、公安部刑事捜査局は安全対策強化を指示。米ワイオミング州はサイバー事案を受け非常事態を宣言した。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/china-warns-of-ai-payment-hacks/",
+        "relevance": "AIを活用したサイバー攻撃の現状と、それに対する行政の対応について、PMO/PjMOの皆様は、自組織におけるサイバーセキュリティ対策の強化についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "Googleの主力AIモデル「Gemini」にサイバー攻撃、コード流出のインシデント発生",
+        "summary": "Googleのテスト環境がサイバー攻撃を受け、主力AIモデル「Gemini 4」の2モデル（Hydrogen、Carbon）のコードが流出した。Alphabetはこれを重大なインシデントとして開示。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/4754754b-c84a-493f-9ae1-f4168e33c8b6",
+        "relevance": "AIモデルのセキュリティインシデント発生を受け、PMO/PjMOの皆様は、利用中のAIツールのセキュリティ対策状況や、インシデント発生時の対応計画についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-30",
         "date_ja": "2026年12月30日（水）",
         "title": "国内で331件の漏えい発表、佐川急便への荷物配送に関連する情報漏えいの可能性も",
@@ -5525,6 +5545,56 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "大規模組織におけるAI導入と活用事例：損保ジャパン、M365 Copilot",
+        "summary": "企業や自治体、大学といった大規模組織のAI導入・活用事例として、損保ジャパンによるGemini Enterpriseの展開や、M365 Copilotの費用対効果に関する記事が注目されている。",
+        "source": "itmedia.co.jp",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+        "relevance": "大規模組織におけるAI導入の費用対効果や活用事例について、PMO/PjMOの皆様は、自組織でのAI導入計画策定や、ROI分析の参考としてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "Anthropic、政府機関向けClaudeを40%割引で提供、SLTTサイバー防衛を拡大",
+        "summary": "Anthropicは、米国の州・地方自治体・部族・準州（SLTT）向けに、Claudeを40%割引で提供し、サイバー防衛を支援する取り組みを拡大している。",
+        "source": "liberators.co.jp",
+        "url": "https://liberators.co.jp/expanding-partnership-gsa/",
+        "relevance": "公共機関におけるAIツールの導入促進とサイバー防衛支援の事例について、PMO/PjMOの皆様は、コスト効率の良いAI導入や、セキュリティ強化策についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "韓国政府、国産AI開発に大規模出資へ - GPU3万3000枚投入",
+        "summary": "韓国政府は、国産フロンティアAI企業に2027年までに4兆6450億ウォンを出資し、GPU3万3000枚を投入する計画を発表。産業界・学界・研究界とも連携する。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/e364f2a5-4ca2-43f7-a31c-149e706a1725",
+        "relevance": "国家レベルでのAIインフラ投資と産業育成の動向について、PMO/PjMOの皆様は、今後の技術動向や国際的な競争環境の変化についてご参照ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "主要AIモデルの進化と応用、行政・企業での活用事例と課題",
+        "summary": "AnthropicのClaudeやGoogleのGeminiといったAIモデルの進化が報じられる一方、コード流出や暗号解析支援の制限といった課題も存在。行政や企業での活用も進む。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/articles/72e958bad768692c8f5bd7bff48e485200a4cbc2?page=3",
+        "relevance": "最新AIモデルの機能や制約、そしてAI活用におけるセキュリティ・倫理的課題について、PMO/PjMOの皆様は、導入検討におけるリスク評価やガイドライン策定の参考としてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "AWS幹部、金融部門におけるAIエージェント導入による効率化を提唱",
+        "summary": "AWSの金融部門幹部は、指示に基づき自律的に動くAIエージェントの導入が、人手不足解消に貢献する可能性を指摘し、金融分野での効率化を提唱した。",
+        "source": "shinmai.co.jp",
+        "url": "https://www.shinmai.co.jp/news/article/gfkn2026123001000545",
+        "relevance": "AIエージェントの活用による業務効率化の可能性について、PMO/PjMOの皆様は、自組織での導入効果やリスクについてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-30",
         "date_ja": "2026年12月30日（水）",
@@ -12488,6 +12558,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "光半導体技術とAIデータセンター、NTTとAWSの協業の可能性",
+        "summary": "AI向けデータセンターなどに使われる光通信技術や部品で、日本企業とAWSの協業が広がっており、NTTとAWSのIOWNへの関与も示唆されている。",
+        "source": "economic.jp",
+        "url": "http://economic.jp/?p=125241",
+        "relevance": "次世代通信技術とクラウドインフラの連携によるAI活用について、PMO/PjMOの皆様は、将来的なインフラ構築や技術選定における留意点についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-29",
         "date_ja": "2026年12月29日（火）",
         "title": "富士通とGoogle Cloudが提携、日本の主権クラウド基盤へ。AI診断サービスも展開",
@@ -14439,6 +14519,16 @@
       }
     ],
     "制度/ガイドライン": [
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "AIガバナンスの整備と規制動向、各国の取り組みと企業・組織の対応",
+        "summary": "ベトナムの政府AI準備指数44位、米議会でのAIヒアリング、香港金管局のAIサイバーリスク実務ガイドライン公表など、AIガバナンスに関する国際的な動向が活発化。組織内での体制構築も進む。",
+        "source": "viet-jo.com",
+        "url": "https://www.viet-jo.com/news/statistics/261230115629.html",
+        "relevance": "AIガバナンスの重要性が増す中、PMO/PjMOの皆様は、国内外のAI規制動向や、組織内でのAI利用に関するリスク管理体制・ガイドラインの整備についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-30",
         "date_ja": "2026年12月30日（水）",
@@ -17263,6 +17353,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "Amazon Cognito がマネージドログインの共有ブランディングのサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/cognito-shared-branding/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "Amazon S3 Tables が、新たに 9 つの AWS リージョンで Apache Iceberg テーブルに行を直接書き込む機能のサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "AWS アカウント管理がセルフサービスでのアカウント再開のサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "AWS Systems Manager Quick Setup が、新たに 15 の AWS リージョンで利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+        "type": "cloud"
+      },
+      {
+        "date": "2026-12-31",
+        "date_ja": "2026年12月31日（木）",
+        "title": "Claude Fable 5.2 と Mythos 5.2 が、Amazon Bedrock の EU クロスリージョン推論で利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-30",
         "date_ja": "2026年12月30日（水）",
@@ -32193,15 +32328,15 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 248,
+    "セキュリティ": 250,
     "その他": 198,
     "行政AI": 46,
     "行政DX": 74,
-    "AI活用": 696,
-    "クラウド/インフラ": 195,
-    "制度/ガイドライン": 150,
+    "AI活用": 701,
+    "クラウド/インフラ": 196,
+    "制度/ガイドライン": 151,
     "自治体DX事例": 132,
-    "AWS最新情報": 706,
+    "AWS最新情報": 711,
     "Google Cloud最新情報": 451,
     "働き方/業務改革": 57,
     "さくらのクラウド最新情報": 205,
@@ -32214,5 +32349,5 @@
     "行政DX事例": 1,
     "財務省": 60
   },
-  "updated_at": "2026-12-29T21:41:31.657Z"
+  "updated_at": "2026-12-30T21:00:29.123Z"
 }

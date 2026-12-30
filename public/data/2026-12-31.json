@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-31",
+  "date_ja": "2026年12月31日（木）",
+  "news_summary": [
+    "Googleの主力AIモデルGeminiにサイバー攻撃、コード流出のインシデントが発生した。",
+    "中国ではAIを利用した企業決済への攻撃が増加し、米国ワイオミング州は非常事態を宣言した。",
+    "AWS幹部は金融部門でAIエージェント導入による効率化の可能性を提唱した。",
+    "韓国政府は国産AI開発に大規模出資、2027年までにGPU3万3000枚を投入する。",
+    "Anthropicは米州・地方自治体向けClaudeを40%割引で提供し、サイバー防衛を支援する。",
+    "大規模組織では損害保険ジャパンがGemini Enterpriseを展開、M365 Copilotの活用も進む。"
+  ],
+  "security_alerts": [],
+  "hero_article": null,
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "Googleの主力AIモデル「Gemini」にサイバー攻撃、コード流出のインシデント発生",
+      "summary": "Googleのテスト環境がサイバー攻撃を受け、主力AIモデル「Gemini 4」の2モデル（Hydrogen、Carbon）のコードが流出した。Alphabetはこれを重大なインシデントとして開示。",
+      "relevance": "AIモデルのセキュリティインシデント発生を受け、PMO/PjMOの皆様は、利用中のAIツールのセキュリティ対策状況や、インシデント発生時の対応計画についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/4754754b-c84a-493f-9ae1-f4168e33c8b6"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/k_tai/trend/k_tai-2168772"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/adb551c6-b0ab-4bab-ad78-1fe27f8ea18c"
+        },
+        {
+          "name": "oanda.jp",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1051205_202612300924/"
+        },
+        {
+          "name": "finance.yahoo.co.jp",
+          "url": "https://finance.yahoo.co.jp/news/detail/5bfa523ddff37555985fadf98046b5d1809af36c"
+        },
+        {
+          "name": "innovatopia.jp",
+          "url": "https://innovatopia.jp/ai/ai-news/126462/"
+        },
+        {
+          "name": "news.infoseek.co.jp",
+          "url": "https://news.infoseek.co.jp/article/itmedia_news_202612302000004477/"
+        },
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/google-gemini-4-code-theft-alphabet-sec-8k-20261229/"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "中国、AIを利用した企業決済への攻撃増加と行政の対応",
+      "summary": "中国ではAIを利用した企業決済への攻撃が相次いでおり、公安部刑事捜査局は安全対策強化を指示。米ワイオミング州はサイバー事案を受け非常事態を宣言した。",
+      "relevance": "AIを活用したサイバー攻撃の現状と、それに対する行政の対応について、PMO/PjMOの皆様は、自組織におけるサイバーセキュリティ対策の強化についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/china-warns-of-ai-payment-hacks/"
+        },
+        {
+          "name": "innovatopia.jp",
+          "url": "https://innovatopia.jp/ai/ai-news/126484/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "AWS幹部、金融部門におけるAIエージェント導入による効率化を提唱",
+      "summary": "AWSの金融部門幹部は、指示に基づき自律的に動くAIエージェントの導入が、人手不足解消に貢献する可能性を指摘し、金融分野での効率化を提唱した。",
+      "relevance": "AIエージェントの活用による業務効率化の可能性について、PMO/PjMOの皆様は、自組織での導入効果やリスクについてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "shinmai.co.jp",
+          "url": "https://www.shinmai.co.jp/news/article/gfkn2026123001000545"
+        },
+        {
+          "name": "excite.co.jp",
+          "url": "http://www.excite.co.jp/news/article/Kyodo_1510864228730504034/"
+        },
+        {
+          "name": "kumanichi.com",
+          "url": "https://kumanichi.com/articles/2074326"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "主要AIモデルの進化と応用、行政・企業での活用事例と課題",
+      "summary": "AnthropicのClaudeやGoogleのGeminiといったAIモデルの進化が報じられる一方、コード流出や暗号解析支援の制限といった課題も存在。行政や企業での活用も進む。",
+      "relevance": "最新AIモデルの機能や制約、そしてAI活用におけるセキュリティ・倫理的課題について、PMO/PjMOの皆様は、導入検討におけるリスク評価やガイドライン策定の参考としてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/72e958bad768692c8f5bd7bff48e485200a4cbc2?page=3"
+        },
+        {
+          "name": "forest.watch.impress.co.jp",
+          "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168227.html"
+        },
+        {
+          "name": "hashout.jp",
+          "url": "https://hashout.jp/ai/17313/"
+        },
+        {
+          "name": "zaikei.co.jp",
+          "url": "https://www.zaikei.co.jp/article/20261230/885074.html"
+        },
+        {
+          "name": "hokkaido-np.co.jp",
+          "url": "https://www.hokkaido-np.co.jp/article_photo/list/?article_id=1417499&pid=15963949"
+        },
+        {
+          "name": "lifehacker.jp",
+          "url": "https://www.lifehacker.jp/article/2612-2026-ai-predictions-fact-check/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "韓国政府、国産AI開発に大規模出資へ - GPU3万3000枚投入",
+      "summary": "韓国政府は、国産フロンティアAI企業に2027年までに4兆6450億ウォンを出資し、GPU3万3000枚を投入する計画を発表。産業界・学界・研究界とも連携する。",
+      "relevance": "国家レベルでのAIインフラ投資と産業育成の動向について、PMO/PjMOの皆様は、今後の技術動向や国際的な競争環境の変化についてご参照ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/e364f2a5-4ca2-43f7-a31c-149e706a1725"
+        },
+        {
+          "name": "sbbit.jp",
+          "url": "https://www.sbbit.jp/article/cont1/189804"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "Anthropic、政府機関向けClaudeを40%割引で提供、SLTTサイバー防衛を拡大",
+      "summary": "Anthropicは、米国の州・地方自治体・部族・準州（SLTT）向けに、Claudeを40%割引で提供し、サイバー防衛を支援する取り組みを拡大している。",
+      "relevance": "公共機関におけるAIツールの導入促進とサイバー防衛支援の事例について、PMO/PjMOの皆様は、コスト効率の良いAI導入や、セキュリティ強化策についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "liberators.co.jp",
+          "url": "https://liberators.co.jp/expanding-partnership-gsa/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "大規模組織におけるAI導入と活用事例：損保ジャパン、M365 Copilot",
+      "summary": "企業や自治体、大学といった大規模組織のAI導入・活用事例として、損保ジャパンによるGemini Enterpriseの展開や、M365 Copilotの費用対効果に関する記事が注目されている。",
+      "relevance": "大規模組織におけるAI導入の費用対効果や活用事例について、PMO/PjMOの皆様は、自組織でのAI導入計画策定や、ROI分析の参考としてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "itmedia.co.jp",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "光半導体技術とAIデータセンター、NTTとAWSの協業の可能性",
+      "summary": "AI向けデータセンターなどに使われる光通信技術や部品で、日本企業とAWSの協業が広がっており、NTTとAWSのIOWNへの関与も示唆されている。",
+      "relevance": "次世代通信技術とクラウドインフラの連携によるAI活用について、PMO/PjMOの皆様は、将来的なインフラ構築や技術選定における留意点についてご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "economic.jp",
+          "url": "http://economic.jp/?p=125241"
+        },
+        {
+          "name": "diamond.jp",
+          "url": "https://diamond.jp/zai/articles/-/1077712"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/fisco/business/fisco-0009350020261230007"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AIガバナンスの整備と規制動向、各国の取り組みと企業・組織の対応",
+      "summary": "ベトナムの政府AI準備指数44位、米議会でのAIヒアリング、香港金管局のAIサイバーリスク実務ガイドライン公表など、AIガバナンスに関する国際的な動向が活発化。組織内での体制構築も進む。",
+      "relevance": "AIガバナンスの重要性が増す中、PMO/PjMOの皆様は、国内外のAI規制動向や、組織内でのAI利用に関するリスク管理体制・ガイドラインの整備についてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "viet-jo.com",
+          "url": "https://www.viet-jo.com/news/statistics/261230115629.html"
+        },
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1800867"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/f5fd7775-ecdc-4578-8550-ca4246bc4e80"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18213474/"
+        },
+        {
+          "name": "hmv.co.jp",
+          "url": "https://www.hmv.co.jp/artist_%E3%83%99%E3%83%BC%E3%82%AB%E3%83%BC-%E3%83%9E%E3%83%83%E3%82%B1%E3%83%B3%E3%82%B8%E3%83%BC%E6%B3%95%E5%BE%8B%E4%BA%8B%E5%8B%99%E6%89%80-%E5%A4%96%E5%9B%BD%E6%B3%95%E5%85%B1%E5%90%8C%E4%BA%8B%E6%A5%AD_000000000554755/item_AI%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9_17241828"
+        },
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1893436/"
+        },
+        {
+          "name": "newspicks.com",
+          "url": "https://newspicks.com/news/18214540/?ref=news-summary_4212306"
+        },
+        {
+          "name": "president.jp",
+          "url": "https://president.jp/articles/photo/125027?pn=2&cx_referrertype=yahoo&yhref=20261230-00125027-president-life"
+        },
+        {
+          "name": "hipro-job.jp",
+          "url": "https://hipro-job.jp/pro/service/direct/issue/detail/23672"
+        },
+        {
+          "name": "crystal-method.com",
+          "url": "https://crystal-method.com/ja/news/musk-altman-zuckerberg-house-ai-hearing-japan-business/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/18b50969-0dde-4182-9555-b67adf57098b"
+        },
+        {
+          "name": "broca.co.jp",
+          "url": "https://www.broca.co.jp/mekubari/articles/ai-governance-shien-kaisha-erabikata"
+        },
+        {
+          "name": "it.miyazaki.tv",
+          "url": "https://it.miyazaki.tv/tag/risk-management/page/23/"
+        },
+        {
+          "name": "jp.investing.com",
+          "url": "https://jp.investing.com/news/company-news/article-93CH-1800342"
+        }
+      ],
+      "score": 9
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "Claude Fable 5.2 と Mythos 5.2 が、Amazon Bedrock の EU クロスリージョン推論で利用可能に",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+          "pub_date": "2026-12-23T16:00:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "AWS Systems Manager Quick Setup が、新たに 15 の AWS リージョンで利用可能に",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+          "pub_date": "2026-12-23T08:00:06.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "AWS アカウント管理がセルフサービスでのアカウント再開のサポートを開始",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+          "pub_date": "2026-12-23T00:49:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "Amazon S3 Tables が、新たに 9 つの AWS リージョンで Apache Iceberg テーブルに行を直接書き込む機能のサポートを開始",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+          "pub_date": "2026-12-22T20:00:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "Amazon Cognito がマネージドログインの共有ブランディングのサポートを開始",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/cognito-shared-branding/",
+          "pub_date": "2026-12-22T19:00:00.000Z",
+          "source": "AWS 新着情報"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-30T21:00:29.107Z"
+}
