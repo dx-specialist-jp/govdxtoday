@@ -38,5 +38,25 @@
   {
     "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/cognito-shared-branding/",
     "pubDate": "2026-12-22T19:00:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+    "pubDate": "2026-12-22T18:24:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+    "pubDate": "2026-12-22T17:00:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+    "pubDate": "2026-12-22T15:50:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+    "pubDate": "2026-12-22T15:47:00.000Z"
+  },
+  {
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+    "pubDate": "2026-12-22T15:40:00.000Z"
   }
 ]

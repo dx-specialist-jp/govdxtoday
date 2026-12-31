@@ -2,6 +2,36 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "米政府、民間企業に耐量子暗号への移行加速を要請",
+        "summary": "米政府は民間企業に対し、耐量子暗号への移行を急ぐよう求め、即時対応が必要な暗号技術を公表しました。NISTはP-256やEd25519などを非推奨としています。",
+        "source": "rocket-boys.co.jp",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/us-government-pqc-migration-nist-p256-ed25519-20261230/",
+        "relevance": "将来的な量子コンピュータの脅威に備え、行政システムにおける暗号技術の更新計画や、調達仕様書への影響についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "Google、Geminiモデルのコード流出とAI研究制限",
+        "summary": "Googleは、AIモデル「Gemini」のテスト環境へのサイバー侵入により、コードの一部が流出したことを公表しました。また、政府との連携を経て、特定の種類のAI研究をブロックする決定も行われています。",
+        "source": "tokyonewsmedia.com",
+        "url": "https://tokyonewsmedia.com/archives/32434",
+        "relevance": "AIモデル開発におけるセキュリティ対策の強化や、政府・関係機関との連携における研究開発の制約事項について、情報収集とリスク評価をご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "AI企業Anthropic、Claudeに不明瞭な端末情報収集機能、サイバー攻撃の標的に",
+        "summary": "AI企業Anthropicが開発するClaudeのデスクトップ版に、利用者に知らせず端末情報を収集する機能が組み込まれていたことが判明し、削除されました。また、GoogleのGeminiモデルのコード流出も報じられ、AI技術の窃取への懸念からサイバーセキュリティ株が急騰しています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/747d7a74-6622-43d4-a157-7e3de1131de6",
+        "relevance": "AIサービス利用におけるプライバシー保護やセキュリティリスクについて、提供ベンダーの動向や開示情報をご確認ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-31",
         "date_ja": "2026年12月31日（木）",
         "title": "中国、AIを利用した企業決済への攻撃増加と行政の対応",
@@ -5545,6 +5575,36 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "韓国、AIエージェント利用者が急増、政府は相談員に権限付与",
+        "summary": "韓国ではAIエージェントの週間利用者が2カ月で50倍に急増したことを受け、政府は相談員に通話終了権限を付与するなど、利用拡大に対応しています。AWSやMSなどもAI分野に巨額投資しています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/c39ed219-6efb-4168-b309-a34b4fa14f7b",
+        "relevance": "AIエージェントの急速な普及と、それに対する政府の対応事例として、行政サービスへの応用可能性や、利用者保護の観点をご確認ください。",
+        "type": "news"
+      },
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "AIガバナンス、技術発展と並行する喫緊の課題",
+        "summary": "AI技術の目覚ましい発展に伴い、AIガバナンスの重要性が国際的に認識されています。技術窃取の懸念や、組織内でのAI利用におけるリスク管理、法務・セキュリティ対策が喫緊の課題となっています。",
+        "source": "business.nikkei.com",
+        "url": "https://business.nikkei.com/atcl/gen/19/00971/122400012/",
+        "relevance": "AI活用におけるリスク管理体制の構築や、組織内AI利用に関するガイドライン策定、情報漏洩対策について、最新の動向とベストプラクティスをご確認ください。",
+        "type": "news"
+      },
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "主要生成AI法人プランの比較：管理機能に差",
+        "summary": "ChatGPT、Claude、Gemini、Copilotの法人向け7プランを比較した結果、料金、学習への利用、SSO、監査ログ、保存地域などに差が見られます。特に管理機能において、各社で違いが出ていることが明らかになりました。",
+        "source": "sanyonews.jp",
+        "url": "https://www.sanyonews.jp/photo/detail?article_id=2034166",
+        "relevance": "業務効率化や情報セキュリティの観点から、各生成AIサービスの法人向けプランにおける機能差や管理体制について、自組織での導入可能性をご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-31",
         "date_ja": "2026年12月31日（木）",
@@ -12558,6 +12618,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "国産クラウド、ガバメントクラウドサービス提供事業者に初採択",
+        "summary": "さくらインターネットの「さくらのクラウド」が、国産事業者として初めてデジタル庁のガバメントクラウドサービス提供事業者に採択されました。これは、自治体システム標準化とガバメントクラウド構築・運用において重要な一歩となります。",
+        "source": "okinawatimes.co.jp",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1998573",
+        "relevance": "ガバメントクラウドの最新動向として、国産クラウド事業者の参入状況や、自治体システム標準化におけるITインフラ選定の参考情報をご確認ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-31",
         "date_ja": "2026年12月31日（木）",
         "title": "光半導体技術とAIデータセンター、NTTとAWSの協業の可能性",
@@ -14519,6 +14589,16 @@
       }
     ],
     "制度/ガイドライン": [
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "AIの「工業化」と「ガバナンス」が国際的な重要課題に",
+        "summary": "フランス首相はAIによるサイバー攻撃の「工業化」に警鐘を鳴らし、自動防御に1.3億ユーロを投じます。一方、中国では「AIガバナンス」が今年の国際語に選ばれ、AI技術の発展と規範化が世界共通の課題となっています。",
+        "source": "finance.biggo.jp",
+        "url": "https://finance.biggo.jp/news/68f35e2f-373c-4075-9e86-8127e0b022ca",
+        "relevance": "AIの安全かつ倫理的な利用に向けた国際的な規制動向や、政府・自治体におけるAIガバナンス体制構築の参考となる事例をご確認ください。",
+        "type": "news"
+      },
       {
         "date": "2026-12-31",
         "date_ja": "2026年12月31日（木）",
@@ -17353,6 +17433,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "Amazon EC2 M9gd インスタンスが欧州 (ストックホルム) で利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+        "type": "cloud"
+      },
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "Amazon EC2 M8gd インスタンスを利用可能なリージョンが拡大",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+        "type": "cloud"
+      },
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "Amazon EC2 C9gd インスタンスが欧州 (ストックホルム) で利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+        "type": "cloud"
+      },
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "Amazon RDS for PostgreSQL が延長サポートのマイナーバージョン 13.23-rds.20261112、12.22-rds.20261113、11.22-rds.20261202 を発表",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+        "type": "cloud"
+      },
+      {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "Amazon S3 Files が AWS European Sovereign Cloud で利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+        "type": "cloud"
+      },
       {
         "date": "2026-12-31",
         "date_ja": "2026年12月31日（木）",
@@ -28388,6 +28513,15 @@
     ],
     "さくらのクラウド最新情報": [
       {
+        "date": "2027-01-01",
+        "date_ja": "2027年1月1日（金）",
+        "title": "Blooming Campで利用する外部サービスへの不正アクセスによる会員情報の漏えいについて",
+        "summary": "",
+        "source": "さくらインターネット ニュース",
+        "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/",
+        "type": "cloud"
+      },
+      {
         "date": "2026-12-29",
         "date_ja": "2026年12月29日（火）",
         "title": "「JANOG59 in Fukui」にて弊社メンバーが登壇します",
@@ -32328,18 +32462,18 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 250,
+    "セキュリティ": 253,
     "その他": 198,
     "行政AI": 46,
     "行政DX": 74,
-    "AI活用": 701,
-    "クラウド/インフラ": 196,
-    "制度/ガイドライン": 151,
+    "AI活用": 704,
+    "クラウド/インフラ": 197,
+    "制度/ガイドライン": 152,
     "自治体DX事例": 132,
-    "AWS最新情報": 711,
+    "AWS最新情報": 716,
     "Google Cloud最新情報": 451,
     "働き方/業務改革": 57,
-    "さくらのクラウド最新情報": 205,
+    "さくらのクラウド最新情報": 206,
     "AIガバナンス": 62,
     "ガバメントクラウド": 10,
     "調達・契約": 31,
@@ -32349,5 +32483,5 @@
     "行政DX事例": 1,
     "財務省": 60
   },
-  "updated_at": "2026-12-30T21:00:29.123Z"
+  "updated_at": "2026-12-31T21:09:49.828Z"
 }
