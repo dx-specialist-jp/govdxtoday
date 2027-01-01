@@ -2,6 +2,26 @@
   "tags": {
     "セキュリティ": [
       {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "高市首相をかたる偽メッセージの出回り事案",
+        "summary": "高市早苗首相は、自身の名前をかたった偽のメッセージが外国の首脳や政府機関に直接送られる事案が確認されたと発表した。",
+        "source": "novaist.jp",
+        "url": "https://novaist.jp/articles/fake-messages-impersonate-pm/",
+        "relevance": "公的機関のなりすましによる情報操作リスクへの対策と、関係部署との連携についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "GoogleのAIモデル「Gemini 4」のソースコード窃取事案",
+        "summary": "Googleは、Geminiモデルのテスト環境への不正アクセスにより、「Gemini 4 Hydrogen/Carbon」のソースコードが窃取されたと発表した。",
+        "source": "excite.co.jp",
+        "url": "https://www.excite.co.jp/news/article/internet_watch_1511484905039610356/",
+        "relevance": "機密性の高いAIモデルのソースコード管理と、開発環境におけるセキュリティ対策についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2027-01-01",
         "date_ja": "2027年1月1日（金）",
         "title": "米政府、民間企業に耐量子暗号への移行加速を要請",
@@ -5575,6 +5595,46 @@
       }
     ],
     "AI活用": [
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "総務省発表の人口推計と生成AI活用MV制作",
+        "summary": "総務省は2027年1月1日現在の人口推計を発表し、生成AIを活用したMV制作の事例が報じられている。",
+        "source": "tokyonewsmedia.com",
+        "url": "https://tokyonewsmedia.com/archives/32470",
+        "relevance": "人口動態の変化を踏まえた行政サービスのあり方と、生成AIの活用事例についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "中小・中堅企業向けAI導入と安全対策、ガイドライン遵守",
+        "summary": "中小・中堅企業向けのAI導入と安全対策について、総務省・経済産業省の「AI事業者ガイドライン」に沿った進め方が示唆されている。",
+        "source": "new-win.co.jp",
+        "url": "https://new-win.co.jp/ai-partner/",
+        "relevance": "AI導入におけるガイドライン遵守と、組織内でのAI利用ルール策定についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "Anthropicの生成AI「Claude」におけるチャットタイトル誤送信とテレメトリー監視に関する事案",
+        "summary": "Anthropicは、生成AI「Claude」のチャットタイトルなどを不正利用検知委託先に誤送信した。また、Claude Desktopアプリに隠し暗号化テレメトリーが存在したと報じられている。",
+        "source": "tech-noisy.com",
+        "url": "https://tech-noisy.com/2027/01/02/ai-daily-news-2027-01-01/",
+        "relevance": "AIサービスの利用におけるデータガバナンスと、外部委託先との情報管理体制についてご検討ください。",
+        "type": "news"
+      },
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "AIガバナンス構築とリスク管理、およびAI実装元年への備え",
+        "summary": "AIの革新と安全のバランス、AIリスク管理、実務に根差したAIガバナンス構築が喫緊の課題となっている。2027年をAI実装元年とするための準備が求められている。",
+        "source": "atmarkit.itmedia.co.jp",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+        "relevance": "組織におけるAIガバナンス体制の構築と、AI活用推進におけるリスク管理策についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2027-01-01",
         "date_ja": "2027年1月1日（金）",
@@ -12618,6 +12678,16 @@
     ],
     "クラウド/インフラ": [
       {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "AWSアシスタント、IAMアクセス許可なしでのガイダンス利用を可能に",
+        "summary": "AWSは、AWSマネジメントコンソールの全ユーザーがIAMアクセス許可なしで一般的なガイダンスを利用可能になったと発表した。",
+        "source": "codezine.jp",
+        "url": "https://codezine.jp/news/detail/30787",
+        "relevance": "クラウドサービスにおけるアクセス権限管理と、ユーザー利便性向上のための施策についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2027-01-01",
         "date_ja": "2027年1月1日（金）",
         "title": "国産クラウド、ガバメントクラウドサービス提供事業者に初採択",
@@ -14589,6 +14659,16 @@
       }
     ],
     "制度/ガイドライン": [
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "AI規制、耐量子暗号移行、およびAIガバナンスに関する国際的な動向",
+        "summary": "サム・アルトマン氏はAI規制の必要性を訴え、米政府は耐量子暗号への移行を勧告。ニューヨーク州ではAIインシデント報告義務化法が発効し、AIガバナンスの重要性が高まっている。",
+        "source": "businessinsider.jp",
+        "url": "https://www.businessinsider.jp/article/2612openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei/",
+        "relevance": "国内外のAI規制動向や、将来的なサイバーセキュリティリスクへの対応についてご検討ください。",
+        "type": "news"
+      },
       {
         "date": "2027-01-01",
         "date_ja": "2027年1月1日（金）",
@@ -17433,6 +17513,51 @@
       }
     ],
     "AWS最新情報": [
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "Amazon EC2 M8a インスタンスが欧州 (ロンドン) リージョンで利用可能に",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+        "type": "cloud"
+      },
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "AWS Quick が AWS GovCloud (米国西部) で Flows による自動化、リサーチ、機能が強化されたエージェント、新しいウェブエクスペリエンスの提供を開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+        "type": "cloud"
+      },
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "AWS IoT Core がカスタムドメイン向けの P-384 サーバー証明書のサポートを開始",
+        "summary": "",
+        "source": "AWS 新着情報",
+        "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+        "type": "cloud"
+      },
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "業務アプリケーション生成における人と LLM の境界――仕様が決めていない判断を、LLM はどう埋めるのか（論文解説）",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper/",
+        "type": "cloud"
+      },
+      {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "研究者でもない私が、AI エージェントを使って論文を書いた理由と方法",
+        "summary": "",
+        "source": "AWS 公式ブログ",
+        "url": "https://aws.amazon.com/jp/blogs/news/writing-a-paper-with-ai-agents/",
+        "type": "cloud"
+      },
       {
         "date": "2027-01-01",
         "date_ja": "2027年1月1日（金）",
@@ -27941,6 +28066,16 @@
     ],
     "働き方/業務改革": [
       {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "国土交通省による外来魚対策実験",
+        "summary": "国土交通省琵琶湖河川事務所が、音を利用した外来魚対策の実験を行っていたことが報じられている。",
+        "source": "news.yahoo.co.jp",
+        "url": "https://news.yahoo.co.jp/expert/articles/e87932fad75175feeb12694632d165a5a9edffa2",
+        "relevance": "環境保全のための技術活用事例と、その効果測定についてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-12-30",
         "date_ja": "2026年12月30日（水）",
         "title": "AI活用によるシステム運用組織の変革と情報漏えい対策、AIガバナンスの重要性",
@@ -30991,6 +31126,16 @@
     ],
     "ガバメントクラウド": [
       {
+        "date": "2027-01-02",
+        "date_ja": "2027年1月2日（土）",
+        "title": "ガバメントクラウドへの移行とクラウドファンディングの活用事例",
+        "summary": "自治体システム標準化とガバメントクラウドへの移行が進んでおり、クラウドファンディングの受付期間延長や、図書館など複合施設の事例が報じられている。",
+        "source": "go2senkyo.com",
+        "url": "https://go2senkyo.com/seijika/127535/posts/1631969",
+        "relevance": "ガバメントクラウドの活用状況と、自治体におけるDX推進の取り組みについてご検討ください。",
+        "type": "news"
+      },
+      {
         "date": "2026-11-29",
         "date_ja": "2026年11月29日（日）",
         "title": "ガバメントクラウドファンディングの活用事例と寄附者数の増加",
@@ -32462,20 +32607,20 @@
     ]
   },
   "tag_counts": {
-    "セキュリティ": 253,
+    "セキュリティ": 255,
     "その他": 198,
     "行政AI": 46,
     "行政DX": 74,
-    "AI活用": 704,
-    "クラウド/インフラ": 197,
-    "制度/ガイドライン": 152,
+    "AI活用": 708,
+    "クラウド/インフラ": 198,
+    "制度/ガイドライン": 153,
     "自治体DX事例": 132,
-    "AWS最新情報": 716,
+    "AWS最新情報": 721,
     "Google Cloud最新情報": 451,
-    "働き方/業務改革": 57,
+    "働き方/業務改革": 58,
     "さくらのクラウド最新情報": 206,
     "AIガバナンス": 62,
-    "ガバメントクラウド": 10,
+    "ガバメントクラウド": 11,
     "調達・契約": 31,
     "デジタル庁": 3,
     "調達/契約": 15,
@@ -32483,5 +32628,5 @@
     "行政DX事例": 1,
     "財務省": 60
   },
-  "updated_at": "2026-12-31T21:09:49.828Z"
+  "updated_at": "2027-01-01T21:32:45.741Z"
 }

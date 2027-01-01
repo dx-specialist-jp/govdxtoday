@@ -1,0 +1,302 @@
+{
+  "date": "2027-01-02",
+  "date_ja": "2027年1月2日（土）",
+  "news_summary": [
+    "GoogleのAIモデル「Gemini 4」のソースコードがテスト環境への不正アクセスにより窃取された。",
+    "高市早苗首相の名前をかたる偽メッセージが外国首脳・政府機関へ送付される事案が発生した。",
+    "AIガバナンス構築とリスク管理、2027年をAI実装元年とするための準備が喫緊の課題となっている。",
+    "Anthropicの生成AI「Claude」でチャットタイトルが誤送信され、テレメトリー監視の報道があった。",
+    "中小・中堅企業は「AI事業者ガイドライン」に沿ったAI導入と安全対策を進める必要がある。",
+    "AWSアシスタントは、IAMアクセス許可なしで一般的なガイダンスの利用を可能にした。",
+    "AI規制、耐量子暗号移行、AIインシデント報告義務化など、AIガバナンスの国際的動向が活発化している。"
+  ],
+  "security_alerts": [],
+  "hero_article": null,
+  "sub_articles": [],
+  "news_topics": [
+    {
+      "title": "GoogleのAIモデル「Gemini 4」のソースコード窃取事案",
+      "summary": "Googleは、Geminiモデルのテスト環境への不正アクセスにより、「Gemini 4 Hydrogen/Carbon」のソースコードが窃取されたと発表した。",
+      "relevance": "機密性の高いAIモデルのソースコード管理と、開発環境におけるセキュリティ対策についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "excite.co.jp",
+          "url": "https://www.excite.co.jp/news/article/internet_watch_1511484905039610356/"
+        },
+        {
+          "name": "internet.watch.impress.co.jp",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "高市首相をかたる偽メッセージの出回り事案",
+      "summary": "高市早苗首相は、自身の名前をかたった偽のメッセージが外国の首脳や政府機関に直接送られる事案が確認されたと発表した。",
+      "relevance": "公的機関のなりすましによる情報操作リスクへの対策と、関係部署との連携についてご検討ください。",
+      "category": "セキュリティ",
+      "sources": [
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/fake-messages-impersonate-pm/"
+        },
+        {
+          "name": "japan.cnet.com",
+          "url": "https://japan.cnet.com/article/35257183/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "AIガバナンス構築とリスク管理、およびAI実装元年への備え",
+      "summary": "AIの革新と安全のバランス、AIリスク管理、実務に根差したAIガバナンス構築が喫緊の課題となっている。2027年をAI実装元年とするための準備が求められている。",
+      "relevance": "組織におけるAIガバナンス体制の構築と、AI活用推進におけるリスク管理策についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "atmarkit.itmedia.co.jp",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html"
+        },
+        {
+          "name": "ascii.jp",
+          "url": "https://ascii.jp/elem/000/004/465/4465344/"
+        },
+        {
+          "name": "president.jp",
+          "url": "https://president.jp/articles/photo/125005?pn=1"
+        },
+        {
+          "name": "business.nikkei.com",
+          "url": "https://business.nikkei.com/atcl/gen/19/00971/122300005/"
+        },
+        {
+          "name": "re-new-vanes.com",
+          "url": "https://re-new-vanes.com/cases/3947929/"
+        },
+        {
+          "name": "topics.smt.docomo.ne.jp",
+          "url": "https://topics.smt.docomo.ne.jp/article/gzn/trend/gzn-43151?page=3"
+        },
+        {
+          "name": "president.jp",
+          "url": "https://president.jp/articles/photo/124590"
+        },
+        {
+          "name": "aitech-japan.co.jp",
+          "url": "https://aitech-japan.co.jp/bizsearch/products/544632"
+        },
+        {
+          "name": "president.jp",
+          "url": "https://president.jp/articles/photo/124622"
+        },
+        {
+          "name": "khb-tv.co.jp",
+          "url": "https://www.khb-tv.co.jp/news/17175434"
+        },
+        {
+          "name": "techstudywork.jp",
+          "url": "https://techstudywork.jp/shikaku/seisei-ai-passport/insatsu/rinri"
+        },
+        {
+          "name": "recruitment.job-q.me",
+          "url": "https://recruitment.job-q.me/recruitments/176877264/"
+        },
+        {
+          "name": "iza.ne.jp",
+          "url": "https://www.iza.ne.jp/pressrelease/prtimes/ZJQG7BKQTJIUZBQRRT5JHUB3XA/"
+        },
+        {
+          "name": "mainichi.jp",
+          "url": "https://mainichi.jp/articles/20270101/pr2/00m/020/165000c"
+        },
+        {
+          "name": "news.dellows.jp",
+          "url": "https://news.dellows.jp/1902596/"
+        },
+        {
+          "name": "news.nicovideo.jp",
+          "url": "https://news.nicovideo.jp/watch/nw20193440?news_ref=top_newComments"
+        }
+      ],
+      "score": 10
+    },
+    {
+      "title": "Anthropicの生成AI「Claude」におけるチャットタイトル誤送信とテレメトリー監視に関する事案",
+      "summary": "Anthropicは、生成AI「Claude」のチャットタイトルなどを不正利用検知委託先に誤送信した。また、Claude Desktopアプリに隠し暗号化テレメトリーが存在したと報じられている。",
+      "relevance": "AIサービスの利用におけるデータガバナンスと、外部委託先との情報管理体制についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "tech-noisy.com",
+          "url": "https://tech-noisy.com/2027/01/02/ai-daily-news-2027-01-01/"
+        },
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/anthropic-claude-sift-chat-titles-20261231/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/a5ae9bb32af6ce0d"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/997f8cf7a5e931016ffb04a15361cce973d0d31b"
+        },
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/anthropic-blocks-cyberattack/"
+        }
+      ],
+      "score": 8
+    },
+    {
+      "title": "中小・中堅企業向けAI導入と安全対策、ガイドライン遵守",
+      "summary": "中小・中堅企業向けのAI導入と安全対策について、総務省・経済産業省の「AI事業者ガイドライン」に沿った進め方が示唆されている。",
+      "relevance": "AI導入におけるガイドライン遵守と、組織内でのAI利用ルール策定についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "new-win.co.jp",
+          "url": "https://new-win.co.jp/ai-partner/"
+        }
+      ],
+      "score": 7
+    },
+    {
+      "title": "総務省発表の人口推計と生成AI活用MV制作",
+      "summary": "総務省は2027年1月1日現在の人口推計を発表し、生成AIを活用したMV制作の事例が報じられている。",
+      "relevance": "人口動態の変化を踏まえた行政サービスのあり方と、生成AIの活用事例についてご検討ください。",
+      "category": "AI活用",
+      "sources": [
+        {
+          "name": "tokyonewsmedia.com",
+          "url": "https://tokyonewsmedia.com/archives/32470"
+        }
+      ],
+      "score": 5
+    },
+    {
+      "title": "AWSアシスタント、IAMアクセス許可なしでのガイダンス利用を可能に",
+      "summary": "AWSは、AWSマネジメントコンソールの全ユーザーがIAMアクセス許可なしで一般的なガイダンスを利用可能になったと発表した。",
+      "relevance": "クラウドサービスにおけるアクセス権限管理と、ユーザー利便性向上のための施策についてご検討ください。",
+      "category": "クラウド/インフラ",
+      "sources": [
+        {
+          "name": "codezine.jp",
+          "url": "https://codezine.jp/news/detail/30787"
+        }
+      ],
+      "score": 6
+    },
+    {
+      "title": "AI規制、耐量子暗号移行、およびAIガバナンスに関する国際的な動向",
+      "summary": "サム・アルトマン氏はAI規制の必要性を訴え、米政府は耐量子暗号への移行を勧告。ニューヨーク州ではAIインシデント報告義務化法が発効し、AIガバナンスの重要性が高まっている。",
+      "relevance": "国内外のAI規制動向や、将来的なサイバーセキュリティリスクへの対応についてご検討ください。",
+      "category": "制度/ガイドライン",
+      "sources": [
+        {
+          "name": "businessinsider.jp",
+          "url": "https://www.businessinsider.jp/article/2612openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei/"
+        },
+        {
+          "name": "innovatopia.jp",
+          "url": "https://innovatopia.jp/cyber-security/cyber-security-news/127000/"
+        },
+        {
+          "name": "zaikei.co.jp",
+          "url": "https://www.zaikei.co.jp/article/20270101/885167.html"
+        },
+        {
+          "name": "novaist.jp",
+          "url": "https://novaist.jp/articles/us-urges-quantum-safe-shift/"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/bb47b2f3-656a-457e-abb8-f92eea872d27"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/news/3894e9a6334a9e48"
+        },
+        {
+          "name": "finance.biggo.jp",
+          "url": "https://finance.biggo.jp/podcast/3894e9a6334a9e48"
+        }
+      ],
+      "score": 9
+    },
+    {
+      "title": "国土交通省による外来魚対策実験",
+      "summary": "国土交通省琵琶湖河川事務所が、音を利用した外来魚対策の実験を行っていたことが報じられている。",
+      "relevance": "環境保全のための技術活用事例と、その効果測定についてご検討ください。",
+      "category": "働き方/業務改革",
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/expert/articles/e87932fad75175feeb12694632d165a5a9edffa2"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "title": "ガバメントクラウドへの移行とクラウドファンディングの活用事例",
+      "summary": "自治体システム標準化とガバメントクラウドへの移行が進んでおり、クラウドファンディングの受付期間延長や、図書館など複合施設の事例が報じられている。",
+      "relevance": "ガバメントクラウドの活用状況と、自治体におけるDX推進の取り組みについてご検討ください。",
+      "category": "ガバメントクラウド",
+      "sources": [
+        {
+          "name": "go2senkyo.com",
+          "url": "https://go2senkyo.com/seijika/127535/posts/1631969"
+        },
+        {
+          "name": "j-times.jp",
+          "url": "https://j-times.jp/archives/161293"
+        },
+        {
+          "name": "okinawatimes.co.jp",
+          "url": "https://www.okinawatimes.co.jp/articles/-/1998343"
+        }
+      ],
+      "score": 7
+    }
+  ],
+  "cloud_updates": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "研究者でもない私が、AI エージェントを使って論文を書いた理由と方法",
+          "url": "https://aws.amazon.com/jp/blogs/news/writing-a-paper-with-ai-agents/",
+          "pub_date": "2026-12-31T15:28:21.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "業務アプリケーション生成における人と LLM の境界――仕様が決めていない判断を、LLM はどう埋めるのか（論文解説）",
+          "url": "https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper/",
+          "pub_date": "2026-12-31T15:23:47.000Z",
+          "source": "AWS 公式ブログ"
+        },
+        {
+          "title": "AWS IoT Core がカスタムドメイン向けの P-384 サーバー証明書のサポートを開始",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+          "pub_date": "2026-12-28T18:31:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "AWS Quick が AWS GovCloud (米国西部) で Flows による自動化、リサーチ、機能が強化されたエージェント、新しいウェブエクスペリエンスの提供を開始",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+          "pub_date": "2026-12-28T15:00:00.000Z",
+          "source": "AWS 新着情報"
+        },
+        {
+          "title": "Amazon EC2 M8a インスタンスが欧州 (ロンドン) リージョンで利用可能に",
+          "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+          "pub_date": "2026-12-24T18:09:00.000Z",
+          "source": "AWS 新着情報"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2027-01-01T21:32:45.724Z"
+}
